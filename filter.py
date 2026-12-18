@@ -1,269 +1,164 @@
-"""
-Egypt Multilingual News Filter
--------------------------------
-Filters RSS/news articles and detects references to Egypt
-using keywords in multiple languages.
-
-The keywords are loaded from:
-    egypt_keywords.json
-"""
-
+"""Match Egypt references in visible RSS text."""
+# Use Unicode normalization and HTML parsing without extra dependencies.
 import json
 import re
 import unicodedata
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from functools import lru_cache
+from html.parser import HTMLParser
 from pathlib import Path
 
+# Find the editable keyword list relative to this module.
+KEYWORDS_FILE = Path(__file__).with_name("egypt_keywords.json")
 
-# ---------------------------------------------------------
-# Configuration
-# ---------------------------------------------------------
-
-KEYWORDS_FILE = "egypt_keywords.json"
-
-
-# ---------------------------------------------------------
-# Load keywords
-# ---------------------------------------------------------
 
 def load_keywords(filename=KEYWORDS_FILE):
-    """
-    Load Egypt keywords from the JSON file.
-    Expected JSON structure:
-
-    {
-        "country": "Egypt",
-        "keywords": [
-            "Egypt",
-            "Egyptian",
-            "مصر",
-            "Égypte",
-            "Ägypten",
-            "מצרים"
-        ]
-    }
-    """
-
-    path = Path(filename)
-
-    # Make sure the keyword file exists
-    if not path.exists():
-        raise FileNotFoundError(
-            f"Keyword file not found: {filename}"
-        )
-
-    # UTF-8 is important because we are using
-    # Arabic, Hebrew, Russian, Chinese, etc.
-    with path.open("r", encoding="utf-8") as file:
-        data = json.load(file)
-
-    return data.get("keywords", [])
+    # Read UTF-8 so all language variants survive loading.
+    return json.loads(Path(filename).read_text(encoding="utf-8"))["keywords"]
 
 
-# ---------------------------------------------------------
-# Normalize text
-# ---------------------------------------------------------
+# HTMLParser sends markup and text to separate callbacks. Ignore attributes.
+class VisibleText(HTMLParser):
+    def __init__(self):
+        # Start each field with its own buffer and visibility state.
+        super().__init__()
+        self.parts = []
+        self.hidden = False
+
+    def handle_starttag(self, tag, attrs):
+        # Skip embedded code and styles until the corresponding closing tag.
+        if tag in ("script", "style"):
+            self.hidden = True
+        # Separate blocks but allow inline formatting inside a single word.
+        if tag in ("p", "br", "li", "div", "hr"):
+            self.parts.append(" ")
+
+    # Resume visible text after hidden sections and separate closing blocks.
+    def handle_endtag(self, tag):
+        if tag in ("script", "style"):
+            self.hidden = False
+        if tag in ("p", "li", "div"):
+            self.parts.append(" ")
+
+    def handle_data(self, data):
+        # Only text outside script and style blocks can trigger matches.
+        if not self.hidden:
+            self.parts.append(data)
+
+
+def visible_text(value):
+    # Flush the parser before collapsing whitespace in the collected text.
+    parser = VisibleText()
+    parser.feed(value or "")
+    parser.close()
+    return " ".join("".join(parser.parts).split())
+
 
 def normalize_text(text):
-    """
-    Normalize text before searching.
+    # Apply the same Unicode and case rules to both articles and keywords.
+    text = unicodedata.normalize("NFKC", text or "").casefold()
+    # Remove Arabic vowel marks, elongation and Hebrew pointing.
+    text = re.sub(r"[\u0640\u064b-\u065f\u0670\u0591-\u05bd\u05c1\u05c2]", "", text)
+    return " ".join(text.split())
 
-    This helps with:
-    - Upper/lower case differences
-    - Unicode characters
-    - Extra spaces
-    """
-    if not text:
-        return ""
-    # Unicode normalization
-    text = unicodedata.normalize("NFKC", text)
-
-    # Convert to lowercase.
-    # casefold() works better than lower()
-    # for multilingual text.
-    text = text.casefold()
-
-    # Replace multiple spaces/newlines/tabs
-    # with a single space.
-    text = re.sub(r"\s+", " ", text)
-
-    return text.strip()
-# ---------------------------------------------------------
-# Prepare keywords
-# ---------------------------------------------------------
 
 def prepare_keywords(keywords):
-    """
-    Normalize all keywords once.
+    # Remove blank and duplicate terms and keep the output order stable.
+    return sorted(set(map(normalize_text, keywords)) - {""})
 
-    Doing this once is faster than normalizing every
-    keyword every time we process an article.
-    """
 
-    normalized_keywords = set()
+# Reuse compiled expressions across articles in the same collection run.
+@lru_cache(maxsize=512)
+def keyword_pattern(keyword):
+    # Treat characters in the JSON file as literal text, never regex syntax.
+    word = re.escape(keyword)
+    # East Asian text can join names directly to adjacent words or particles.
+    if re.search(r"[一-鿿ァ-ヿ가-힣]", keyword):
+        return re.compile(word)
+    # Most languages require whole words without attached prefixes.
+    prefix = ""
+    # Allow Arabic conjunctions and prepositions attached to the word.
+    if re.match(r"[\u0600-\u06ff]", keyword):
+        prefix = r"[وف]?[بكل]?"
+        # Account for the contraction of ل and ال in forms like للمصريين.
+        if keyword.startswith("ال"):
+            word = "(?:ال|لل)" + word[2:]
+    # Allow common Hebrew prefixes, for example the initial מ in ממצרים.
+    elif re.match(r"[א-ת]", keyword):
+        prefix = r"ו?[בכלמש]?ה?"
+    # Bound both ends so Misr cannot match Misrata or misrepresented.
+    return re.compile(r"(?<!\w)" + prefix + word + r"(?!\w)")
 
-    for keyword in keywords:
-        normalized = normalize_text(keyword)
-        if normalized:
-            normalized_keywords.add(normalized)
-    return sorted(normalized_keywords)
-# ---------------------------------------------------------
-# Find matching keywords
-# ---------------------------------------------------------
+
 def find_matches(text, keywords):
-    """
-    Search text for Egypt-related keywords.
+    # Normalize the article once before checking all prepared patterns.
+    text = normalize_text(text)
+    return [key for key in keywords if keyword_pattern(key).search(text)]
 
-    Returns all matched keywords.
-
-    Example:
-
-        text:
-            "Egypt and Israel held talks in Cairo."
-
-        result:
-            ["egypt"]
-    """
-    normalized_text = normalize_text(text)
-    matches = []
-    for keyword in keywords:
-        if keyword in normalized_text:
-            matches.append(keyword)
-    return matches
-# ---------------------------------------------------------
-# Check if text is related to Egypt
-# ---------------------------------------------------------
-
-def is_egypt_related(text, keywords):
-    """
-    Returns True if at least one Egypt keyword
-    appears in the text.
-    """
-    return bool(find_matches(text, keywords))
-# ---------------------------------------------------------
-# Filter an RSS article
-# ---------------------------------------------------------
 
 def filter_article(article, keywords):
-    """
-    Check an RSS/news article.
-
-    Expected article structure:
-
-    {
-        Title = article.get("Title", "")
-        Link = article.get("Link", "")
-        Published = article.get("Published", "")
-        Summary = article.get("Summary", "")
-    }
-
-    The function searches Title, Summary and content.
-    """
-
-    Title = article.get("Title", "")
-    Link = article.get("Link", "")
-    Published = article.get("Published", "")
-    Summary = article.get("Summary", "")
-    # Combine everything we want to search.
-    searchable_text = f"""
-    {Title}
-    {Link}
-    {Summary}
-    """
-    matches = find_matches(searchable_text, keywords)
-
-    # If no keywords were found, reject the article.
+    # Accept old JSON exports as well as lowercase feed records.
+    row = {k.lower(): v for k, v in article.items()}
+    # Search only visible text to exclude incidental mentions in URLs.
+    title = visible_text(row.get("title"))
+    summary = visible_text(row.get("summary"))
+    matches = find_matches(f"{title} {summary}", keywords)
+    # Use None to distinguish a rejected article from an export record.
     if not matches:
         return None
-    # Return useful information about the match.
+    # Preserve extra metadata while standardizing the four legacy field names.
     return {
+        **{k: v for k, v in article.items()
+           if k.lower() not in {"title", "summary", "link", "published"}},
+        "Title": title,
+        "Summary": summary,
+        "Link": row.get("link") or row.get("url", ""),
+        "Published": row.get("published", ""),
         "matched": True,
         "country": "Egypt",
         "matched_keywords": matches,
-        "Title": Title,
-        "Summary": Summary,
-        "Link": article.get("Link", "")
     }
-# ---------------------------------------------------------
-# Filter multiple RSS articles
-# ---------------------------------------------------------
+
+
 def filter_articles(articles, keywords):
-    """
-    Loop through a list of RSS articles and keep
-    only articles related to Egypt.
-    """
-    results = []
+    # Evaluate each article once and keep only successful matches.
+    return [match for item in articles if (match := filter_article(item, keywords))]
 
+
+def publication_time(value):
+    """Read ISO 8601 (Atom) or email-style (RSS) publication timestamps."""
+    if not isinstance(value, str) or not value.strip():
+        return None
+
+    # Python 3.10 needs an explicit offset for ISO timestamps ending in Z.
+    value = value.strip()
+    try:
+        iso = value[:-1] + "+00:00" if value.endswith("Z") else value
+        stamp = datetime.fromisoformat(iso)
+    except ValueError:
+        # A malformed date should only exclude this entry from the recent export.
+        try:
+            stamp = parsedate_to_datetime(value)
+        except (TypeError, ValueError, OverflowError):
+            return None
+
+    # Assume UTC when the publisher omits a time zone.
+    return stamp if stamp.tzinfo else stamp.replace(tzinfo=timezone.utc)
+
+
+def recent_articles(articles, now=None):
+    """Select the last 72 hours of published news, newest first."""
+    # Use one reference time for the entire batch, including both endpoints.
+    now = now or datetime.now(timezone.utc)
+    cutoff = now - timedelta(days=3)
+    recent = []
     for article in articles:
-        result = filter_article(article, keywords)
-        if result:
-            results.append(result)
-    return results
-# # ---------------------------------------------------------
-# Main
-# ---------------------------------------------------------
+        # A recent edit or collection time does not make an old story new.
+        published = publication_time(article.get("Published") or article.get("published"))
+        if published is not None and cutoff <= published <= now:
+            recent.append((published, article))
 
-# if __name__ == "__main__":
-
-#     # Load multilingual keywords.
-#     raw_keywords = load_keywords()
-
-#     # Normalize them once.
-#     keywords = prepare_keywords(raw_keywords)
-
-#     print(f"Loaded {len(keywords)} Egypt keywords.")
-
-#     # -----------------------------------------------------
-#     # Example RSS/news articles
-#     # Replace these later with articles from your
-#     # actual RSS collector.
-#     # -----------------------------------------------------
-
-#     articles = [
-
-#         {
-#             "Title": "Egypt announces new economic measures",
-#             "Summary": "The Egyptian government announced new measures.",
-#             "content": "",
-#             "Link": "https://example.com/article1"
-#         },
-
-#         {
-#             "Title": "أخبار جديدة من القاهرة",
-#             "Summary": "الحكومة المصرية أعلنت عن قرارات جديدة",
-#             "content": "",
-#             "Link": "https://example.com/article2"
-#         },
-#         {
-#             "Title": "",
-#             "Summary": "",
-#             "content": "",
-#             "Link": ""
-#         },
-
-#         {
-#             "Title": "European technology companies expand",
-#             "Summary": "Several companies announced new products.",
-#             "content": "",
-#             "Link": "https://example.com/article3"
-#         },
-
-#         {
-#             "Title": "Новости Египта",
-#             "Summary": "Египет объявил о новых экономических мерах",
-#             "content": "",
-#             "Link": "https://example.com/article4"
-#         },
-
-#         {
-#             "Title": "מצרים הודיעה על צעדים חדשים",
-#             "Summary": "חדשות ממצרים",
-#             "content": "",
-#             "Link": "https://example.com/article5"
-#         }
-#     ]
-
-#     # Filter articles.
-#     matched_articles = filter_articles(
-#         articles,
-#         keywords)
-# print(matched_articles)
+    # Sort by absolute time while keeping the publisher's original date string.
+    recent.sort(key=lambda pair: pair[0], reverse=True)
+    return [article for _, article in recent]

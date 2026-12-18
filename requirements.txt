@@ -1,0 +1,2 @@
+feedparser>=6,<7
+requests>=2.25,<3

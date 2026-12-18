@@ -221,11 +221,6 @@
   },
   {
     "group": "EU",
-    "source": "EUobserver",
-    "url": "https://euobserver.com/rss.xml"
-  },
-  {
-    "group": "EU",
     "source": "BBC Europe",
     "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
   },
@@ -273,11 +268,6 @@
     "group": "EU",
     "source": "New Eastern Europe",
     "url": "https://neweasterneurope.eu/feed/"
-  },
-  {
-    "group": "EU",
-    "source": "RUSI",
-    "url": "https://www.rusi.org/rss.xml"
   },
   {
     "group": "GB",
@@ -428,11 +418,6 @@
     "group": "BE",
     "source": "Brussels Times",
     "url": "https://www.brusselstimes.com/feed"
-  },
-  {
-    "group": "BE",
-    "source": "RTBF",
-    "url": "https://www.rtbf.be/rss"
   },
   {
     "group": "BE",
@@ -611,11 +596,6 @@
   },
   {
     "group": "ES",
-    "source": "RTVE",
-    "url": "https://www.rtve.es/rss/noticias.xml"
-  },
-  {
-    "group": "ES",
     "source": "The Local",
     "url": "https://feeds.thelocal.com/rss/es"
   },
@@ -691,11 +671,6 @@
   },
   {
     "group": "CZ",
-    "source": "Radio Prague",
-    "url": "https://english.radio.cz/rss"
-  },
-  {
-    "group": "CZ",
     "source": "iDNES",
     "url": "https://servis.idnes.cz/rss.aspx?c=zpravodaj"
   },
@@ -761,11 +736,6 @@
   },
   {
     "group": "BG",
-    "source": "Novinite",
-    "url": "https://www.novinite.com/rss.php"
-  },
-  {
-    "group": "BG",
     "source": "Dnevnik",
     "url": "https://www.dnevnik.bg/rss/"
   },
@@ -788,11 +758,6 @@
     "group": "MD",
     "source": "IPN",
     "url": "https://www.ipn.md/rss"
-  },
-  {
-    "group": "UA",
-    "source": "Kyiv Independent",
-    "url": "https://kyivindependent.com/rss/"
   },
   {
     "group": "UA",
@@ -855,16 +820,6 @@
     "url": "https://www.lsm.lv/rss/"
   },
   {
-    "group": "LT",
-    "source": "LRT English",
-    "url": "https://www.lrt.lt/en/rss"
-  },
-  {
-    "group": "LT",
-    "source": "LRT Lithuanian",
-    "url": "https://www.lrt.lt/rss"
-  },
-  {
     "group": "RS",
     "source": "N1 Serbia",
     "url": "https://n1info.rs/feed/"
@@ -903,11 +858,6 @@
     "group": "BA",
     "source": "N1 Bosnia",
     "url": "https://n1info.ba/feed/"
-  },
-  {
-    "group": "AL",
-    "source": "Exit News",
-    "url": "https://exit.al/en/feed/"
   },
   {
     "group": "AL",
@@ -993,11 +943,6 @@
     "group": "TR",
     "source": "Daily Sabah",
     "url": "https://www.dailysabah.com/rss"
-  },
-  {
-    "group": "TR",
-    "source": "Bianet",
-    "url": "https://bianet.org/rss"
   },
   {
     "group": "GE",
@@ -1136,11 +1081,6 @@
   },
   {
     "group": "OSINT",
-    "source": "Reddit OSINT",
-    "url": "https://www.reddit.com/r/OSINT/.rss"
-  },
-  {
-    "group": "OSINT",
     "source": "Reddit Intelligence",
     "url": "https://www.reddit.com/r/intelligence/.rss"
   },
@@ -1158,11 +1098,6 @@
     "group": "GEO",
     "source": "Foreign Affairs",
     "url": "https://www.foreignaffairs.com/rss.xml"
-  },
-  {
-    "group": "GEO",
-    "source": "CFR",
-    "url": "https://www.cfr.org/rss.xml"
   },
   {
     "group": "GEO",
@@ -1441,11 +1376,6 @@
   },
   {
     "group": "GOV",
-    "source": "DOJ",
-    "url": "https://www.justice.gov/feeds/opa/justice-news.xml"
-  },
-  {
-    "group": "GOV",
     "source": "Federal Register",
     "url": "https://www.federalregister.gov/documents/search.rss"
   },
@@ -1645,11 +1575,6 @@
     "url": "https://www.theguardian.com/world/slovenia/rss"
   },
   {
-    "group": "BA",
-    "source": "Guardian bosnia",
-    "url": "https://www.theguardian.com/world/bosnia/rss"
-  },
-  {
     "group": "AL",
     "source": "Guardian albania",
     "url": "https://www.theguardian.com/world/albania/rss"
@@ -1788,5 +1713,6315 @@
     "group": "IL",
     "source": "Google News Hebrew politics",
     "url": "https://news.google.com/rss/search?q=%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94&hl=he&gl=IL&ceid=IL%3Ahe"
+  },
+  {
+    "group": "AD",
+    "source": "Bondia - Latest",
+    "url": "https://www.bondia.ad/rss.xml"
+  },
+  {
+    "group": "AE",
+    "source": "Arabian Business - Latest",
+    "url": "https://www.arabianbusiness.com/feed"
+  },
+  {
+    "group": "AE",
+    "source": "Construction Week - Latest",
+    "url": "https://www.constructionweekonline.com/feed"
+  },
+  {
+    "group": "AE",
+    "source": "Sky News Arabia - Latest",
+    "url": "https://www.skynewsarabia.com/rss"
+  },
+  {
+    "group": "AE",
+    "source": "The National - Latest",
+    "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "AF",
+    "source": "Amu TV - Latest",
+    "url": "https://amu.tv/feed/"
+  },
+  {
+    "group": "AF",
+    "source": "Ariana News - Latest",
+    "url": "https://www.ariananews.af/feed/"
+  },
+  {
+    "group": "AF",
+    "source": "Etilaatroz - Latest",
+    "url": "https://www.etilaatroz.com/feed/"
+  },
+  {
+    "group": "AF",
+    "source": "Hasht-e Subh - English",
+    "url": "https://8am.media/eng/feed/"
+  },
+  {
+    "group": "AF",
+    "source": "KabulNow - Latest",
+    "url": "https://kabulnow.com/feed/"
+  },
+  {
+    "group": "AF",
+    "source": "Khaama Press - Latest",
+    "url": "https://www.khaama.com/feed/"
+  },
+  {
+    "group": "AF",
+    "source": "Rukhshana Media - Latest",
+    "url": "https://rukhshana.com/en/feed/"
+  },
+  {
+    "group": "AF",
+    "source": "Shamshad News - Latest",
+    "url": "https://shamshadnews.com/feed"
+  },
+  {
+    "group": "AF",
+    "source": "Zan Times - Latest",
+    "url": "https://zantimes.com/feed/"
+  },
+  {
+    "group": "AG",
+    "source": "ABS Television and Radio - Latest",
+    "url": "https://abstvradio.com/feed/"
+  },
+  {
+    "group": "AG",
+    "source": "Antigua Observer - Latest",
+    "url": "https://antiguaobserver.com/feed/"
+  },
+  {
+    "group": "AG",
+    "source": "Antigua.news - Latest",
+    "url": "https://antigua.news/feed/"
+  },
+  {
+    "group": "AL",
+    "source": "ABC News Albania - Latest",
+    "url": "https://abcnews.al/feed/"
+  },
+  {
+    "group": "AL",
+    "source": "Citizens Channel - Latest",
+    "url": "https://citizens.al/feed/"
+  },
+  {
+    "group": "AL",
+    "source": "Euronews Albania - Latest",
+    "url": "https://euronews.al/feed/"
+  },
+  {
+    "group": "AL",
+    "source": "Faktoje - Latest",
+    "url": "https://faktoje.al/feed/"
+  },
+  {
+    "group": "AL",
+    "source": "Radio Televizioni Shqiptar - Latest",
+    "url": "https://rtsh.al/feed/"
+  },
+  {
+    "group": "AL",
+    "source": "Tirana Times - Latest",
+    "url": "https://www.tiranatimes.com/feed"
+  },
+  {
+    "group": "AL",
+    "source": "Vizion Plus - Latest",
+    "url": "https://www.vizionplus.tv/feed/"
+  },
+  {
+    "group": "AM",
+    "source": "168 Zham - Latest",
+    "url": "https://168.am/feed/"
+  },
+  {
+    "group": "AM",
+    "source": "Aravot - Latest",
+    "url": "https://www.aravot.am/feed/"
+  },
+  {
+    "group": "AM",
+    "source": "EVN Report - Latest",
+    "url": "https://evnreport.com/feed/"
+  },
+  {
+    "group": "AM",
+    "source": "Factor.am - Latest",
+    "url": "https://factor.am/feed"
+  },
+  {
+    "group": "AM",
+    "source": "Hetq - Latest",
+    "url": "https://hetq.am/en/rss"
+  },
+  {
+    "group": "AM",
+    "source": "Infocom - Latest",
+    "url": "https://infocom.am/feed"
+  },
+  {
+    "group": "AM",
+    "source": "Public Radio of Armenia - English",
+    "url": "https://en.armradio.am/feed/"
+  },
+  {
+    "group": "AO",
+    "source": "Correio da Kianda - Latest",
+    "url": "https://correiokianda.info/feed/"
+  },
+  {
+    "group": "AO",
+    "source": "Expansão - Latest",
+    "url": "https://expansao.co.ao/rss"
+  },
+  {
+    "group": "AO",
+    "source": "Folha 8 - Latest",
+    "url": "https://jornalf8.net/feed/"
+  },
+  {
+    "group": "AO",
+    "source": "Mercado - Latest",
+    "url": "https://mercado.co.ao/rss"
+  },
+  {
+    "group": "AR",
+    "source": "Buenos Aires Times - Latest",
+    "url": "https://www.batimes.com.ar/feed"
+  },
+  {
+    "group": "AR",
+    "source": "Chequeado - Latest",
+    "url": "https://chequeado.com/feed/"
+  },
+  {
+    "group": "AR",
+    "source": "Clarín - Latest",
+    "url": "https://www.clarin.com/rss/lo-ultimo/"
+  },
+  {
+    "group": "AR",
+    "source": "Clarín - Politics",
+    "url": "https://www.clarin.com/rss/politica/"
+  },
+  {
+    "group": "AR",
+    "source": "Clarín - World",
+    "url": "https://www.clarin.com/rss/mundo/"
+  },
+  {
+    "group": "AR",
+    "source": "El Cronista - Latest",
+    "url": "https://www.cronista.com/files/rss/news.xml"
+  },
+  {
+    "group": "AR",
+    "source": "Infobae - Latest",
+    "url": "https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "AR",
+    "source": "La Nación - Latest",
+    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "AR",
+    "source": "Perfil - Latest",
+    "url": "https://www.perfil.com/feed"
+  },
+  {
+    "group": "AR",
+    "source": "elDiarioAR - Latest",
+    "url": "https://www.eldiarioar.com/rss/"
+  },
+  {
+    "group": "AR",
+    "source": "Ámbito - Latest",
+    "url": "https://www.ambito.com/rss/pages/home.xml"
+  },
+  {
+    "group": "AT",
+    "source": "Der Standard - Alle",
+    "url": "https://www.derstandard.at/rss"
+  },
+  {
+    "group": "AT",
+    "source": "Der Standard - Wirtschaft",
+    "url": "https://www.derstandard.at/rss/wirtschaft"
+  },
+  {
+    "group": "AT",
+    "source": "Kleine Zeitung - Nachrichten",
+    "url": "https://www.kleinezeitung.at/rss/news"
+  },
+  {
+    "group": "AT",
+    "source": "Kurier - Alle",
+    "url": "https://kurier.at/xml/rss"
+  },
+  {
+    "group": "AT",
+    "source": "Wiener Zeitung - Alle",
+    "url": "https://www.wienerzeitung.at/rss.xml"
+  },
+  {
+    "group": "AT",
+    "source": "Österreichischer Rundfunk - Science",
+    "url": "https://rss.orf.at/science.xml"
+  },
+  {
+    "group": "AU",
+    "source": "Sydney Morning Herald - Federal Politics",
+    "url": "https://www.smh.com.au/rss/politics/federal.xml"
+  },
+  {
+    "group": "AU",
+    "source": "Sydney Morning Herald - Latest News",
+    "url": "https://www.smh.com.au/rss/feed.xml"
+  },
+  {
+    "group": "AU",
+    "source": "Sydney Morning Herald - World",
+    "url": "https://www.smh.com.au/rss/world.xml"
+  },
+  {
+    "group": "AZ",
+    "source": "APA - Latest",
+    "url": "https://apa.az/rss"
+  },
+  {
+    "group": "AZ",
+    "source": "Caliber - Latest",
+    "url": "https://caliber.az/rss.xml"
+  },
+  {
+    "group": "AZ",
+    "source": "Day.az - Latest",
+    "url": "https://news.day.az/rss/all.rss"
+  },
+  {
+    "group": "AZ",
+    "source": "Haqqin.az - Latest",
+    "url": "https://haqqin.az/rss"
+  },
+  {
+    "group": "AZ",
+    "source": "Minval - Latest",
+    "url": "https://minval.az/rss"
+  },
+  {
+    "group": "AZ",
+    "source": "Modern.az - Latest",
+    "url": "https://modern.az/rss"
+  },
+  {
+    "group": "AZ",
+    "source": "News.az - Latest",
+    "url": "https://news.az/rss.xml"
+  },
+  {
+    "group": "AZ",
+    "source": "Qafqazinfo - Latest",
+    "url": "https://qafqazinfo.az/rss"
+  },
+  {
+    "group": "AZ",
+    "source": "Report.az - Latest",
+    "url": "https://report.az/en/rss/"
+  },
+  {
+    "group": "AZ",
+    "source": "Report.az - Latest (Azerbaijani)",
+    "url": "https://report.az/rss/"
+  },
+  {
+    "group": "AZ",
+    "source": "Trend News Agency - Latest",
+    "url": "https://en.trend.az/feeds/index.rss"
+  },
+  {
+    "group": "AZ",
+    "source": "Vesti.az - Latest",
+    "url": "https://vesti.az/rss"
+  },
+  {
+    "group": "BA",
+    "source": "Capital.ba - Latest",
+    "url": "https://www.capital.ba/feed/"
+  },
+  {
+    "group": "BA",
+    "source": "Dnevni avaz - Latest",
+    "url": "https://avaz.ba/rss"
+  },
+  {
+    "group": "BA",
+    "source": "Faktor.ba - Latest",
+    "url": "https://faktor.ba/rss"
+  },
+  {
+    "group": "BA",
+    "source": "Fokus.ba - Latest",
+    "url": "https://www.fokus.ba/feed/"
+  },
+  {
+    "group": "BA",
+    "source": "Istraga.ba - Latest",
+    "url": "https://istraga.ba/feed/"
+  },
+  {
+    "group": "BA",
+    "source": "Radio Sarajevo - Latest",
+    "url": "https://radiosarajevo.ba/rss"
+  },
+  {
+    "group": "BA",
+    "source": "Sarajevo Times - Latest",
+    "url": "https://sarajevotimes.com/feed/"
+  },
+  {
+    "group": "BB",
+    "source": "Barbados Today - Latest",
+    "url": "https://barbadostoday.bb/feed/"
+  },
+  {
+    "group": "BB",
+    "source": "Barbados Underground - Latest",
+    "url": "https://barbadosunderground.net/feed/"
+  },
+  {
+    "group": "BB",
+    "source": "Caribbean Broadcasting Corporation - Latest",
+    "url": "https://www.cbc.bb/feed"
+  },
+  {
+    "group": "BB",
+    "source": "Nation News - Latest",
+    "url": "https://www.nationnews.com/feed/"
+  },
+  {
+    "group": "BD",
+    "source": "Bangla Tribune - Latest",
+    "url": "https://www.banglatribune.com/feed/"
+  },
+  {
+    "group": "BD",
+    "source": "Dhaka Post - Latest",
+    "url": "https://www.dhakapost.com/rss/rss.xml"
+  },
+  {
+    "group": "BD",
+    "source": "Jagonews24 - Latest",
+    "url": "https://www.jagonews24.com/rss/rss.xml"
+  },
+  {
+    "group": "BD",
+    "source": "Prothom Alo - English",
+    "url": "https://en.prothomalo.com/stories.rss"
+  },
+  {
+    "group": "BD",
+    "source": "Prothom Alo - Latest",
+    "url": "https://www.prothomalo.com/stories.rss"
+  },
+  {
+    "group": "BD",
+    "source": "The Daily Star - Bangladesh",
+    "url": "https://www.thedailystar.net/news/bangladesh/rss.xml"
+  },
+  {
+    "group": "BD",
+    "source": "The Daily Star - Business",
+    "url": "https://www.thedailystar.net/business/rss.xml"
+  },
+  {
+    "group": "BD",
+    "source": "The Daily Star - Opinion",
+    "url": "https://www.thedailystar.net/opinion/rss.xml"
+  },
+  {
+    "group": "BE",
+    "source": "7sur7 - Home",
+    "url": "https://www.7sur7.be/home/rss.xml"
+  },
+  {
+    "group": "BE",
+    "source": "De Morgen - In het nieuws",
+    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml"
+  },
+  {
+    "group": "BE",
+    "source": "Het Laatste Nieuws - Home",
+    "url": "https://www.hln.be/home/rss.xml"
+  },
+  {
+    "group": "BE",
+    "source": "La Libre Belgique - All articles",
+    "url": "https://www.lalibre.be/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "BE",
+    "source": "Le Soir - À la une",
+    "url": "https://www.lesoir.be/rss2/2/cible_principale"
+  },
+  {
+    "group": "BE",
+    "source": "Radio-télévision belge de la Communauté française - Info",
+    "url": "https://rss.rtbf.be/article/rss/highlight_rtbfinfo_info.xml?source=internal"
+  },
+  {
+    "group": "BE",
+    "source": "VRT NWS - All News",
+    "url": "https://www.vrt.be/vrtnieuws/en.rss.articles.xml"
+  },
+  {
+    "group": "BE",
+    "source": "VRT NWS - Nieuws (Nederlands)",
+    "url": "https://www.vrt.be/vrtnws/nl.rss.articles.xml"
+  },
+  {
+    "group": "BF",
+    "source": "Burkina 24 - Latest",
+    "url": "https://burkina24.com/feed/"
+  },
+  {
+    "group": "BF",
+    "source": "Faso7 - Latest",
+    "url": "https://faso7.com/feed/"
+  },
+  {
+    "group": "BF",
+    "source": "L'Economiste du Faso - Latest",
+    "url": "https://www.leconomistedufaso.bf/feed/"
+  },
+  {
+    "group": "BF",
+    "source": "Le Pays - Latest",
+    "url": "https://lepays.bf/feed/"
+  },
+  {
+    "group": "BF",
+    "source": "LeFaso.net - Latest",
+    "url": "https://lefaso.net/spip.php?page=backend"
+  },
+  {
+    "group": "BF",
+    "source": "Minute.bf - Latest",
+    "url": "https://minute.bf/feed/"
+  },
+  {
+    "group": "BF",
+    "source": "Netafrique - Latest",
+    "url": "https://netafrique.net/feed/"
+  },
+  {
+    "group": "BF",
+    "source": "Sidwaya - Latest",
+    "url": "https://www.sidwaya.info/feed/"
+  },
+  {
+    "group": "BF",
+    "source": "Wakat Séra - Latest",
+    "url": "https://www.wakatsera.com/feed/"
+  },
+  {
+    "group": "BG",
+    "source": "24 Chasa - Latest",
+    "url": "https://www.24chasa.bg/rss"
+  },
+  {
+    "group": "BG",
+    "source": "Bivol - Latest",
+    "url": "https://bivol.bg/feed"
+  },
+  {
+    "group": "BG",
+    "source": "Capital - Latest",
+    "url": "https://www.capital.bg/rss/"
+  },
+  {
+    "group": "BG",
+    "source": "Club Z - Latest",
+    "url": "https://clubz.bg/rss"
+  },
+  {
+    "group": "BG",
+    "source": "Fakti.bg - Latest",
+    "url": "https://fakti.bg/feed"
+  },
+  {
+    "group": "BG",
+    "source": "Novinite - Latest",
+    "url": "https://www.novinite.com/services/news_rdf.php"
+  },
+  {
+    "group": "BG",
+    "source": "The Sofia Globe - Latest",
+    "url": "https://sofiaglobe.com/feed/"
+  },
+  {
+    "group": "BG",
+    "source": "Vesti.bg - Latest",
+    "url": "https://www.vesti.bg/rss"
+  },
+  {
+    "group": "BH",
+    "source": "Bahrain This Week - Latest",
+    "url": "https://www.bahrainthisweek.com/feed/"
+  },
+  {
+    "group": "BH",
+    "source": "Gulf Insider - Latest",
+    "url": "https://www.gulf-insider.com/feed/"
+  },
+  {
+    "group": "BH",
+    "source": "News of Bahrain (Daily Tribune) - Latest",
+    "url": "https://www.newsofbahrain.com/feed"
+  },
+  {
+    "group": "BI",
+    "source": "Agence Burundaise de Presse - Latest",
+    "url": "https://www.abpinfo.bi/feed/"
+  },
+  {
+    "group": "BI",
+    "source": "Iwacu - Latest",
+    "url": "https://www.iwacu-burundi.org/feed/"
+  },
+  {
+    "group": "BI",
+    "source": "Jimbere - Latest",
+    "url": "https://www.jimberemag.org/feed/"
+  },
+  {
+    "group": "BI",
+    "source": "SOS Médias Burundi - Latest",
+    "url": "https://www.sosmediasburundi.org/feed/"
+  },
+  {
+    "group": "BJ",
+    "source": "24 Heures au Bénin - Latest",
+    "url": "https://www.24haubenin.info/spip.php?page=backend"
+  },
+  {
+    "group": "BJ",
+    "source": "Bénin Intelligent - Latest",
+    "url": "https://beninintelligent.com/feed"
+  },
+  {
+    "group": "BJ",
+    "source": "Bénin Web TV - Latest",
+    "url": "https://beninwebtv.com/feed/"
+  },
+  {
+    "group": "BJ",
+    "source": "Fraternité - Latest",
+    "url": "https://fraternitebj.info/feed"
+  },
+  {
+    "group": "BJ",
+    "source": "La Nouvelle Tribune - Latest",
+    "url": "https://lanouvelletribune.info/feed/"
+  },
+  {
+    "group": "BJ",
+    "source": "Matin Libre - Latest",
+    "url": "https://www.matinlibre.com/feed"
+  },
+  {
+    "group": "BN",
+    "source": "Biz Brunei - Latest",
+    "url": "https://www.bizbrunei.com/feed/"
+  },
+  {
+    "group": "BN",
+    "source": "The Scoop - Latest",
+    "url": "https://thescoop.co/feed/"
+  },
+  {
+    "group": "BO",
+    "source": "Bolivia Verifica - Latest",
+    "url": "https://boliviaverifica.bo/feed/"
+  },
+  {
+    "group": "BO",
+    "source": "El Diario - Latest",
+    "url": "https://www.eldiario.net/portal/feed/"
+  },
+  {
+    "group": "BO",
+    "source": "La Patria - Latest",
+    "url": "https://lapatria.bo/feed"
+  },
+  {
+    "group": "BO",
+    "source": "La Razón - Latest",
+    "url": "https://www.la-razon.com/feed/"
+  },
+  {
+    "group": "BO",
+    "source": "Muy Waso - Latest",
+    "url": "https://muywaso.com/feed/"
+  },
+  {
+    "group": "BO",
+    "source": "Opinión - Latest",
+    "url": "https://www.opinion.com.bo/rss"
+  },
+  {
+    "group": "BR",
+    "source": "Agência Brasil - Economy",
+    "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+  },
+  {
+    "group": "BR",
+    "source": "Agência Brasil - Latest",
+    "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+  },
+  {
+    "group": "BR",
+    "source": "Agência Brasil - Politics",
+    "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml"
+  },
+  {
+    "group": "BR",
+    "source": "CNN Brasil - Latest",
+    "url": "https://www.cnnbrasil.com.br/feed/"
+  },
+  {
+    "group": "BR",
+    "source": "Exame - Latest",
+    "url": "https://exame.com/feed/"
+  },
+  {
+    "group": "BR",
+    "source": "Folha de S.Paulo - Latest",
+    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+  },
+  {
+    "group": "BR",
+    "source": "Folha de S.Paulo - Politics",
+    "url": "https://feeds.folha.uol.com.br/poder/rss091.xml"
+  },
+  {
+    "group": "BR",
+    "source": "Folha de S.Paulo - World",
+    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml"
+  },
+  {
+    "group": "BR",
+    "source": "G1 Globo - Latest",
+    "url": "https://g1.globo.com/rss/g1/"
+  },
+  {
+    "group": "BR",
+    "source": "G1 Globo - Politics",
+    "url": "https://g1.globo.com/rss/g1/politica/"
+  },
+  {
+    "group": "BR",
+    "source": "G1 Globo - World",
+    "url": "https://g1.globo.com/rss/g1/mundo/"
+  },
+  {
+    "group": "BR",
+    "source": "Poder360 - Latest",
+    "url": "https://www.poder360.com.br/feed/"
+  },
+  {
+    "group": "BR",
+    "source": "The Rio Times - Latest",
+    "url": "https://www.riotimesonline.com/feed/"
+  },
+  {
+    "group": "BS",
+    "source": "Bahamas Chronicle - Latest",
+    "url": "https://bahamaschronicle.com/feed/"
+  },
+  {
+    "group": "BS",
+    "source": "Bahamas Press - Latest",
+    "url": "https://bahamaspress.com/feed/"
+  },
+  {
+    "group": "BS",
+    "source": "Our News - Latest",
+    "url": "https://ournews.bs/feed/"
+  },
+  {
+    "group": "BS",
+    "source": "ZNS Bahamas - Latest",
+    "url": "https://znsbahamas.com/feed/"
+  },
+  {
+    "group": "BT",
+    "source": "Bhutan Broadcasting Service - Latest",
+    "url": "https://www.bbs.bt/feed/"
+  },
+  {
+    "group": "BT",
+    "source": "Bhutan Times - Latest",
+    "url": "https://bhutantimes.bt/feed/"
+  },
+  {
+    "group": "BT",
+    "source": "Business Bhutan - Latest",
+    "url": "https://businessbhutan.bt/feed/"
+  },
+  {
+    "group": "BT",
+    "source": "The Bhutanese - Latest",
+    "url": "https://thebhutanese.bt/feed/"
+  },
+  {
+    "group": "BW",
+    "source": "Business Weekly & Review - Latest",
+    "url": "https://businessweekly.co.bw/feed"
+  },
+  {
+    "group": "BW",
+    "source": "The Botswana Gazette - Latest",
+    "url": "https://www.thegazette.news/feed/"
+  },
+  {
+    "group": "BW",
+    "source": "The Voice - Latest",
+    "url": "https://news.thevoicebw.com/feed/"
+  },
+  {
+    "group": "BW",
+    "source": "Weekend Post - Latest",
+    "url": "https://www.weekendpost.co.bw/feed"
+  },
+  {
+    "group": "BY",
+    "source": "Belarusian Telegraph Agency - Latest (Russian)",
+    "url": "https://www.belta.by/rss"
+  },
+  {
+    "group": "BY",
+    "source": "Charter 97 - Latest",
+    "url": "https://charter97.org/rss.php"
+  },
+  {
+    "group": "BY",
+    "source": "Minsknews - Latest",
+    "url": "https://minsknews.by/feed/"
+  },
+  {
+    "group": "BY",
+    "source": "Onliner - Latest",
+    "url": "https://www.onliner.by/feed"
+  },
+  {
+    "group": "BY",
+    "source": "Reform.news - Latest",
+    "url": "https://reform.news/feed"
+  },
+  {
+    "group": "BZ",
+    "source": "Amandala - Latest",
+    "url": "https://amandala.com.bz/news/feed/"
+  },
+  {
+    "group": "BZ",
+    "source": "Ambergris Today - Latest",
+    "url": "https://www.ambergristoday.com/feed"
+  },
+  {
+    "group": "BZ",
+    "source": "Breaking Belize News - Latest",
+    "url": "https://www.breakingbelizenews.com/feed/"
+  },
+  {
+    "group": "BZ",
+    "source": "LOVE FM - Latest",
+    "url": "https://lovefm.com/feed/"
+  },
+  {
+    "group": "BZ",
+    "source": "The San Pedro Sun - Latest",
+    "url": "https://www.sanpedrosun.com/feed/"
+  },
+  {
+    "group": "CA",
+    "source": "Global News - Canada",
+    "url": "https://globalnews.ca/canada/feed/"
+  },
+  {
+    "group": "CA",
+    "source": "Global News - Politics",
+    "url": "https://globalnews.ca/politics/feed/"
+  },
+  {
+    "group": "CA",
+    "source": "Global News - World",
+    "url": "https://globalnews.ca/world/feed/"
+  },
+  {
+    "group": "CD",
+    "source": "Actualite.cd - Latest",
+    "url": "https://actualite.cd/feed"
+  },
+  {
+    "group": "CD",
+    "source": "Eco News - Latest",
+    "url": "https://econewsrdc.com/feed/"
+  },
+  {
+    "group": "CD",
+    "source": "Election-Net - Latest",
+    "url": "https://election-net.com/feed"
+  },
+  {
+    "group": "CD",
+    "source": "Habari RDC - Latest",
+    "url": "https://habarirdc.net/feed/"
+  },
+  {
+    "group": "CD",
+    "source": "Infos27 - Latest",
+    "url": "https://infos27.cd/feed/"
+  },
+  {
+    "group": "CD",
+    "source": "Kilalo Press - Latest",
+    "url": "https://kilalopress.net/feed/"
+  },
+  {
+    "group": "CD",
+    "source": "Kivu Morning Post - Latest",
+    "url": "https://kivumorningpost.com/feed"
+  },
+  {
+    "group": "CD",
+    "source": "Le Potentiel - Latest",
+    "url": "https://lepotentiel.cd/feed/"
+  },
+  {
+    "group": "CD",
+    "source": "Politico.cd - Latest",
+    "url": "https://www.politico.cd/feed/"
+  },
+  {
+    "group": "CD",
+    "source": "Scoop RDC - Latest",
+    "url": "https://scooprdc.net/feed/"
+  },
+  {
+    "group": "CF",
+    "source": "Corbeau News Centrafrique - Latest",
+    "url": "https://corbeaunews-centrafrique.org/feed/"
+  },
+  {
+    "group": "CF",
+    "source": "Journal de Bangui - Latest",
+    "url": "https://www.journaldebangui.com/feed"
+  },
+  {
+    "group": "CF",
+    "source": "Oubangui Médias - Latest",
+    "url": "https://oubanguimedias.com/feed/"
+  },
+  {
+    "group": "CF",
+    "source": "Radio Ndeke Luka - Latest",
+    "url": "https://www.radiondekeluka.org/feed"
+  },
+  {
+    "group": "CG",
+    "source": "Congopage - Latest",
+    "url": "https://www.congopage.com/spip.php?page=backend"
+  },
+  {
+    "group": "CG",
+    "source": "Journal de Brazza - Latest",
+    "url": "https://www.journaldebrazza.com/feed"
+  },
+  {
+    "group": "CG",
+    "source": "Les Dépêches de Brazzaville - Latest",
+    "url": "https://www.adiac-congo.com/rss.xml"
+  },
+  {
+    "group": "CG",
+    "source": "Vox Congo - Latest",
+    "url": "https://www.vox.cg/feed/"
+  },
+  {
+    "group": "CH",
+    "source": "Le Temps - Articles",
+    "url": "https://www.letemps.ch/articles.rss"
+  },
+  {
+    "group": "CH",
+    "source": "Neue Zürcher Zeitung - International",
+    "url": "https://www.nzz.ch/international.rss"
+  },
+  {
+    "group": "CH",
+    "source": "Neue Zürcher Zeitung - Schweiz",
+    "url": "https://www.nzz.ch/schweiz.rss"
+  },
+  {
+    "group": "CH",
+    "source": "Neue Zürcher Zeitung - Wirtschaft",
+    "url": "https://www.nzz.ch/wirtschaft.rss"
+  },
+  {
+    "group": "CH",
+    "source": "Schweizer Radio und Fernsehen - International",
+    "url": "https://www.srf.ch/news/bnf/rss/1922"
+  },
+  {
+    "group": "CH",
+    "source": "Schweizer Radio und Fernsehen - News",
+    "url": "https://www.srf.ch/news/bnf/rss/1646"
+  },
+  {
+    "group": "CH",
+    "source": "Schweizer Radio und Fernsehen - Wirtschaft",
+    "url": "https://www.srf.ch/news/bnf/rss/1926"
+  },
+  {
+    "group": "CI",
+    "source": "7info - Latest",
+    "url": "https://7info.ci/rss"
+  },
+  {
+    "group": "CI",
+    "source": "Afrikmag - Latest",
+    "url": "https://www.afrikmag.com/feed/"
+  },
+  {
+    "group": "CI",
+    "source": "Agence Ivoirienne de Presse - Latest",
+    "url": "https://www.aip.ci/feed/"
+  },
+  {
+    "group": "CI",
+    "source": "Le Banco - Latest",
+    "url": "https://lebanco.net/feed"
+  },
+  {
+    "group": "CI",
+    "source": "Linfodrome - Latest",
+    "url": "https://www.linfodrome.com/rss"
+  },
+  {
+    "group": "CI",
+    "source": "RTI Info - Latest",
+    "url": "https://www.rti.info/feed"
+  },
+  {
+    "group": "CI",
+    "source": "Yeclo - Latest",
+    "url": "https://www.yeclo.com/feed"
+  },
+  {
+    "group": "CL",
+    "source": "CIPER Chile - Latest",
+    "url": "https://www.ciperchile.cl/feed/"
+  },
+  {
+    "group": "CL",
+    "source": "Cooperativa - Latest",
+    "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml"
+  },
+  {
+    "group": "CL",
+    "source": "Diario Financiero - Latest",
+    "url": "https://www.df.cl/noticias/site/list/port/rss.xml"
+  },
+  {
+    "group": "CL",
+    "source": "El Ciudadano - Latest",
+    "url": "https://www.elciudadano.com/feed/"
+  },
+  {
+    "group": "CL",
+    "source": "Ex-Ante - Latest",
+    "url": "https://www.ex-ante.cl/feed/"
+  },
+  {
+    "group": "CL",
+    "source": "La Tercera - Latest",
+    "url": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "CL",
+    "source": "The Clinic - Latest",
+    "url": "https://www.theclinic.cl/feed/"
+  },
+  {
+    "group": "CM",
+    "source": "Actu Cameroun - Latest",
+    "url": "https://actucameroun.com/feed/"
+  },
+  {
+    "group": "CM",
+    "source": "Cameroon News Agency - Latest",
+    "url": "https://cameroonnewsagency.com/feed/"
+  },
+  {
+    "group": "CM",
+    "source": "Data Cameroon - Latest",
+    "url": "https://datacameroon.com/feed/"
+  },
+  {
+    "group": "CM",
+    "source": "Journal du Cameroun - Latest",
+    "url": "https://www.journalducameroun.com/feed/"
+  },
+  {
+    "group": "CM",
+    "source": "Le Bled Parle - Latest",
+    "url": "https://www.lebledparle.com/feed"
+  },
+  {
+    "group": "CM",
+    "source": "Mimi Mefo Info - Latest",
+    "url": "https://mimimefoinfos.com/feed/"
+  },
+  {
+    "group": "CN",
+    "source": "China Global Television Network - Business",
+    "url": "https://www.cgtn.com/subscribe/rss/section/business.xml"
+  },
+  {
+    "group": "CN",
+    "source": "China Global Television Network - China",
+    "url": "https://www.cgtn.com/subscribe/rss/section/china.xml"
+  },
+  {
+    "group": "CN",
+    "source": "China Global Television Network - World",
+    "url": "https://www.cgtn.com/subscribe/rss/section/world.xml"
+  },
+  {
+    "group": "CN",
+    "source": "Global Times - All news",
+    "url": "https://www.globaltimes.cn/rss/outbrain.xml"
+  },
+  {
+    "group": "CN",
+    "source": "Pandaily - Latest",
+    "url": "https://pandaily.com/feed/"
+  },
+  {
+    "group": "CN",
+    "source": "RADII - Latest",
+    "url": "https://radii.co/feed"
+  },
+  {
+    "group": "CN",
+    "source": "Sixth Tone - All news",
+    "url": "https://www.sixthtone.com/rss"
+  },
+  {
+    "group": "CN",
+    "source": "TechNode - Latest",
+    "url": "https://technode.com/feed/"
+  },
+  {
+    "group": "CO",
+    "source": "Caracol Radio - Latest",
+    "url": "https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "CO",
+    "source": "Colombia Reports - Latest",
+    "url": "https://colombiareports.com/feed/"
+  },
+  {
+    "group": "CO",
+    "source": "El Tiempo - Colombia",
+    "url": "https://www.eltiempo.com/rss/colombia.xml"
+  },
+  {
+    "group": "CO",
+    "source": "El Tiempo - Economy",
+    "url": "https://www.eltiempo.com/rss/economia.xml"
+  },
+  {
+    "group": "CO",
+    "source": "El Tiempo - Politics",
+    "url": "https://www.eltiempo.com/rss/politica.xml"
+  },
+  {
+    "group": "CO",
+    "source": "La República - Latest",
+    "url": "https://www.larepublica.co/rss/"
+  },
+  {
+    "group": "CO",
+    "source": "La Silla Vacía - Latest",
+    "url": "https://www.lasillavacia.com/rss"
+  },
+  {
+    "group": "CO",
+    "source": "Portafolio - Economy",
+    "url": "https://www.portafolio.co/rss/economia.xml"
+  },
+  {
+    "group": "CO",
+    "source": "Semana - Latest",
+    "url": "https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "CO",
+    "source": "Vanguardia - Latest",
+    "url": "https://www.vanguardia.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "CR",
+    "source": "AM Prensa - Latest",
+    "url": "https://amprensa.com/feed/"
+  },
+  {
+    "group": "CR",
+    "source": "Delfino.cr - Latest",
+    "url": "https://delfino.cr/feed"
+  },
+  {
+    "group": "CR",
+    "source": "El Financiero - Latest",
+    "url": "https://www.elfinancierocr.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "CR",
+    "source": "El Mundo CR - Latest",
+    "url": "https://www.elmundo.cr/feed/"
+  },
+  {
+    "group": "CR",
+    "source": "El Observador - Latest",
+    "url": "https://observador.cr/feed/"
+  },
+  {
+    "group": "CR",
+    "source": "La Nación - Latest",
+    "url": "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "CR",
+    "source": "La Teja - Latest",
+    "url": "https://www.lateja.cr/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "CR",
+    "source": "Q Costa Rica - Latest",
+    "url": "https://qcostarica.com/feed/"
+  },
+  {
+    "group": "CR",
+    "source": "Semanario Universidad - Latest",
+    "url": "https://semanariouniversidad.com/feed/"
+  },
+  {
+    "group": "CR",
+    "source": "The Tico Times - Latest",
+    "url": "https://ticotimes.net/feed"
+  },
+  {
+    "group": "CU",
+    "source": "14ymedio - Latest",
+    "url": "https://www.14ymedio.com/rss/"
+  },
+  {
+    "group": "CU",
+    "source": "Escambray - Latest",
+    "url": "https://www.escambray.cu/feed/"
+  },
+  {
+    "group": "CU",
+    "source": "Granma - English",
+    "url": "https://en.granma.cu/feed"
+  },
+  {
+    "group": "CU",
+    "source": "Granma - Latest",
+    "url": "https://www.granma.cu/feed"
+  },
+  {
+    "group": "CU",
+    "source": "OnCuba News - Latest",
+    "url": "https://oncubanews.com/feed/"
+  },
+  {
+    "group": "CU",
+    "source": "Prensa Latina - English",
+    "url": "https://www.plenglish.com/feed/"
+  },
+  {
+    "group": "CU",
+    "source": "Prensa Latina - Latest",
+    "url": "https://www.prensa-latina.cu/feed/"
+  },
+  {
+    "group": "CU",
+    "source": "Trabajadores - Latest",
+    "url": "https://www.trabajadores.cu/feed/"
+  },
+  {
+    "group": "CU",
+    "source": "elTOQUE - Latest",
+    "url": "https://eltoque.com/feed"
+  },
+  {
+    "group": "CV",
+    "source": "A Nação - Latest",
+    "url": "https://anacao.cv/feed/"
+  },
+  {
+    "group": "CV",
+    "source": "Balai - Latest",
+    "url": "https://www.balai.cv/feed/"
+  },
+  {
+    "group": "CV",
+    "source": "Expresso das Ilhas - Latest",
+    "url": "https://expressodasilhas.cv/rss"
+  },
+  {
+    "group": "CV",
+    "source": "Mindelinsite - Latest",
+    "url": "https://www.mindelinsite.com/feed/"
+  },
+  {
+    "group": "CV",
+    "source": "Notícias do Norte - Latest",
+    "url": "https://noticiasdonorte.publ.cv/feed/"
+  },
+  {
+    "group": "CY",
+    "source": "Alpha News - Latest",
+    "url": "https://www.alphanews.live/feed"
+  },
+  {
+    "group": "CY",
+    "source": "Cyprus Times - Latest",
+    "url": "https://cyprustimes.com/feed/"
+  },
+  {
+    "group": "CY",
+    "source": "Financial Mirror - Latest",
+    "url": "https://www.financialmirror.com/feed/"
+  },
+  {
+    "group": "CY",
+    "source": "Omega Live - Latest",
+    "url": "https://www.omegalive.com.cy/feed/"
+  },
+  {
+    "group": "CY",
+    "source": "Phileleftheros - Latest",
+    "url": "https://www.philenews.com/feed/"
+  },
+  {
+    "group": "CY",
+    "source": "Politis - Latest",
+    "url": "https://politis.com.cy/feed/"
+  },
+  {
+    "group": "CY",
+    "source": "Sigma Live - Latest",
+    "url": "https://www.sigmalive.com/rss"
+  },
+  {
+    "group": "CZ",
+    "source": "Aktuálně.cz - Zprávy",
+    "url": "https://zpravy.aktualne.cz/rss/"
+  },
+  {
+    "group": "CZ",
+    "source": "Deník.cz - Vše",
+    "url": "https://www.denik.cz/rss/vse.xml"
+  },
+  {
+    "group": "CZ",
+    "source": "Echo24 - Nejnovější",
+    "url": "https://www.echo24.cz/rss/s"
+  },
+  {
+    "group": "CZ",
+    "source": "Expats.cz - Latest news",
+    "url": "https://www.expats.cz/feed/"
+  },
+  {
+    "group": "CZ",
+    "source": "FORUM 24 - Nejnovější",
+    "url": "https://www.forum24.cz/feed"
+  },
+  {
+    "group": "CZ",
+    "source": "Hospodářské noviny - Vše",
+    "url": "https://hn.cz/?m=rss"
+  },
+  {
+    "group": "CZ",
+    "source": "Radio Prague International - Latest articles (English)",
+    "url": "https://english.radio.cz/rcz-rss/en"
+  },
+  {
+    "group": "CZ",
+    "source": "Seznam Zprávy - Nejnovější",
+    "url": "https://www.seznamzpravy.cz/rss"
+  },
+  {
+    "group": "CZ",
+    "source": "iROZHLAS (Český rozhlas) - Zprávy",
+    "url": "https://www.irozhlas.cz/rss/irozhlas"
+  },
+  {
+    "group": "CZ",
+    "source": "ČT24 (Česká televize) - Hlavní zprávy",
+    "url": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy"
+  },
+  {
+    "group": "DE",
+    "source": "Deutsche Welle - Europe",
+    "url": "https://rss.dw.com/rdf/rss-en-eu"
+  },
+  {
+    "group": "DE",
+    "source": "Deutsche Welle - Top stories",
+    "url": "https://rss.dw.com/rdf/rss-en-top"
+  },
+  {
+    "group": "DE",
+    "source": "Deutsche Welle - World",
+    "url": "https://rss.dw.com/rdf/rss-en-world"
+  },
+  {
+    "group": "DE",
+    "source": "Die Welt - Politik",
+    "url": "https://www.welt.de/feeds/section/politik.rss"
+  },
+  {
+    "group": "DE",
+    "source": "Die Welt - Topnews",
+    "url": "https://www.welt.de/feeds/topnews.rss"
+  },
+  {
+    "group": "DE",
+    "source": "Die Welt - Wirtschaft",
+    "url": "https://www.welt.de/feeds/section/wirtschaft.rss"
+  },
+  {
+    "group": "DE",
+    "source": "Die Zeit - Gesellschaft",
+    "url": "https://newsfeed.zeit.de/gesellschaft/index"
+  },
+  {
+    "group": "DE",
+    "source": "Die Zeit - Startseite",
+    "url": "https://newsfeed.zeit.de/index"
+  },
+  {
+    "group": "DE",
+    "source": "Die Zeit - Wirtschaft",
+    "url": "https://newsfeed.zeit.de/wirtschaft/index"
+  },
+  {
+    "group": "DE",
+    "source": "Frankfurter Allgemeine Zeitung - Aktuell",
+    "url": "https://www.faz.net/rss/aktuell/"
+  },
+  {
+    "group": "DE",
+    "source": "Frankfurter Allgemeine Zeitung - Politik",
+    "url": "https://www.faz.net/rss/aktuell/politik/"
+  },
+  {
+    "group": "DE",
+    "source": "Frankfurter Allgemeine Zeitung - Wirtschaft",
+    "url": "https://www.faz.net/rss/aktuell/wirtschaft/"
+  },
+  {
+    "group": "DE",
+    "source": "Handelsblatt - Top-Themen",
+    "url": "https://www.handelsblatt.com/contentexport/feed/top-themen"
+  },
+  {
+    "group": "DE",
+    "source": "Spiegel Online - Ausland",
+    "url": "https://www.spiegel.de/ausland/index.rss"
+  },
+  {
+    "group": "DE",
+    "source": "Spiegel Online - Panorama",
+    "url": "https://www.spiegel.de/panorama/index.rss"
+  },
+  {
+    "group": "DE",
+    "source": "Spiegel Online - Wirtschaft",
+    "url": "https://www.spiegel.de/wirtschaft/index.rss"
+  },
+  {
+    "group": "DE",
+    "source": "Süddeutsche Zeitung - Politik",
+    "url": "https://rss.sueddeutsche.de/rss/Politik"
+  },
+  {
+    "group": "DE",
+    "source": "Süddeutsche Zeitung - Topthemen",
+    "url": "https://rss.sueddeutsche.de/rss/Topthemen"
+  },
+  {
+    "group": "DE",
+    "source": "Süddeutsche Zeitung - Wirtschaft",
+    "url": "https://rss.sueddeutsche.de/rss/Wirtschaft"
+  },
+  {
+    "group": "DE",
+    "source": "Tagesschau (ARD) - Ausland",
+    "url": "https://www.tagesschau.de/ausland/index~rss2.xml"
+  },
+  {
+    "group": "DE",
+    "source": "Tagesschau (ARD) - Inland",
+    "url": "https://www.tagesschau.de/inland/index~rss2.xml"
+  },
+  {
+    "group": "DE",
+    "source": "Tagesschau (ARD) - Startseite",
+    "url": "https://www.tagesschau.de/index~rss2.xml"
+  },
+  {
+    "group": "DE",
+    "source": "heise online - News",
+    "url": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  {
+    "group": "DE",
+    "source": "heise online - Top-News",
+    "url": "https://www.heise.de/rss/heise-top-atom.xml"
+  },
+  {
+    "group": "DE",
+    "source": "n-tv - Nachrichten",
+    "url": "https://www.n-tv.de/rss"
+  },
+  {
+    "group": "DJ",
+    "source": "Human Village - Latest",
+    "url": "https://human-village.org/spip.php?page=backend"
+  },
+  {
+    "group": "DJ",
+    "source": "La Nation - Latest",
+    "url": "https://www.lanation.dj/feed/"
+  },
+  {
+    "group": "DJ",
+    "source": "Radio Télévision de Djibouti - Latest",
+    "url": "https://www.rtd.dj/feed/"
+  },
+  {
+    "group": "DK",
+    "source": "Altinget - Seneste",
+    "url": "https://www.altinget.dk/rss"
+  },
+  {
+    "group": "DK",
+    "source": "Berlingske - Seneste",
+    "url": "https://www.berlingske.dk/content/rss"
+  },
+  {
+    "group": "DK",
+    "source": "Børsen - Seneste nyt",
+    "url": "https://borsen.dk/rss"
+  },
+  {
+    "group": "DK",
+    "source": "Dagbladet Information - Nyheder",
+    "url": "https://www.information.dk/feed"
+  },
+  {
+    "group": "DK",
+    "source": "Danmarks Radio - Indland",
+    "url": "https://www.dr.dk/nyheder/service/feeds/indland"
+  },
+  {
+    "group": "DK",
+    "source": "Danmarks Radio - Penge",
+    "url": "https://www.dr.dk/nyheder/service/feeds/penge"
+  },
+  {
+    "group": "DK",
+    "source": "Danmarks Radio - Udland",
+    "url": "https://www.dr.dk/nyheder/service/feeds/udland"
+  },
+  {
+    "group": "DK",
+    "source": "Jyllands-Posten - Seneste",
+    "url": "https://feeds.jp.dk/jp/seneste"
+  },
+  {
+    "group": "DK",
+    "source": "Politiken - Seneste nyt",
+    "url": "https://politiken.dk/rss/senestenyt.rss"
+  },
+  {
+    "group": "DK",
+    "source": "The Local Denmark - All news",
+    "url": "https://feeds.thelocal.com/rss/builder/dk"
+  },
+  {
+    "group": "DM",
+    "source": "Dominica News Online - Latest",
+    "url": "https://dominicanewsonline.com/news/feed/"
+  },
+  {
+    "group": "DM",
+    "source": "Nature Isle News - Latest",
+    "url": "https://natureisle.news/feed"
+  },
+  {
+    "group": "DO",
+    "source": "CDN - Latest",
+    "url": "https://cdn.com.do/feed/"
+  },
+  {
+    "group": "DO",
+    "source": "Diario Libre - Front page",
+    "url": "https://www.diariolibre.com/rss/portada.xml"
+  },
+  {
+    "group": "DO",
+    "source": "Dominican Today - Latest",
+    "url": "https://dominicantoday.com/feed/"
+  },
+  {
+    "group": "DO",
+    "source": "El Dinero - Latest",
+    "url": "https://eldinero.com.do/feed/"
+  },
+  {
+    "group": "DO",
+    "source": "El Día - Latest",
+    "url": "https://eldia.com.do/feed/"
+  },
+  {
+    "group": "DO",
+    "source": "El Nuevo Diario - Latest",
+    "url": "https://elnuevodiario.com.do/feed/"
+  },
+  {
+    "group": "DO",
+    "source": "N Digital - Latest",
+    "url": "https://n.com.do/feed/"
+  },
+  {
+    "group": "DO",
+    "source": "Noticias SIN - Latest",
+    "url": "https://noticiassin.com/feed/"
+  },
+  {
+    "group": "DZ",
+    "source": "Algérie 360 - Latest",
+    "url": "https://www.algerie360.com/feed/"
+  },
+  {
+    "group": "DZ",
+    "source": "Algérie Eco - Latest",
+    "url": "https://www.algerie-eco.com/feed/"
+  },
+  {
+    "group": "DZ",
+    "source": "Algérie Patriotique - Latest",
+    "url": "https://www.algeriepatriotique.com/feed/"
+  },
+  {
+    "group": "DZ",
+    "source": "Echorouk - Latest",
+    "url": "https://www.echoroukonline.com/feed"
+  },
+  {
+    "group": "DZ",
+    "source": "Ennahar - Latest",
+    "url": "https://www.ennaharonline.com/feed/"
+  },
+  {
+    "group": "DZ",
+    "source": "Le Matin d'Algérie - Latest",
+    "url": "https://www.lematindalgerie.com/feed/"
+  },
+  {
+    "group": "DZ",
+    "source": "Observ'Algérie - Latest",
+    "url": "https://www.observalgerie.com/feed/"
+  },
+  {
+    "group": "DZ",
+    "source": "Tout sur l'Algérie - Latest",
+    "url": "https://www.tsa-algerie.com/feed/"
+  },
+  {
+    "group": "EC",
+    "source": "Ecuador Chequea - Latest",
+    "url": "https://ecuadorchequea.com/feed/"
+  },
+  {
+    "group": "EC",
+    "source": "El Comercio - Latest",
+    "url": "https://www.elcomercio.com/feed/"
+  },
+  {
+    "group": "EC",
+    "source": "El Diario - Latest",
+    "url": "https://www.eldiario.ec/feed/"
+  },
+  {
+    "group": "EC",
+    "source": "El Mercurio - Latest",
+    "url": "https://elmercurio.com.ec/feed/"
+  },
+  {
+    "group": "EC",
+    "source": "El Universo - Latest",
+    "url": "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "EC",
+    "source": "La República - Latest",
+    "url": "https://www.larepublica.ec/feed/"
+  },
+  {
+    "group": "EE",
+    "source": "Estonian World - Latest",
+    "url": "https://estonianworld.com/feed/"
+  },
+  {
+    "group": "EE",
+    "source": "Postimees - Latest",
+    "url": "https://www.postimees.ee/rss"
+  },
+  {
+    "group": "EE",
+    "source": "Postimees - News (English)",
+    "url": "https://news.postimees.ee/rss"
+  },
+  {
+    "group": "EE",
+    "source": "Äripäev - Latest",
+    "url": "https://www.aripaev.ee/rss"
+  },
+  {
+    "group": "EE",
+    "source": "Õhtuleht - Latest",
+    "url": "https://www.ohtuleht.ee/rss"
+  },
+  {
+    "group": "ER",
+    "source": "Awate - Latest",
+    "url": "https://awate.com/feed/"
+  },
+  {
+    "group": "ER",
+    "source": "Shabait - Latest",
+    "url": "https://shabait.com/feed/"
+  },
+  {
+    "group": "ES",
+    "source": "20minutos - Portada",
+    "url": "https://www.20minutos.es/rss/"
+  },
+  {
+    "group": "ES",
+    "source": "ABC (España) - España",
+    "url": "https://www.abc.es/rss/2.0/espana/"
+  },
+  {
+    "group": "ES",
+    "source": "ABC (España) - Internacional",
+    "url": "https://www.abc.es/rss/2.0/internacional/"
+  },
+  {
+    "group": "ES",
+    "source": "ABC (España) - Portada",
+    "url": "https://www.abc.es/rss/2.0/portada/"
+  },
+  {
+    "group": "ES",
+    "source": "El Mundo - Economía",
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/economia.xml"
+  },
+  {
+    "group": "ES",
+    "source": "El Mundo - España",
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
+  },
+  {
+    "group": "ES",
+    "source": "El Mundo - Internacional",
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml"
+  },
+  {
+    "group": "ES",
+    "source": "El País - English",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
+  },
+  {
+    "group": "ES",
+    "source": "El País - España",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"
+  },
+  {
+    "group": "ES",
+    "source": "El País - Internacional",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"
+  },
+  {
+    "group": "ES",
+    "source": "La Vanguardia - Home",
+    "url": "https://www.lavanguardia.com/rss/home.xml"
+  },
+  {
+    "group": "ES",
+    "source": "La Vanguardia - Internacional",
+    "url": "https://www.lavanguardia.com/rss/internacional.xml"
+  },
+  {
+    "group": "ES",
+    "source": "La Vanguardia - Política",
+    "url": "https://www.lavanguardia.com/rss/politica.xml"
+  },
+  {
+    "group": "ET",
+    "source": "Addis Fortune - Latest",
+    "url": "https://addisfortune.news/feed/"
+  },
+  {
+    "group": "ET",
+    "source": "Capital Ethiopia - Latest",
+    "url": "https://www.capitalethiopia.com/feed/"
+  },
+  {
+    "group": "ET",
+    "source": "Ethiopia Insight - Latest",
+    "url": "https://www.ethiopia-insight.com/feed/"
+  },
+  {
+    "group": "ET",
+    "source": "Ethiopia Observer - Latest",
+    "url": "https://www.ethiopiaobserver.com/feed/"
+  },
+  {
+    "group": "ET",
+    "source": "Fana Broadcasting Corporate - English",
+    "url": "https://www.fanabc.com/english/feed/"
+  },
+  {
+    "group": "ET",
+    "source": "Fana Broadcasting Corporate - Latest",
+    "url": "https://www.fanabc.com/feed/"
+  },
+  {
+    "group": "ET",
+    "source": "Wazema Radio - Latest",
+    "url": "https://wazemaradio.com/feed/"
+  },
+  {
+    "group": "FI",
+    "source": "Helsingin Sanomat - Tuoreimmat",
+    "url": "https://www.hs.fi/rss/tuoreimmat.xml"
+  },
+  {
+    "group": "FI",
+    "source": "Hufvudstadsbladet - Senaste",
+    "url": "https://www.hbl.fi/feeds/feed.xml"
+  },
+  {
+    "group": "FI",
+    "source": "Ilta-Sanomat - Tuoreimmat",
+    "url": "https://www.is.fi/rss/tuoreimmat.xml"
+  },
+  {
+    "group": "FI",
+    "source": "Iltalehti - Tuoreimmat",
+    "url": "https://www.iltalehti.fi/rss.xml"
+  },
+  {
+    "group": "FI",
+    "source": "Kauppalehti - Pääuutiset",
+    "url": "https://feeds.kauppalehti.fi/rss/main"
+  },
+  {
+    "group": "FI",
+    "source": "MTV Uutiset - Uusimmat",
+    "url": "https://www.mtvuutiset.fi/api/feed/rss/mtv_uusimmat_100"
+  },
+  {
+    "group": "FI",
+    "source": "Turun Sanomat - Etusivu",
+    "url": "https://www.ts.fi/rss.xml"
+  },
+  {
+    "group": "FI",
+    "source": "Verkkouutiset - Uusimmat",
+    "url": "https://www.verkkouutiset.fi/feed/"
+  },
+  {
+    "group": "FI",
+    "source": "Yleisradio - Kotimaa",
+    "url": "https://yle.fi/rss/t/18-34837/fi"
+  },
+  {
+    "group": "FI",
+    "source": "Yleisradio - News (English)",
+    "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
+  },
+  {
+    "group": "FI",
+    "source": "Yleisradio - Pääuutiset",
+    "url": "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"
+  },
+  {
+    "group": "FI",
+    "source": "Yleisradio - Svenska Yle: Senaste nytt",
+    "url": "https://svenska.yle.fi/rss/senaste-nytt"
+  },
+  {
+    "group": "FJ",
+    "source": "Fiji Broadcasting Corporation - Latest",
+    "url": "https://www.fbcnews.com.fj/feed/"
+  },
+  {
+    "group": "FJ",
+    "source": "Islands Business - Latest",
+    "url": "https://islandsbusiness.com/feed/"
+  },
+  {
+    "group": "FR",
+    "source": "20 Minutes - À la une",
+    "url": "https://www.20minutes.fr/feeds/rss-une.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Euronews - News (English)",
+    "url": "https://www.euronews.com/rss?format=mrss&level=theme&name=news"
+  },
+  {
+    "group": "FR",
+    "source": "France 24 - Africa",
+    "url": "https://www.france24.com/en/africa/rss"
+  },
+  {
+    "group": "FR",
+    "source": "France 24 - Middle East",
+    "url": "https://www.france24.com/en/middle-east/rss"
+  },
+  {
+    "group": "FR",
+    "source": "France 24 - World",
+    "url": "https://www.france24.com/en/rss"
+  },
+  {
+    "group": "FR",
+    "source": "La Gazette Crypto - Actualités crypto et blockchain",
+    "url": "https://lagazettecrypto.fr/feed/"
+  },
+  {
+    "group": "FR",
+    "source": "La Gazette IA - Actualités en intelligence artificielle",
+    "url": "https://lagazetteia.fr/feed/"
+  },
+  {
+    "group": "FR",
+    "source": "Le Figaro - Actualités",
+    "url": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Le Figaro - International",
+    "url": "https://www.lefigaro.fr/rss/figaro_international.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Le Figaro - Économie",
+    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Le Monde - Europe",
+    "url": "https://www.lemonde.fr/europe/rss_full.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Le Monde - À la une",
+    "url": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Le Monde - Économie",
+    "url": "https://www.lemonde.fr/economie/rss_full.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Libération - All articles",
+    "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml"
+  },
+  {
+    "group": "FR",
+    "source": "Radio France Internationale - English",
+    "url": "https://www.rfi.fr/en/rss"
+  },
+  {
+    "group": "FR",
+    "source": "Radio France Internationale - Français",
+    "url": "https://www.rfi.fr/fr/rss"
+  },
+  {
+    "group": "FR",
+    "source": "franceinfo (France Télévisions) - Les titres",
+    "url": "https://www.francetvinfo.fr/titres.rss"
+  },
+  {
+    "group": "FR",
+    "source": "franceinfo (France Télévisions) - Monde",
+    "url": "https://www.francetvinfo.fr/monde.rss"
+  },
+  {
+    "group": "FR",
+    "source": "franceinfo (France Télévisions) - Politique",
+    "url": "https://www.francetvinfo.fr/politique.rss"
+  },
+  {
+    "group": "GA",
+    "source": "Agence Gabonaise de Presse - Latest",
+    "url": "https://agpgabon.ga/feed/"
+  },
+  {
+    "group": "GA",
+    "source": "Direct Infos Gabon - Latest",
+    "url": "https://directinfosgabon.com/feed/"
+  },
+  {
+    "group": "GA",
+    "source": "Gabon Eco - Latest",
+    "url": "https://www.gaboneco.com/feed/"
+  },
+  {
+    "group": "GA",
+    "source": "Gabonactu - Latest",
+    "url": "https://gabonactu.com/feed/"
+  },
+  {
+    "group": "GA",
+    "source": "Gabonmediatime - Latest",
+    "url": "https://www.gabonmediatime.com/feed/"
+  },
+  {
+    "group": "GA",
+    "source": "Gabonreview - Latest",
+    "url": "https://www.gabonreview.com/feed/"
+  },
+  {
+    "group": "GB",
+    "source": "Carbon Brief - Latest",
+    "url": "https://www.carbonbrief.org/feed/"
+  },
+  {
+    "group": "GB",
+    "source": "Daily Express - News",
+    "url": "https://www.express.co.uk/posts/rss/77/news"
+  },
+  {
+    "group": "GB",
+    "source": "Daily Express - Politics",
+    "url": "https://www.express.co.uk/posts/rss/139/politics"
+  },
+  {
+    "group": "GB",
+    "source": "Daily Express - World",
+    "url": "https://www.express.co.uk/posts/rss/78/world"
+  },
+  {
+    "group": "GB",
+    "source": "Sky News - Home",
+    "url": "https://feeds.skynews.com/feeds/rss/home.xml"
+  },
+  {
+    "group": "GB",
+    "source": "Sky News - UK",
+    "url": "https://feeds.skynews.com/feeds/rss/uk.xml"
+  },
+  {
+    "group": "GB",
+    "source": "Sky News - World",
+    "url": "https://feeds.skynews.com/feeds/rss/world.xml"
+  },
+  {
+    "group": "GB",
+    "source": "The Economist - Europe",
+    "url": "https://www.economist.com/europe/rss.xml"
+  },
+  {
+    "group": "GB",
+    "source": "The Economist - International",
+    "url": "https://www.economist.com/international/rss.xml"
+  },
+  {
+    "group": "GB",
+    "source": "The Economist - Middle East and Africa",
+    "url": "https://www.economist.com/middle-east-and-africa/rss.xml"
+  },
+  {
+    "group": "GB",
+    "source": "The Guardian - Business",
+    "url": "https://www.theguardian.com/business/rss"
+  },
+  {
+    "group": "GB",
+    "source": "The Guardian - Technology",
+    "url": "https://www.theguardian.com/technology/rss"
+  },
+  {
+    "group": "GB",
+    "source": "The Guardian - World News",
+    "url": "https://www.theguardian.com/world/rss"
+  },
+  {
+    "group": "GB",
+    "source": "The Independent - Business",
+    "url": "https://www.independent.co.uk/news/business/rss"
+  },
+  {
+    "group": "GB",
+    "source": "The Independent - Europe",
+    "url": "https://www.independent.co.uk/news/world/europe/rss"
+  },
+  {
+    "group": "GB",
+    "source": "The Independent - UK",
+    "url": "https://www.independent.co.uk/news/uk/rss"
+  },
+  {
+    "group": "GD",
+    "source": "NOW Grenada - Latest",
+    "url": "https://www.nowgrenada.com/feed/"
+  },
+  {
+    "group": "GE",
+    "source": "Civil.ge - Latest (Georgian)",
+    "url": "https://civil.ge/ka/feed"
+  },
+  {
+    "group": "GE",
+    "source": "JAMnews - Latest",
+    "url": "https://jam-news.net/feed/"
+  },
+  {
+    "group": "GE",
+    "source": "Netgazeti - Latest",
+    "url": "https://netgazeti.ge/feed/"
+  },
+  {
+    "group": "GE",
+    "source": "Publika - Latest",
+    "url": "https://publika.ge/feed/"
+  },
+  {
+    "group": "GH",
+    "source": "3News - Latest",
+    "url": "https://3news.com/feed/"
+  },
+  {
+    "group": "GH",
+    "source": "Adom Online - Latest",
+    "url": "https://www.adomonline.com/feed/"
+  },
+  {
+    "group": "GH",
+    "source": "Ghanaian Times - Latest",
+    "url": "https://www.ghanaiantimes.com.gh/feed/"
+  },
+  {
+    "group": "GH",
+    "source": "Graphic Online - Latest",
+    "url": "https://www.graphic.com.gh/news.feed?type=rss"
+  },
+  {
+    "group": "GH",
+    "source": "MyJoyOnline - Latest",
+    "url": "https://www.myjoyonline.com/feed/"
+  },
+  {
+    "group": "GH",
+    "source": "Starr FM - Latest",
+    "url": "https://starrfm.com.gh/feed/"
+  },
+  {
+    "group": "GH",
+    "source": "YEN.com.gh - Latest",
+    "url": "https://yen.com.gh/rss/all.rss"
+  },
+  {
+    "group": "GM",
+    "source": "Foroyaa - Latest",
+    "url": "https://foroyaa.net/feed/"
+  },
+  {
+    "group": "GM",
+    "source": "Kerr Fatou - Latest",
+    "url": "https://kerrfatou.com/feed/"
+  },
+  {
+    "group": "GM",
+    "source": "The Alkamba Times - Latest",
+    "url": "https://alkambatimes.com/feed"
+  },
+  {
+    "group": "GN",
+    "source": "Guinee114 - Latest",
+    "url": "https://guinee114.com/feed/"
+  },
+  {
+    "group": "GN",
+    "source": "Guinee360 - Latest",
+    "url": "https://www.guinee360.com/feed/"
+  },
+  {
+    "group": "GN",
+    "source": "Guinee7 - Latest",
+    "url": "https://www.guinee7.com/feed/"
+  },
+  {
+    "group": "GN",
+    "source": "Guineenews - Latest",
+    "url": "https://guineenews.org/feed/"
+  },
+  {
+    "group": "GN",
+    "source": "Guinéematin - Latest",
+    "url": "https://guineematin.com/feed/"
+  },
+  {
+    "group": "GN",
+    "source": "Mediaguinee - Latest",
+    "url": "https://mediaguinee.com/feed"
+  },
+  {
+    "group": "GN",
+    "source": "Mosaique Guinée - Latest",
+    "url": "https://mosaiqueguinee.com/feed/"
+  },
+  {
+    "group": "GN",
+    "source": "Visionguinee - Latest",
+    "url": "https://www.visionguinee.info/feed/"
+  },
+  {
+    "group": "GQ",
+    "source": "Diario Rombe - Latest",
+    "url": "https://www.diariorombe.es/feed/"
+  },
+  {
+    "group": "GQ",
+    "source": "Radio Macuto - Latest",
+    "url": "https://www.radiomacuto.net/feed/"
+  },
+  {
+    "group": "GQ",
+    "source": "Real Equatorial Guinea - Latest",
+    "url": "https://realequatorialguinea.com/feed/"
+  },
+  {
+    "group": "GR",
+    "source": "Efimerida ton Syntakton - Latest",
+    "url": "https://www.efsyn.gr/rss.xml"
+  },
+  {
+    "group": "GR",
+    "source": "Hellenic Broadcasting Corporation - Latest",
+    "url": "https://www.ertnews.gr/feed/"
+  },
+  {
+    "group": "GR",
+    "source": "Kathimerini - English edition",
+    "url": "https://www.ekathimerini.com/infeeds/rss/nx-rss-feed.xml"
+  },
+  {
+    "group": "GR",
+    "source": "Kathimerini - Latest",
+    "url": "https://www.kathimerini.gr/infeeds/rss/nx-rss-feed.xml"
+  },
+  {
+    "group": "GR",
+    "source": "Keep Talking Greece - Latest",
+    "url": "https://www.keeptalkinggreece.com/feed/"
+  },
+  {
+    "group": "GR",
+    "source": "Naftemporiki - Latest",
+    "url": "https://www.naftemporiki.gr/feed/"
+  },
+  {
+    "group": "GR",
+    "source": "Proto Thema - Latest",
+    "url": "https://www.protothema.gr/rss/"
+  },
+  {
+    "group": "GR",
+    "source": "Ta Nea - Latest",
+    "url": "https://www.tanea.gr/feed/"
+  },
+  {
+    "group": "GR",
+    "source": "iefimerida - Latest",
+    "url": "https://www.iefimerida.gr/rss.xml"
+  },
+  {
+    "group": "GR",
+    "source": "in.gr - Latest",
+    "url": "https://www.in.gr/feed/"
+  },
+  {
+    "group": "GT",
+    "source": "Agencia Ocote - Latest",
+    "url": "https://www.agenciaocote.com/feed/"
+  },
+  {
+    "group": "GT",
+    "source": "ConCriterio - Latest",
+    "url": "https://concriterio.gt/feed/"
+  },
+  {
+    "group": "GT",
+    "source": "Emisoras Unidas - Latest",
+    "url": "https://emisorasunidas.com/feed/"
+  },
+  {
+    "group": "GT",
+    "source": "La Hora - Latest",
+    "url": "https://lahora.gt/feed/"
+  },
+  {
+    "group": "GT",
+    "source": "Prensa Comunitaria - Latest",
+    "url": "https://prensacomunitaria.org/feed/"
+  },
+  {
+    "group": "GT",
+    "source": "Prensa Libre - Latest",
+    "url": "https://www.prensalibre.com/feed/"
+  },
+  {
+    "group": "GT",
+    "source": "República - Latest",
+    "url": "https://republica.gt/feed"
+  },
+  {
+    "group": "GW",
+    "source": "Agência de Notícias da Guiné - Latest",
+    "url": "https://ang.gw/feed"
+  },
+  {
+    "group": "GW",
+    "source": "Conosaba do Porto - Latest",
+    "url": "https://conosaba.blogspot.com/feeds/posts/default"
+  },
+  {
+    "group": "GW",
+    "source": "O Democrata - Latest",
+    "url": "https://www.odemocratagb.com/?feed=rss2"
+  },
+  {
+    "group": "GY",
+    "source": "Demerara Waves - Latest",
+    "url": "https://demerarawaves.com/feed/"
+  },
+  {
+    "group": "GY",
+    "source": "Department of Public Information - Latest",
+    "url": "https://dpi.gov.gy/feed/"
+  },
+  {
+    "group": "GY",
+    "source": "Guyana Chronicle - Latest",
+    "url": "https://guyanachronicle.com/feed/"
+  },
+  {
+    "group": "GY",
+    "source": "Guyana Times - Latest",
+    "url": "https://guyanatimesgy.com/feed/"
+  },
+  {
+    "group": "GY",
+    "source": "Kaieteur News - Latest",
+    "url": "https://www.kaieteurnewsonline.com/feed/"
+  },
+  {
+    "group": "GY",
+    "source": "OilNOW - Latest",
+    "url": "https://oilnow.gy/feed/"
+  },
+  {
+    "group": "GY",
+    "source": "Village Voice - Latest",
+    "url": "https://villagevoicenews.com/feed/"
+  },
+  {
+    "group": "GY",
+    "source": "iNews Guyana - Latest",
+    "url": "https://www.inewsguyana.com/feed/"
+  },
+  {
+    "group": "HN",
+    "source": "Contracorriente - Latest",
+    "url": "https://contracorriente.red/feed/"
+  },
+  {
+    "group": "HN",
+    "source": "Criterio.hn - Latest",
+    "url": "https://criterio.hn/feed/"
+  },
+  {
+    "group": "HN",
+    "source": "El Pulso - Latest",
+    "url": "https://elpulso.hn/feed/"
+  },
+  {
+    "group": "HN",
+    "source": "HCH - Latest",
+    "url": "https://hch.tv/feed/"
+  },
+  {
+    "group": "HN",
+    "source": "Hondudiario - Latest",
+    "url": "https://hondudiario.com/feed/"
+  },
+  {
+    "group": "HN",
+    "source": "Proceso Digital - Latest",
+    "url": "https://proceso.hn/feed/"
+  },
+  {
+    "group": "HR",
+    "source": "24sata - Latest",
+    "url": "https://www.24sata.hr/feeds/aktualno.xml"
+  },
+  {
+    "group": "HR",
+    "source": "Dnevnik.hr - Latest",
+    "url": "https://dnevnik.hr/assets/feed/articles/"
+  },
+  {
+    "group": "HR",
+    "source": "Jutarnji list - Latest",
+    "url": "https://www.jutarnji.hr/feed"
+  },
+  {
+    "group": "HR",
+    "source": "Net.hr - Latest",
+    "url": "https://net.hr/feed"
+  },
+  {
+    "group": "HR",
+    "source": "Novi list - Latest",
+    "url": "https://www.novilist.hr/feed/"
+  },
+  {
+    "group": "HR",
+    "source": "Poslovni dnevnik - Latest",
+    "url": "https://www.poslovni.hr/feed"
+  },
+  {
+    "group": "HR",
+    "source": "Slobodna Dalmacija - Latest",
+    "url": "https://slobodnadalmacija.hr/feed"
+  },
+  {
+    "group": "HR",
+    "source": "Telegram.hr - Latest",
+    "url": "https://www.telegram.hr/feed/"
+  },
+  {
+    "group": "HR",
+    "source": "Total Croatia News - Latest",
+    "url": "https://total-croatia-news.com/feed/"
+  },
+  {
+    "group": "HR",
+    "source": "Tportal - Latest",
+    "url": "https://www.tportal.hr/rss"
+  },
+  {
+    "group": "HR",
+    "source": "Večernji list - Latest",
+    "url": "https://www.vecernji.hr/feeds/latest"
+  },
+  {
+    "group": "HT",
+    "source": "AlterPresse - Latest",
+    "url": "https://www.alterpresse.org/spip.php?page=backend"
+  },
+  {
+    "group": "HT",
+    "source": "Haiti Libre - English",
+    "url": "https://www.haitilibre.com/rss-flash-en.xml"
+  },
+  {
+    "group": "HT",
+    "source": "Haiti Libre - Latest",
+    "url": "https://www.haitilibre.com/rss-flash.xml"
+  },
+  {
+    "group": "HT",
+    "source": "Haiti Standard - Latest",
+    "url": "https://haitistandard.com/feed/"
+  },
+  {
+    "group": "HT",
+    "source": "Juno7 - Latest",
+    "url": "https://www.juno7.ht/feed/"
+  },
+  {
+    "group": "HT",
+    "source": "Le Nouvelliste - Latest",
+    "url": "https://lenouvelliste.com/rss"
+  },
+  {
+    "group": "HT",
+    "source": "Radio Télévision Caraïbes - Latest",
+    "url": "https://radiotelevisioncaraibes.com/feed/"
+  },
+  {
+    "group": "HT",
+    "source": "Rezo Nòdwès - Latest",
+    "url": "https://rezonodwes.com/feed"
+  },
+  {
+    "group": "HT",
+    "source": "Vant Bèf Info - Latest",
+    "url": "https://vantbefinfo.com/feed/"
+  },
+  {
+    "group": "HU",
+    "source": "24.hu - Friss",
+    "url": "https://24.hu/feed/"
+  },
+  {
+    "group": "HU",
+    "source": "HVG - Friss",
+    "url": "https://hvg.hu/rss"
+  },
+  {
+    "group": "HU",
+    "source": "Index - 24 óra",
+    "url": "https://index.hu/24ora/rss/"
+  },
+  {
+    "group": "HU",
+    "source": "Magyar Nemzet - Friss",
+    "url": "https://magyarnemzet.hu/publicapi/hu/rss/magyar_nemzet/articles"
+  },
+  {
+    "group": "HU",
+    "source": "Népszava - Friss",
+    "url": "https://nepszava.hu/rss"
+  },
+  {
+    "group": "HU",
+    "source": "Origo - Friss",
+    "url": "https://www.origo.hu/publicapi/hu/rss/origo/articles"
+  },
+  {
+    "group": "HU",
+    "source": "Portfolio.hu - Összes hír",
+    "url": "https://www.portfolio.hu/rss/all.xml"
+  },
+  {
+    "group": "HU",
+    "source": "Átlátszó (English) - All articles",
+    "url": "https://english.atlatszo.hu/feed/"
+  },
+  {
+    "group": "ID",
+    "source": "Antara News Agency - Economy",
+    "url": "https://www.antaranews.com/rss/ekonomi.xml"
+  },
+  {
+    "group": "ID",
+    "source": "Antara News Agency - English",
+    "url": "https://en.antaranews.com/rss/news.xml"
+  },
+  {
+    "group": "ID",
+    "source": "Antara News Agency - Latest",
+    "url": "https://www.antaranews.com/rss/terkini.xml"
+  },
+  {
+    "group": "ID",
+    "source": "Antara News Agency - Politics",
+    "url": "https://www.antaranews.com/rss/politik.xml"
+  },
+  {
+    "group": "ID",
+    "source": "CNBC Indonesia - News",
+    "url": "https://www.cnbcindonesia.com/news/rss"
+  },
+  {
+    "group": "ID",
+    "source": "CNN Indonesia - Economy",
+    "url": "https://www.cnnindonesia.com/ekonomi/rss"
+  },
+  {
+    "group": "ID",
+    "source": "CNN Indonesia - National",
+    "url": "https://www.cnnindonesia.com/nasional/rss"
+  },
+  {
+    "group": "ID",
+    "source": "CNN Indonesia - World",
+    "url": "https://www.cnnindonesia.com/internasional/rss"
+  },
+  {
+    "group": "ID",
+    "source": "Okezone - Latest",
+    "url": "https://sindikasi.okezone.com/index.php/rss/0/RSS2.0"
+  },
+  {
+    "group": "ID",
+    "source": "Republika - Latest",
+    "url": "https://www.republika.co.id/rss"
+  },
+  {
+    "group": "ID",
+    "source": "Tempo - Business",
+    "url": "https://rss.tempo.co/bisnis"
+  },
+  {
+    "group": "ID",
+    "source": "Tempo - National",
+    "url": "https://rss.tempo.co/nasional"
+  },
+  {
+    "group": "IE",
+    "source": "Breaking News - Business",
+    "url": "https://feeds.breakingnews.ie/bnbusiness"
+  },
+  {
+    "group": "IE",
+    "source": "Breaking News - TopStories",
+    "url": "https://feeds.breakingnews.ie/bntopstories"
+  },
+  {
+    "group": "IE",
+    "source": "Irish Examiner - Top news",
+    "url": "https://www.irishexaminer.com/feed/35-top_news.xml"
+  },
+  {
+    "group": "IE",
+    "source": "Irish Independent - All news",
+    "url": "https://www.independent.ie/rss"
+  },
+  {
+    "group": "IE",
+    "source": "Raidió Teilifís Éireann - Business",
+    "url": "https://www.rte.ie/feeds/rss/?index=/news/business/"
+  },
+  {
+    "group": "IE",
+    "source": "Raidió Teilifís Éireann - Entertainment",
+    "url": "https://www.rte.ie/feeds/rss/?index=/entertainment/"
+  },
+  {
+    "group": "IL",
+    "source": "Arutz Sheva - Latest",
+    "url": "https://www.israelnationalnews.com/Rss.aspx"
+  },
+  {
+    "group": "IL",
+    "source": "Globes - English",
+    "url": "https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942"
+  },
+  {
+    "group": "IL",
+    "source": "Haaretz - Latest",
+    "url": "https://www.haaretz.com/srv/haaretz-latest-headlines"
+  },
+  {
+    "group": "IL",
+    "source": "Maariv - Latest",
+    "url": "https://www.maariv.co.il/Rss/RssChadashot"
+  },
+  {
+    "group": "IL",
+    "source": "Walla - Latest",
+    "url": "https://rss.walla.co.il/feed/1"
+  },
+  {
+    "group": "IQ",
+    "source": "Al Mada - Latest",
+    "url": "https://almadapaper.net/rss"
+  },
+  {
+    "group": "IQ",
+    "source": "Baghdad Today - Latest",
+    "url": "https://baghdadtoday.news/rss"
+  },
+  {
+    "group": "IQ",
+    "source": "Iraq Business News - Latest",
+    "url": "https://www.iraq-businessnews.com/feed/"
+  },
+  {
+    "group": "IQ",
+    "source": "Iraqi News - Latest",
+    "url": "https://www.iraqinews.com/feed/"
+  },
+  {
+    "group": "IQ",
+    "source": "Kurdistan 24 - Latest",
+    "url": "https://www.kurdistan24.net/en/rss.xml"
+  },
+  {
+    "group": "IQ",
+    "source": "Ultra Iraq - Latest",
+    "url": "https://ultrairaq.ultrasawt.com/rss"
+  },
+  {
+    "group": "IR",
+    "source": "Donya-e-Eqtesad - Latest",
+    "url": "https://donya-e-eqtesad.com/fa/feeds/"
+  },
+  {
+    "group": "IR",
+    "source": "Hamshahri - Latest",
+    "url": "https://www.hamshahrionline.ir/rss"
+  },
+  {
+    "group": "IR",
+    "source": "Iranian Students' News Agency - English",
+    "url": "https://en.isna.ir/rss"
+  },
+  {
+    "group": "IR",
+    "source": "Islamic Republic News Agency - English",
+    "url": "https://en.irna.ir/rss"
+  },
+  {
+    "group": "IR",
+    "source": "Islamic Republic News Agency - Latest",
+    "url": "https://www.irna.ir/rss"
+  },
+  {
+    "group": "IR",
+    "source": "Khabar Online - Latest",
+    "url": "https://www.khabaronline.ir/rss"
+  },
+  {
+    "group": "IR",
+    "source": "Mehr News Agency - English",
+    "url": "https://en.mehrnews.com/rss"
+  },
+  {
+    "group": "IR",
+    "source": "Mehr News Agency - Latest",
+    "url": "https://www.mehrnews.com/rss"
+  },
+  {
+    "group": "IR",
+    "source": "Tehran Times - Latest",
+    "url": "https://www.tehrantimes.com/rss"
+  },
+  {
+    "group": "IS",
+    "source": "DV - Latest",
+    "url": "https://www.dv.is/feed/"
+  },
+  {
+    "group": "IS",
+    "source": "Heimildin - Latest",
+    "url": "https://heimildin.is/rss/"
+  },
+  {
+    "group": "IS",
+    "source": "Mannlíf - Latest",
+    "url": "https://www.mannlif.is/rss"
+  },
+  {
+    "group": "IS",
+    "source": "Morgunblaðið - Domestic",
+    "url": "https://www.mbl.is/feeds/innlent/"
+  },
+  {
+    "group": "IS",
+    "source": "Morgunblaðið - Front page",
+    "url": "https://www.mbl.is/feeds/fp/"
+  },
+  {
+    "group": "IS",
+    "source": "Morgunblaðið - World",
+    "url": "https://www.mbl.is/feeds/erlent/"
+  },
+  {
+    "group": "IS",
+    "source": "Ríkisútvarpið - English",
+    "url": "https://www.ruv.is/rss/english"
+  },
+  {
+    "group": "IS",
+    "source": "Ríkisútvarpið - Latest",
+    "url": "https://www.ruv.is/rss/frettir"
+  },
+  {
+    "group": "IS",
+    "source": "Viðskiptablaðið - Latest",
+    "url": "https://vb.is/rss/"
+  },
+  {
+    "group": "IS",
+    "source": "Vísir - Latest",
+    "url": "https://www.visir.is/rss/allt"
+  },
+  {
+    "group": "IT",
+    "source": "Agenzia Nazionale Stampa Associata - English",
+    "url": "https://www.ansa.it/english/news/english_nr_rss.xml"
+  },
+  {
+    "group": "IT",
+    "source": "Agenzia Nazionale Stampa Associata - Top news",
+    "url": "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml"
+  },
+  {
+    "group": "IT",
+    "source": "Agenzia Nazionale Stampa Associata - Ultima ora",
+    "url": "https://www.ansa.it/sito/ansait_rss.xml"
+  },
+  {
+    "group": "IT",
+    "source": "Il Sole 24 Ore - Economia",
+    "url": "https://www.ilsole24ore.com/rss/economia.xml"
+  },
+  {
+    "group": "IT",
+    "source": "Il Sole 24 Ore - Italia",
+    "url": "https://www.ilsole24ore.com/rss/italia.xml"
+  },
+  {
+    "group": "IT",
+    "source": "Il Sole 24 Ore - Mondo",
+    "url": "https://www.ilsole24ore.com/rss/mondo.xml"
+  },
+  {
+    "group": "IT",
+    "source": "La Repubblica - Economia",
+    "url": "https://www.repubblica.it/rss/economia/rss2.0.xml"
+  },
+  {
+    "group": "IT",
+    "source": "La Repubblica - Esteri",
+    "url": "https://www.repubblica.it/rss/esteri/rss2.0.xml"
+  },
+  {
+    "group": "IT",
+    "source": "La Repubblica - Homepage",
+    "url": "https://www.repubblica.it/rss/homepage/rss2.0.xml"
+  },
+  {
+    "group": "JM",
+    "source": "Jamaica Information Service - Latest",
+    "url": "https://jis.gov.jm/feed/"
+  },
+  {
+    "group": "JM",
+    "source": "Jamaica Observer - Business",
+    "url": "https://www.jamaicaobserver.com/category/business/feed/"
+  },
+  {
+    "group": "JM",
+    "source": "Jamaica Observer - Latest",
+    "url": "https://www.jamaicaobserver.com/feed/"
+  },
+  {
+    "group": "JM",
+    "source": "Nationwide News Network - Latest",
+    "url": "https://nationwideradiojm.com/feed/"
+  },
+  {
+    "group": "JM",
+    "source": "The Gleaner - Business",
+    "url": "https://jamaica-gleaner.com/feed/business.xml"
+  },
+  {
+    "group": "JM",
+    "source": "The Gleaner - News",
+    "url": "https://jamaica-gleaner.com/feed/news.xml"
+  },
+  {
+    "group": "JO",
+    "source": "7iber - Latest",
+    "url": "https://www.7iber.com/feed/"
+  },
+  {
+    "group": "JO",
+    "source": "Al Bawaba - Business",
+    "url": "https://www.albawaba.com/rss/business"
+  },
+  {
+    "group": "JO",
+    "source": "Al Bawaba - Latest",
+    "url": "https://www.albawaba.com/rss/all"
+  },
+  {
+    "group": "JO",
+    "source": "Hala Akhbar - Latest",
+    "url": "https://www.hala.jo/feed/"
+  },
+  {
+    "group": "JO",
+    "source": "Jordan News - Latest",
+    "url": "https://www.jordannews.jo/rss"
+  },
+  {
+    "group": "JO",
+    "source": "Roya News - English",
+    "url": "https://en.royanews.tv/rss"
+  },
+  {
+    "group": "JO",
+    "source": "Sawaleif - Latest",
+    "url": "https://www.sawaleif.com/rss"
+  },
+  {
+    "group": "JP",
+    "source": "GIGAZINE - News",
+    "url": "https://gigazine.net/news/rss_2.0/"
+  },
+  {
+    "group": "JP",
+    "source": "ITmedia - ITmedia NEWS",
+    "url": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml"
+  },
+  {
+    "group": "JP",
+    "source": "ITmedia - 総合記事一覧 (All articles)",
+    "url": "https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml"
+  },
+  {
+    "group": "JP",
+    "source": "Japan Today - All news",
+    "url": "https://japantoday.com/feed"
+  },
+  {
+    "group": "JP",
+    "source": "SoraNews24 - All news",
+    "url": "https://soranews24.com/feed/"
+  },
+  {
+    "group": "JP",
+    "source": "The Japan Times - Latest articles",
+    "url": "https://www.japantimes.co.jp/feed/"
+  },
+  {
+    "group": "JP",
+    "source": "情報の灯台 (Joho no Todai) - All posts (Japanese; short excerpts)",
+    "url": "https://joho-todai.com/pinterest-rss/"
+  },
+  {
+    "group": "JP",
+    "source": "日刊スポーツ (Nikkan Sports) - 野球 (Baseball)",
+    "url": "https://www.nikkansports.com/baseball/atom.xml"
+  },
+  {
+    "group": "JP",
+    "source": "朝日新聞 (Asahi Shimbun) - ニュース (Headlines)",
+    "url": "https://www.asahi.com/rss/asahi/newsheadlines.rdf"
+  },
+  {
+    "group": "JP",
+    "source": "毎日新聞 (Mainichi Shimbun) - ニュース速報 (Breaking news)",
+    "url": "https://mainichi.jp/rss/etc/mainichi-flash.rss"
+  },
+  {
+    "group": "JP",
+    "source": "毎日新聞 (Mainichi Shimbun) - 社説・解説・コラム (Opinion)",
+    "url": "https://mainichi.jp/rss/etc/opinion.rss"
+  },
+  {
+    "group": "KE",
+    "source": "Capital FM - News",
+    "url": "https://www.capitalfm.co.ke/news/feed/"
+  },
+  {
+    "group": "KE",
+    "source": "Kenya Broadcasting Corporation - Latest",
+    "url": "https://www.kbc.co.ke/feed/"
+  },
+  {
+    "group": "KE",
+    "source": "Kenyans.co.ke - Latest",
+    "url": "https://www.kenyans.co.ke/feeds/news"
+  },
+  {
+    "group": "KE",
+    "source": "Nation - Kenya",
+    "url": "https://nation.africa/kenya/rss.xml"
+  },
+  {
+    "group": "KE",
+    "source": "People Daily - Latest",
+    "url": "https://peopledaily.digital/feed"
+  },
+  {
+    "group": "KE",
+    "source": "The Elephant - Latest",
+    "url": "https://www.theelephant.info/feed/"
+  },
+  {
+    "group": "KE",
+    "source": "The Standard - Headlines",
+    "url": "https://www.standardmedia.co.ke/rss/headlines.php"
+  },
+  {
+    "group": "KE",
+    "source": "The Standard - Kenya",
+    "url": "https://www.standardmedia.co.ke/rss/kenya.php"
+  },
+  {
+    "group": "KE",
+    "source": "Tuko - Latest",
+    "url": "https://www.tuko.co.ke/rss/all.rss"
+  },
+  {
+    "group": "KG",
+    "source": "24.kg - English",
+    "url": "https://24.kg/english/rss/"
+  },
+  {
+    "group": "KG",
+    "source": "24.kg - Latest",
+    "url": "https://24.kg/rss/"
+  },
+  {
+    "group": "KG",
+    "source": "AKIpress - Latest",
+    "url": "https://akipress.com/rss/news.rss"
+  },
+  {
+    "group": "KG",
+    "source": "Kabar - English",
+    "url": "https://en.kabar.kg/rss"
+  },
+  {
+    "group": "KG",
+    "source": "Kabar - Latest",
+    "url": "https://kabar.kg/rss"
+  },
+  {
+    "group": "KG",
+    "source": "Kloop - Latest",
+    "url": "https://kloop.kg/feed/"
+  },
+  {
+    "group": "KG",
+    "source": "Knews - Latest",
+    "url": "https://knews.kg/feed/"
+  },
+  {
+    "group": "KH",
+    "source": "B2B Cambodia - Latest",
+    "url": "https://www.b2b-cambodia.com/feed/"
+  },
+  {
+    "group": "KH",
+    "source": "CamboJA News - Latest",
+    "url": "https://cambojanews.com/feed/"
+  },
+  {
+    "group": "KH",
+    "source": "Cambodia Investment Review - Latest",
+    "url": "https://cambodiainvestmentreview.com/feed/"
+  },
+  {
+    "group": "KH",
+    "source": "DAP News - Latest",
+    "url": "https://www.dap-news.com/feed/"
+  },
+  {
+    "group": "KH",
+    "source": "Kampuchea Thmey - Latest",
+    "url": "https://www.kampucheathmey.com/feed/"
+  },
+  {
+    "group": "KM",
+    "source": "Comores Infos - Latest",
+    "url": "https://www.comoresinfos.net/feed/"
+  },
+  {
+    "group": "KM",
+    "source": "Masiwa - Latest",
+    "url": "https://www.masiwa-comores.com/feed/"
+  },
+  {
+    "group": "KN",
+    "source": "Nevis Pages - Latest",
+    "url": "https://www.nevispages.com/feed/"
+  },
+  {
+    "group": "KN",
+    "source": "St Kitts Nevis Information Service - Latest",
+    "url": "https://www.sknis.gov.kn/feed/"
+  },
+  {
+    "group": "KN",
+    "source": "The St Kitts Nevis Observer - Latest",
+    "url": "https://www.thestkittsnevisobserver.com/feed/"
+  },
+  {
+    "group": "KN",
+    "source": "Times Caribbean - Latest",
+    "url": "https://timescaribbeanonline.com/feed/"
+  },
+  {
+    "group": "KN",
+    "source": "WINN FM - Latest",
+    "url": "https://www.winnmediaskn.com/feed/"
+  },
+  {
+    "group": "KR",
+    "source": "Chosun Ilbo - Latest",
+    "url": "https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "KR",
+    "source": "Dong-A Ilbo - Latest",
+    "url": "https://rss.donga.com/total.xml"
+  },
+  {
+    "group": "KR",
+    "source": "KBS World - English",
+    "url": "https://world.kbs.co.kr/rss/rss_news.htm?lang=e"
+  },
+  {
+    "group": "KR",
+    "source": "Kyunghyang Shinmun - Latest",
+    "url": "https://www.khan.co.kr/rss/rssdata/total_news.xml"
+  },
+  {
+    "group": "KR",
+    "source": "Maeil Business Newspaper - Latest",
+    "url": "https://www.mk.co.kr/rss/30000001/"
+  },
+  {
+    "group": "KR",
+    "source": "SBS News - Politics",
+    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01"
+  },
+  {
+    "group": "KR",
+    "source": "The Korea Herald - Latest",
+    "url": "https://www.koreaherald.com/rss/newsAll"
+  },
+  {
+    "group": "KR",
+    "source": "The Korea Times - Latest",
+    "url": "https://feed.koreatimes.co.kr/k/allnews.xml"
+  },
+  {
+    "group": "KR",
+    "source": "Yonhap News Agency - English",
+    "url": "https://en.yna.co.kr/RSS/news.xml"
+  },
+  {
+    "group": "KR",
+    "source": "Yonhap News Agency - Latest",
+    "url": "https://www.yna.co.kr/rss/news.xml"
+  },
+  {
+    "group": "KW",
+    "source": "248am - Latest",
+    "url": "https://248am.com/feed/"
+  },
+  {
+    "group": "KW",
+    "source": "Times Kuwait - Latest",
+    "url": "https://timeskuwait.com/feed/"
+  },
+  {
+    "group": "KZ",
+    "source": "Egemen Qazaqstan - Latest",
+    "url": "https://egemen.kz/rss"
+  },
+  {
+    "group": "KZ",
+    "source": "Inbusiness.kz - Latest",
+    "url": "https://inbusiness.kz/ru/rss"
+  },
+  {
+    "group": "KZ",
+    "source": "Kazinform - English",
+    "url": "https://www.inform.kz/rss/eng.xml"
+  },
+  {
+    "group": "KZ",
+    "source": "Kursiv - Latest",
+    "url": "https://kz.kursiv.media/feed/"
+  },
+  {
+    "group": "KZ",
+    "source": "Tengrinews - English",
+    "url": "https://en.tengrinews.kz/news.rss"
+  },
+  {
+    "group": "KZ",
+    "source": "Tengrinews - Latest",
+    "url": "https://tengrinews.kz/news.rss"
+  },
+  {
+    "group": "KZ",
+    "source": "Total.kz - Latest",
+    "url": "https://total.kz/ru/rss"
+  },
+  {
+    "group": "LA",
+    "source": "Lao Economic Daily - Latest",
+    "url": "https://laoedaily.com.la/feed/"
+  },
+  {
+    "group": "LA",
+    "source": "Lao Post - Latest",
+    "url": "https://laopost.com/feed/"
+  },
+  {
+    "group": "LA",
+    "source": "The Laotian Times - Latest",
+    "url": "https://laotiantimes.com/feed/"
+  },
+  {
+    "group": "LB",
+    "source": "Annahar - Latest",
+    "url": "https://www.annahar.com/rss"
+  },
+  {
+    "group": "LB",
+    "source": "Beirut Today - Latest",
+    "url": "https://beirut-today.com/feed/"
+  },
+  {
+    "group": "LB",
+    "source": "Daraj - Latest",
+    "url": "https://daraj.media/feed/"
+  },
+  {
+    "group": "LB",
+    "source": "Executive Magazine - Latest",
+    "url": "https://www.executive-magazine.com/feed"
+  },
+  {
+    "group": "LB",
+    "source": "LBCI - English",
+    "url": "https://www.lbcgroup.tv/Rss/latest-news/en"
+  },
+  {
+    "group": "LB",
+    "source": "National News Agency - English",
+    "url": "https://www.nna-leb.gov.lb/en/rss"
+  },
+  {
+    "group": "LB",
+    "source": "The961 - Latest",
+    "url": "https://www.the961.com/feed/"
+  },
+  {
+    "group": "LC",
+    "source": "The Voice - Latest",
+    "url": "https://www.thevoiceslu.com/feed/"
+  },
+  {
+    "group": "LI",
+    "source": "lie:zeit - Latest",
+    "url": "https://www.lie-zeit.li/feed/"
+  },
+  {
+    "group": "LK",
+    "source": "Ceylon Independent - Latest",
+    "url": "https://ceylonindependent.com/feed/"
+  },
+  {
+    "group": "LK",
+    "source": "Colombo Telegraph - Latest",
+    "url": "https://www.colombotelegraph.com/index.php/feed/"
+  },
+  {
+    "group": "LK",
+    "source": "EconomyNext - Latest",
+    "url": "https://economynext.com/feed/"
+  },
+  {
+    "group": "LK",
+    "source": "Lanka Business Online - Latest",
+    "url": "https://www.lankabusinessonline.com/feed/"
+  },
+  {
+    "group": "LK",
+    "source": "Newswire - Latest",
+    "url": "https://www.newswire.lk/feed/"
+  },
+  {
+    "group": "LK",
+    "source": "The Island - Latest",
+    "url": "https://island.lk/feed/"
+  },
+  {
+    "group": "LR",
+    "source": "FrontPage Africa - Latest",
+    "url": "https://frontpageafricaonline.com/feed/"
+  },
+  {
+    "group": "LR",
+    "source": "GNN Liberia - Latest",
+    "url": "https://gnnliberia.com/feed/"
+  },
+  {
+    "group": "LR",
+    "source": "Smart News Liberia - Latest",
+    "url": "https://smartnewsliberia.com/feed/"
+  },
+  {
+    "group": "LR",
+    "source": "The Analyst - Latest",
+    "url": "https://analystliberiaonline.com/feed/"
+  },
+  {
+    "group": "LR",
+    "source": "The Liberian Investigator - Latest",
+    "url": "https://liberianinvestigator.com/feed/"
+  },
+  {
+    "group": "LR",
+    "source": "The New Dawn - Latest",
+    "url": "https://thenewdawnliberia.com/feed/"
+  },
+  {
+    "group": "LS",
+    "source": "Newsday - Latest",
+    "url": "https://newsdayonline.co.ls/feed/"
+  },
+  {
+    "group": "LS",
+    "source": "Public Eye - Latest",
+    "url": "https://publiceyenews.com/feed/"
+  },
+  {
+    "group": "LT",
+    "source": "Bernardinai - Latest",
+    "url": "https://www.bernardinai.lt/feed/"
+  },
+  {
+    "group": "LT",
+    "source": "Diena.lt - Latest",
+    "url": "https://www.diena.lt/rss"
+  },
+  {
+    "group": "LT",
+    "source": "Kauno diena - Latest",
+    "url": "https://kauno.diena.lt/rss"
+  },
+  {
+    "group": "LT",
+    "source": "Lithuanian National Radio and Television - English",
+    "url": "https://www.lrt.lt/en/news-in-english?rss"
+  },
+  {
+    "group": "LT",
+    "source": "Lithuanian National Radio and Television - Latest",
+    "url": "https://www.lrt.lt/?rss"
+  },
+  {
+    "group": "LT",
+    "source": "Verslo žinios - Latest",
+    "url": "https://www.vz.lt/rss"
+  },
+  {
+    "group": "LU",
+    "source": "Contacto - Latest",
+    "url": "https://www.contacto.lu/rss"
+  },
+  {
+    "group": "LU",
+    "source": "Luxembourg Times - Latest",
+    "url": "https://www.luxtimes.lu/rss"
+  },
+  {
+    "group": "LU",
+    "source": "Luxemburger Wort - Latest",
+    "url": "https://www.wort.lu/rss"
+  },
+  {
+    "group": "LU",
+    "source": "Reporter.lu - Latest",
+    "url": "https://www.reporter.lu/feed/"
+  },
+  {
+    "group": "LU",
+    "source": "Virgule - Latest",
+    "url": "https://www.virgule.lu/rss"
+  },
+  {
+    "group": "LU",
+    "source": "Woxx - Latest",
+    "url": "https://www.woxx.lu/feed/"
+  },
+  {
+    "group": "LU",
+    "source": "d'Lëtzebuerger Land - Latest",
+    "url": "https://www.land.lu/feed/"
+  },
+  {
+    "group": "LV",
+    "source": "Apollo.lv - Latest",
+    "url": "https://www.apollo.lv/rss"
+  },
+  {
+    "group": "LV",
+    "source": "Baltic News Network - Latest",
+    "url": "https://bnn-news.com/feed"
+  },
+  {
+    "group": "LV",
+    "source": "Diena - Latest",
+    "url": "https://www.diena.lv/rss"
+  },
+  {
+    "group": "LV",
+    "source": "Jauns.lv - Latest",
+    "url": "https://jauns.lv/rss"
+  },
+  {
+    "group": "LV",
+    "source": "Latvian Public Broadcasting - Latest (Russian)",
+    "url": "https://rus.lsm.lv/rss/"
+  },
+  {
+    "group": "LV",
+    "source": "Re:Baltica - Latest",
+    "url": "https://rebaltica.lv/feed/"
+  },
+  {
+    "group": "LV",
+    "source": "TVNET - Latest",
+    "url": "https://www.tvnet.lv/rss"
+  },
+  {
+    "group": "LY",
+    "source": "Al Marsad - Latest",
+    "url": "https://almarsad.co/feed/"
+  },
+  {
+    "group": "LY",
+    "source": "Ean Libya - Latest",
+    "url": "https://www.eanlibya.com/feed/"
+  },
+  {
+    "group": "LY",
+    "source": "Libya Herald - Latest",
+    "url": "https://libyaherald.com/feed/"
+  },
+  {
+    "group": "LY",
+    "source": "Libya Review - Latest",
+    "url": "https://libyareview.com/feed/"
+  },
+  {
+    "group": "LY",
+    "source": "Libya Update - Latest",
+    "url": "https://libyaupdate.com/feed/"
+  },
+  {
+    "group": "LY",
+    "source": "Libyan Express - Latest",
+    "url": "https://www.libyanexpress.com/feed/"
+  },
+  {
+    "group": "MA",
+    "source": "Barlamane - Latest",
+    "url": "https://www.barlamane.com/feed/"
+  },
+  {
+    "group": "MA",
+    "source": "Challenge - Latest",
+    "url": "https://www.challenge.ma/feed/"
+  },
+  {
+    "group": "MA",
+    "source": "Hespress - English",
+    "url": "https://en.hespress.com/feed"
+  },
+  {
+    "group": "MA",
+    "source": "Hespress - French",
+    "url": "https://fr.hespress.com/feed"
+  },
+  {
+    "group": "MA",
+    "source": "Hespress - Latest",
+    "url": "https://www.hespress.com/feed"
+  },
+  {
+    "group": "MA",
+    "source": "Le Desk - Latest",
+    "url": "https://ledesk.ma/feed/"
+  },
+  {
+    "group": "MA",
+    "source": "Le Site Info - Latest",
+    "url": "https://www.lesiteinfo.com/feed/"
+  },
+  {
+    "group": "MA",
+    "source": "Le360 - Latest",
+    "url": "https://fr.le360.ma/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "MA",
+    "source": "Médias24 - Latest",
+    "url": "https://medias24.com/feed/"
+  },
+  {
+    "group": "MA",
+    "source": "TelQuel - Latest",
+    "url": "https://telquel.ma/feed"
+  },
+  {
+    "group": "MA",
+    "source": "Yabiladi - Latest",
+    "url": "https://www.yabiladi.com/rss"
+  },
+  {
+    "group": "MC",
+    "source": "Hello Monaco - Latest",
+    "url": "https://hellomonaco.com/feed/"
+  },
+  {
+    "group": "MC",
+    "source": "Riviera Radio - Latest",
+    "url": "https://rivieraradio.mc/feed/"
+  },
+  {
+    "group": "MD",
+    "source": "Moldova.org - Latest",
+    "url": "https://www.moldova.org/feed/"
+  },
+  {
+    "group": "MD",
+    "source": "NewsMaker - Latest",
+    "url": "https://newsmaker.md/feed/"
+  },
+  {
+    "group": "MD",
+    "source": "Radio Moldova - Latest",
+    "url": "https://radiomoldova.md/rss"
+  },
+  {
+    "group": "MD",
+    "source": "Realitatea.md - Latest",
+    "url": "https://realitatea.md/feed/"
+  },
+  {
+    "group": "MD",
+    "source": "TV8 - Latest",
+    "url": "https://tv8.md/feed"
+  },
+  {
+    "group": "ME",
+    "source": "Aktuelno - Latest",
+    "url": "https://www.aktuelno.me/feed/"
+  },
+  {
+    "group": "ME",
+    "source": "Boka News - Latest",
+    "url": "https://www.bokanews.me/feed/"
+  },
+  {
+    "group": "ME",
+    "source": "Gradski portal - Latest",
+    "url": "https://www.gradski.me/feed/"
+  },
+  {
+    "group": "ME",
+    "source": "IN4S - Latest",
+    "url": "https://www.in4s.net/feed/"
+  },
+  {
+    "group": "ME",
+    "source": "Investitor.me - Latest",
+    "url": "https://investitor.me/feed/"
+  },
+  {
+    "group": "MG",
+    "source": "2424.mg - Latest",
+    "url": "https://www.2424.mg/feed/"
+  },
+  {
+    "group": "MG",
+    "source": "Les Nouvelles - Latest",
+    "url": "https://www.newsmada.com/category/les-nouvelles/feed/"
+  },
+  {
+    "group": "MG",
+    "source": "Madagascar Tribune - Latest",
+    "url": "https://www.madagascar-tribune.com/spip.php?page=backend"
+  },
+  {
+    "group": "MG",
+    "source": "Midi Madagasikara - Latest",
+    "url": "https://midi-madagasikara.mg/feed/"
+  },
+  {
+    "group": "MG",
+    "source": "NewsMada - Latest",
+    "url": "https://newsmada.com/feed/"
+  },
+  {
+    "group": "MH",
+    "source": "Marshall Islands Journal - Latest",
+    "url": "https://marshallislandsjournal.com/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "360 Stepeni - Latest",
+    "url": "https://360stepeni.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "A1on - Latest",
+    "url": "https://a1on.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Fokus - Latest",
+    "url": "https://fokus.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Kurir.mk - Latest",
+    "url": "https://kurir.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Libertas - Latest",
+    "url": "https://libertas.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Meta.mk - Latest",
+    "url": "https://meta.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Netpress - Latest",
+    "url": "https://netpress.com.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Nova Makedonija - Latest",
+    "url": "https://www.novamakedonija.com.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Plusinfo - Latest",
+    "url": "https://plusinfo.mk/rss"
+  },
+  {
+    "group": "MK",
+    "source": "Republika - Latest",
+    "url": "https://republika.mk/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Telma - Latest",
+    "url": "https://telma.com.mk/feed/"
+  },
+  {
+    "group": "ML",
+    "source": "Bamada.net - Latest",
+    "url": "https://bamada.net/feed"
+  },
+  {
+    "group": "ML",
+    "source": "Journal du Mali - Latest",
+    "url": "https://www.journaldumali.com/feed/"
+  },
+  {
+    "group": "ML",
+    "source": "Mali Actu - Latest",
+    "url": "https://maliactu.net/feed/"
+  },
+  {
+    "group": "ML",
+    "source": "Malijet - Latest",
+    "url": "https://malijet.com/feed"
+  },
+  {
+    "group": "ML",
+    "source": "Sahelien - Latest",
+    "url": "https://sahelien.com/feed/"
+  },
+  {
+    "group": "ML",
+    "source": "Studio Tamani - Latest",
+    "url": "https://www.studiotamani.org/feed/"
+  },
+  {
+    "group": "MM",
+    "source": "Democratic Voice of Burma - English",
+    "url": "https://english.dvb.no/feed/"
+  },
+  {
+    "group": "MM",
+    "source": "Myanmar Now - Burmese",
+    "url": "https://myanmar-now.org/mm/feed/"
+  },
+  {
+    "group": "MM",
+    "source": "Myanmar Now - English",
+    "url": "https://myanmar-now.org/en/feed/"
+  },
+  {
+    "group": "MM",
+    "source": "The Global New Light of Myanmar - Latest",
+    "url": "https://www.gnlm.com.mm/feed/"
+  },
+  {
+    "group": "MM",
+    "source": "The Irrawaddy - Burmese",
+    "url": "https://burma.irrawaddy.com/feed"
+  },
+  {
+    "group": "MM",
+    "source": "The Irrawaddy - English",
+    "url": "https://www.irrawaddy.com/feed"
+  },
+  {
+    "group": "MN",
+    "source": "Ikon.mn - Latest",
+    "url": "https://ikon.mn/rss"
+  },
+  {
+    "group": "MN",
+    "source": "Sonin.mn - Latest",
+    "url": "https://sonin.mn/rss"
+  },
+  {
+    "group": "MR",
+    "source": "Alakhbar - Latest",
+    "url": "https://alakhbar.info/rss"
+  },
+  {
+    "group": "MR",
+    "source": "Kassataya - Latest",
+    "url": "https://kassataya.com/feed/"
+  },
+  {
+    "group": "MR",
+    "source": "Le Calame - Latest",
+    "url": "https://lecalame.info/rss.xml"
+  },
+  {
+    "group": "MR",
+    "source": "Le Quotidien de Nouakchott - Latest",
+    "url": "https://lequotidien.mr/feed"
+  },
+  {
+    "group": "MR",
+    "source": "Rapide Info - Latest",
+    "url": "https://rapideinfo.mr/feed"
+  },
+  {
+    "group": "MR",
+    "source": "Sahara Médias - Latest",
+    "url": "https://saharamedias.net/feed/"
+  },
+  {
+    "group": "MT",
+    "source": "Business Now - Latest",
+    "url": "https://businessnow.mt/feed/"
+  },
+  {
+    "group": "MT",
+    "source": "Lovin Malta - Latest",
+    "url": "https://lovinmalta.com/feed/"
+  },
+  {
+    "group": "MT",
+    "source": "Newsbook - English",
+    "url": "https://newsbook.com.mt/en/feed/"
+  },
+  {
+    "group": "MT",
+    "source": "Newsbook - Latest",
+    "url": "https://newsbook.com.mt/feed/"
+  },
+  {
+    "group": "MT",
+    "source": "Times of Malta - Latest",
+    "url": "https://timesofmalta.com/rss/latest"
+  },
+  {
+    "group": "MU",
+    "source": "Defimedia - Latest",
+    "url": "https://defimedia.info/rss.xml"
+  },
+  {
+    "group": "MU",
+    "source": "ION News - Latest",
+    "url": "https://ionnews.mu/feed/"
+  },
+  {
+    "group": "MU",
+    "source": "Mauritius Times - Latest",
+    "url": "https://www.mauritiustimes.com/feed"
+  },
+  {
+    "group": "MU",
+    "source": "News Moris - Latest",
+    "url": "https://newsmoris.com/feed/"
+  },
+  {
+    "group": "MU",
+    "source": "Wazaa FM - Latest",
+    "url": "https://www.wazaa.mu/feed"
+  },
+  {
+    "group": "MV",
+    "source": "Atoll Times - Latest",
+    "url": "https://atolltimes.mv/feed"
+  },
+  {
+    "group": "MV",
+    "source": "Corporate Maldives - Latest",
+    "url": "https://corporatemaldives.com/feed/"
+  },
+  {
+    "group": "MV",
+    "source": "Dhauru - Latest",
+    "url": "https://dhauru.com/feed"
+  },
+  {
+    "group": "MV",
+    "source": "Hotelier Maldives - Latest",
+    "url": "https://hoteliermaldives.com/feed/"
+  },
+  {
+    "group": "MV",
+    "source": "Maldives Financial Review - Latest",
+    "url": "https://mfr.mv/feed"
+  },
+  {
+    "group": "MV",
+    "source": "Travel Trade Maldives - Latest",
+    "url": "https://www.traveltrademaldives.com/feed/"
+  },
+  {
+    "group": "MW",
+    "source": "Malawi Voice - Latest",
+    "url": "https://www.malawivoice.com/feed/"
+  },
+  {
+    "group": "MW",
+    "source": "Malawi24 - Latest",
+    "url": "https://malawi24.com/feed/"
+  },
+  {
+    "group": "MW",
+    "source": "Nyasa Times - Latest",
+    "url": "https://www.nyasatimes.com/feed/"
+  },
+  {
+    "group": "MW",
+    "source": "The Maravi Post - Latest",
+    "url": "https://www.maravipost.com/feed/"
+  },
+  {
+    "group": "MW",
+    "source": "The Nation - Latest",
+    "url": "https://mwnation.com/feed/"
+  },
+  {
+    "group": "MW",
+    "source": "Times 360 Malawi - Latest",
+    "url": "https://times.mw/feed/"
+  },
+  {
+    "group": "MX",
+    "source": "El Economista - Latest",
+    "url": "https://www.eleconomista.com.mx/rss/ultimas-noticias"
+  },
+  {
+    "group": "MX",
+    "source": "El Financiero - Economy",
+    "url": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/category/economia/?outputType=xml"
+  },
+  {
+    "group": "MX",
+    "source": "El Financiero - Latest",
+    "url": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "MX",
+    "source": "El Sol de México - Latest",
+    "url": "https://oem.com.mx/elsoldemexico/rss"
+  },
+  {
+    "group": "MX",
+    "source": "El Universal - Latest",
+    "url": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "MX",
+    "source": "Excélsior - National",
+    "url": "https://www.excelsior.com.mx/rss/nacional"
+  },
+  {
+    "group": "MX",
+    "source": "Expansión - Economy",
+    "url": "https://expansion.mx/rss/economia"
+  },
+  {
+    "group": "MX",
+    "source": "Expansión - Latest",
+    "url": "https://expansion.mx/rss"
+  },
+  {
+    "group": "MX",
+    "source": "La Jornada - Economy",
+    "url": "https://www.jornada.com.mx/rss/economia.xml"
+  },
+  {
+    "group": "MX",
+    "source": "La Jornada - Politics",
+    "url": "https://www.jornada.com.mx/rss/politica.xml"
+  },
+  {
+    "group": "MX",
+    "source": "La Jornada - World",
+    "url": "https://www.jornada.com.mx/rss/mundo.xml"
+  },
+  {
+    "group": "MX",
+    "source": "López-Dóriga Digital - Latest",
+    "url": "https://lopezdoriga.com/feed/"
+  },
+  {
+    "group": "MX",
+    "source": "Mexico News Daily - Latest",
+    "url": "https://mexiconewsdaily.com/feed/"
+  },
+  {
+    "group": "MY",
+    "source": "Berita Harian - Latest",
+    "url": "https://www.bharian.com.my/feed"
+  },
+  {
+    "group": "MY",
+    "source": "CodeBlue - Latest",
+    "url": "https://codeblue.galencentre.org/feed/"
+  },
+  {
+    "group": "MY",
+    "source": "Malay Mail - Malaysia",
+    "url": "https://www.malaymail.com/feed/rss/malaysia"
+  },
+  {
+    "group": "MY",
+    "source": "Malay Mail - World",
+    "url": "https://www.malaymail.com/feed/rss/world"
+  },
+  {
+    "group": "MY",
+    "source": "MalaysiaNow - Latest",
+    "url": "https://www.malaysianow.com/feed"
+  },
+  {
+    "group": "MY",
+    "source": "Malaysiakini - Latest",
+    "url": "https://www.malaysiakini.com/rss/en/news.rss"
+  },
+  {
+    "group": "MY",
+    "source": "New Straits Times - Latest",
+    "url": "https://www.nst.com.my/feed"
+  },
+  {
+    "group": "MY",
+    "source": "The Rakyat Post - Latest",
+    "url": "https://www.therakyatpost.com/feed/"
+  },
+  {
+    "group": "MY",
+    "source": "The Vibes - Latest",
+    "url": "https://www.thevibes.com/rss"
+  },
+  {
+    "group": "MZ",
+    "source": "Canal de Moçambique - Latest",
+    "url": "https://canal.co.mz/feed"
+  },
+  {
+    "group": "MZ",
+    "source": "Carta de Moçambique - Latest",
+    "url": "https://cartamz.com/feed"
+  },
+  {
+    "group": "MZ",
+    "source": "Club of Mozambique - Latest",
+    "url": "https://clubofmozambique.com/feed/"
+  },
+  {
+    "group": "MZ",
+    "source": "Evidências - Latest",
+    "url": "https://evidencias.co.mz/feed/"
+  },
+  {
+    "group": "MZ",
+    "source": "Ikweli - Latest",
+    "url": "https://ikweli.co.mz/feed"
+  },
+  {
+    "group": "MZ",
+    "source": "Notícias - Latest",
+    "url": "https://www.jornalnoticias.co.mz/feed/"
+  },
+  {
+    "group": "MZ",
+    "source": "O País - Latest",
+    "url": "https://opais.co.mz/feed/"
+  },
+  {
+    "group": "MZ",
+    "source": "Zitamar News - Latest",
+    "url": "https://www.zitamar.com/feed/"
+  },
+  {
+    "group": "NA",
+    "source": "Namibian Broadcasting Corporation - Latest",
+    "url": "https://nbcnews.na/rss.xml"
+  },
+  {
+    "group": "NA",
+    "source": "Namibian Economist - Latest",
+    "url": "https://economist.com.na/feed/"
+  },
+  {
+    "group": "NA",
+    "source": "New Era - Latest",
+    "url": "https://neweralive.na/feed"
+  },
+  {
+    "group": "NA",
+    "source": "The Brief - Latest",
+    "url": "https://thebrief.com.na/feed/"
+  },
+  {
+    "group": "NA",
+    "source": "The Namibian - Latest",
+    "url": "https://www.namibian.com.na/feed/"
+  },
+  {
+    "group": "NA",
+    "source": "Windhoek Observer - Latest",
+    "url": "https://www.observer24.com.na/feed/"
+  },
+  {
+    "group": "NE",
+    "source": "Air Info - Latest",
+    "url": "https://www.airinfoagadez.com/feed/"
+  },
+  {
+    "group": "NE",
+    "source": "Le Sahel - Latest",
+    "url": "https://www.lesahel.org/feed/"
+  },
+  {
+    "group": "NE",
+    "source": "Niger Inter - Latest",
+    "url": "https://nigerinter.com/feed/"
+  },
+  {
+    "group": "NE",
+    "source": "Studio Kalangou - Latest",
+    "url": "https://www.studiokalangou.org/feed"
+  },
+  {
+    "group": "NE",
+    "source": "Tamtaminfo - Latest",
+    "url": "https://www.tamtaminfo.com/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "BusinessDay - Latest",
+    "url": "https://businessday.ng/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "Channels Television - Latest",
+    "url": "https://www.channelstv.com/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "Daily Post - Latest",
+    "url": "https://dailypost.ng/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "Daily Trust - Latest",
+    "url": "https://dailytrust.com/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "Leadership - Latest",
+    "url": "https://leadership.ng/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "Nairametrics - Latest",
+    "url": "https://nairametrics.com/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "Premium Times - Latest",
+    "url": "https://www.premiumtimesng.com/feed"
+  },
+  {
+    "group": "NG",
+    "source": "The Punch - Latest",
+    "url": "https://punchng.com/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "ThisDay - Latest",
+    "url": "https://www.thisdaylive.com/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "Vanguard - Latest",
+    "url": "https://www.vanguardngr.com/feed/"
+  },
+  {
+    "group": "NG",
+    "source": "Vanguard - Politics",
+    "url": "https://www.vanguardngr.com/category/politics/feed/"
+  },
+  {
+    "group": "NI",
+    "source": "Confidencial - Latest",
+    "url": "https://confidencial.digital/feed/"
+  },
+  {
+    "group": "NI",
+    "source": "Despacho 505 - Latest",
+    "url": "https://www.despacho505.com/feed/"
+  },
+  {
+    "group": "NI",
+    "source": "Divergentes - Latest",
+    "url": "https://www.divergentes.com/feed/"
+  },
+  {
+    "group": "NI",
+    "source": "Nicaragua Actual - Latest",
+    "url": "https://nicaraguaactual.tv/feed/"
+  },
+  {
+    "group": "NI",
+    "source": "Nicaragua Investiga - Latest",
+    "url": "https://nicaraguainvestiga.com/feed/"
+  },
+  {
+    "group": "NL",
+    "source": "NRC - Alle artikelen",
+    "url": "https://www.nrc.nl/rss/"
+  },
+  {
+    "group": "NL",
+    "source": "NU.nl - Algemeen",
+    "url": "https://www.nu.nl/rss/Algemeen"
+  },
+  {
+    "group": "NL",
+    "source": "NU.nl - Binnenland",
+    "url": "https://www.nu.nl/rss/Binnenland"
+  },
+  {
+    "group": "NL",
+    "source": "NU.nl - Buitenland",
+    "url": "https://www.nu.nl/rss/Buitenland"
+  },
+  {
+    "group": "NL",
+    "source": "Nederlandse Omroep Stichting - Binnenland",
+    "url": "https://feeds.nos.nl/nosnieuwsbinnenland"
+  },
+  {
+    "group": "NL",
+    "source": "Nederlandse Omroep Stichting - Buitenland",
+    "url": "https://feeds.nos.nl/nosnieuwsbuitenland"
+  },
+  {
+    "group": "NL",
+    "source": "Nederlandse Omroep Stichting - Economie",
+    "url": "https://feeds.nos.nl/nosnieuwseconomie"
+  },
+  {
+    "group": "NL",
+    "source": "RTL Nieuws - Nieuws",
+    "url": "https://www.rtlnieuws.nl/rss.xml"
+  },
+  {
+    "group": "NL",
+    "source": "Trouw - Voorpagina",
+    "url": "https://www.trouw.nl/voorpagina/rss.xml"
+  },
+  {
+    "group": "NL",
+    "source": "de Volkskrant - Voorpagina",
+    "url": "https://www.volkskrant.nl/voorpagina/rss.xml"
+  },
+  {
+    "group": "NO",
+    "source": "Adresseavisen - Nyheter",
+    "url": "https://www.adressa.no/rss"
+  },
+  {
+    "group": "NO",
+    "source": "Dagbladet - Siste",
+    "url": "https://www.dagbladet.no/rss/"
+  },
+  {
+    "group": "NO",
+    "source": "E24 - Siste nytt",
+    "url": "https://e24.no/rss"
+  },
+  {
+    "group": "NO",
+    "source": "Klassekampen - Siste saker",
+    "url": "https://klassekampen.no/rss"
+  },
+  {
+    "group": "NO",
+    "source": "Norsk rikskringkasting - Siste nytt",
+    "url": "https://www.nrk.no/nyheter/siste.rss"
+  },
+  {
+    "group": "NO",
+    "source": "Norsk rikskringkasting - Urix (utenriks)",
+    "url": "https://www.nrk.no/urix/toppsaker.rss"
+  },
+  {
+    "group": "NO",
+    "source": "TV 2 - Nyheter",
+    "url": "https://www.tv2.no/rss/nyheter"
+  },
+  {
+    "group": "NO",
+    "source": "The Local Norway - All news",
+    "url": "https://feeds.thelocal.com/rss/builder/no"
+  },
+  {
+    "group": "NP",
+    "source": "Himal Khabar - Latest",
+    "url": "https://www.himalkhabar.com/feed"
+  },
+  {
+    "group": "NP",
+    "source": "Khabarhub - English",
+    "url": "https://english.khabarhub.com/feed/"
+  },
+  {
+    "group": "NP",
+    "source": "Nepali Times - Latest",
+    "url": "https://nepalitimes.com/feed"
+  },
+  {
+    "group": "NP",
+    "source": "Onlinekhabar - English",
+    "url": "https://english.onlinekhabar.com/feed"
+  },
+  {
+    "group": "NP",
+    "source": "Onlinekhabar - Latest",
+    "url": "https://www.onlinekhabar.com/feed"
+  },
+  {
+    "group": "NP",
+    "source": "Ratopati - Latest",
+    "url": "https://ratopati.com/feed"
+  },
+  {
+    "group": "NP",
+    "source": "Setopati - Latest",
+    "url": "https://www.setopati.com/feed"
+  },
+  {
+    "group": "NP",
+    "source": "The Rising Nepal - Latest",
+    "url": "https://risingnepaldaily.com/rss"
+  },
+  {
+    "group": "NZ",
+    "source": "1News - Latest",
+    "url": "https://www.1news.co.nz/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "NZ",
+    "source": "Newsroom - Latest",
+    "url": "https://newsroom.co.nz/feed/"
+  },
+  {
+    "group": "NZ",
+    "source": "Radio New Zealand - Business",
+    "url": "https://www.rnz.co.nz/rss/business.xml"
+  },
+  {
+    "group": "NZ",
+    "source": "Radio New Zealand - National",
+    "url": "https://www.rnz.co.nz/rss/national.xml"
+  },
+  {
+    "group": "NZ",
+    "source": "Radio New Zealand - Politics",
+    "url": "https://www.rnz.co.nz/rss/political.xml"
+  },
+  {
+    "group": "NZ",
+    "source": "Stuff - Latest",
+    "url": "https://www.stuff.co.nz/rss"
+  },
+  {
+    "group": "NZ",
+    "source": "The New Zealand Herald - Latest",
+    "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml"
+  },
+  {
+    "group": "OM",
+    "source": "Al Roya - Latest",
+    "url": "https://alroya.om/rss"
+  },
+  {
+    "group": "OM",
+    "source": "The Arabian Stories - Latest",
+    "url": "https://www.thearabianstories.com/feed/"
+  },
+  {
+    "group": "OM",
+    "source": "Times of Oman - Latest",
+    "url": "https://timesofoman.com/feed"
+  },
+  {
+    "group": "PA",
+    "source": "Crítica - Latest",
+    "url": "https://www.critica.com.pa/rss.xml"
+  },
+  {
+    "group": "PA",
+    "source": "Destino Panamá - Latest",
+    "url": "https://www.destinopanama.com.pa/feed"
+  },
+  {
+    "group": "PA",
+    "source": "La Prensa - Latest",
+    "url": "https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "PA",
+    "source": "Panamá América - Latest",
+    "url": "https://www.panamaamerica.com.pa/rss.xml"
+  },
+  {
+    "group": "PE",
+    "source": "Andina - Latest",
+    "url": "https://andina.pe/agencia/rss.aspx"
+  },
+  {
+    "group": "PE",
+    "source": "Diario Correo - Latest",
+    "url": "https://diariocorreo.pe/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "PE",
+    "source": "El Comercio - Latest",
+    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "PE",
+    "source": "Gestión - Latest",
+    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "PE",
+    "source": "IDL-Reporteros - Latest",
+    "url": "https://www.idl-reporteros.pe/feed/"
+  },
+  {
+    "group": "PE",
+    "source": "Peru Reports - Latest",
+    "url": "https://perureports.com/feed/"
+  },
+  {
+    "group": "PE",
+    "source": "RPP Noticias - Latest",
+    "url": "https://rpp.pe/feed"
+  },
+  {
+    "group": "PE",
+    "source": "Trome - Latest",
+    "url": "https://trome.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "PE",
+    "source": "Wayka - Latest",
+    "url": "https://wayka.pe/feed/"
+  },
+  {
+    "group": "PG",
+    "source": "Business Advantage PNG - Latest",
+    "url": "https://www.businessadvantagepng.com/feed/"
+  },
+  {
+    "group": "PG",
+    "source": "Post-Courier - Latest",
+    "url": "https://www.postcourier.com.pg/feed/"
+  },
+  {
+    "group": "PH",
+    "source": "BusinessWorld - Latest",
+    "url": "https://www.bworldonline.com/feed/"
+  },
+  {
+    "group": "PH",
+    "source": "GMA News - Latest",
+    "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml"
+  },
+  {
+    "group": "PH",
+    "source": "Philippine Daily Inquirer - Business",
+    "url": "https://business.inquirer.net/feed"
+  },
+  {
+    "group": "PH",
+    "source": "Philippine Daily Inquirer - Latest",
+    "url": "https://www.inquirer.net/fullfeed"
+  },
+  {
+    "group": "PH",
+    "source": "Philippine Daily Inquirer - News",
+    "url": "https://newsinfo.inquirer.net/feed"
+  },
+  {
+    "group": "PH",
+    "source": "Rappler - Latest",
+    "url": "https://www.rappler.com/feed/"
+  },
+  {
+    "group": "PH",
+    "source": "The Manila Times - News",
+    "url": "https://www.manilatimes.net/news/feed/"
+  },
+  {
+    "group": "PH",
+    "source": "The Philippine Star - Business",
+    "url": "https://www.philstar.com/rss/business"
+  },
+  {
+    "group": "PH",
+    "source": "The Philippine Star - Headlines",
+    "url": "https://www.philstar.com/rss/headlines"
+  },
+  {
+    "group": "PK",
+    "source": "ARY News - Latest",
+    "url": "https://arynews.tv/feed/"
+  },
+  {
+    "group": "PK",
+    "source": "Associated Press of Pakistan - Latest",
+    "url": "https://www.app.com.pk/feed/"
+  },
+  {
+    "group": "PK",
+    "source": "Business Recorder - Latest",
+    "url": "https://www.brecorder.com/feeds/latest-news"
+  },
+  {
+    "group": "PK",
+    "source": "Daily Times - Latest",
+    "url": "https://dailytimes.com.pk/feed/"
+  },
+  {
+    "group": "PK",
+    "source": "Dawn - Business",
+    "url": "https://www.dawn.com/feeds/business"
+  },
+  {
+    "group": "PK",
+    "source": "Dawn - Home",
+    "url": "https://www.dawn.com/feeds/home"
+  },
+  {
+    "group": "PK",
+    "source": "Express News - Latest (Urdu)",
+    "url": "https://www.express.pk/feed/"
+  },
+  {
+    "group": "PK",
+    "source": "The Express Tribune - Home",
+    "url": "https://tribune.com.pk/feed/home"
+  },
+  {
+    "group": "PL",
+    "source": "Gazeta Wyborcza - Najnowsze",
+    "url": "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml"
+  },
+  {
+    "group": "PL",
+    "source": "Gazeta.pl - Wiadomości",
+    "url": "https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.htm"
+  },
+  {
+    "group": "PL",
+    "source": "Interia - Wydarzenia",
+    "url": "https://wydarzenia.interia.pl/feed"
+  },
+  {
+    "group": "PL",
+    "source": "Money.pl - Najnowsze",
+    "url": "https://www.money.pl/rss/rss.xml"
+  },
+  {
+    "group": "PL",
+    "source": "OKO.press - Najnowsze",
+    "url": "https://oko.press/feed/"
+  },
+  {
+    "group": "PL",
+    "source": "Polsat News - Polska",
+    "url": "https://www.polsatnews.pl/rss/polska.xml"
+  },
+  {
+    "group": "PL",
+    "source": "Polsat News - Świat",
+    "url": "https://www.polsatnews.pl/rss/swiat.xml"
+  },
+  {
+    "group": "PL",
+    "source": "Rzeczpospolita - Najnowsze",
+    "url": "https://www.rp.pl/rss_main"
+  },
+  {
+    "group": "PL",
+    "source": "wnp.pl - Wszystkie",
+    "url": "https://www.wnp.pl/rss/serwis_rss.xml"
+  },
+  {
+    "group": "PT",
+    "source": "Correio da Manhã - Últimas",
+    "url": "https://www.cmjornal.pt/rss"
+  },
+  {
+    "group": "PT",
+    "source": "Diário de Notícias - Últimas",
+    "url": "https://www.dn.pt/feed/"
+  },
+  {
+    "group": "PT",
+    "source": "ECO - Últimas",
+    "url": "https://eco.sapo.pt/feed/"
+  },
+  {
+    "group": "PT",
+    "source": "Jornal de Negócios - Últimas",
+    "url": "https://www.jornaldenegocios.pt/rss"
+  },
+  {
+    "group": "PT",
+    "source": "Notícias ao Minuto - Última hora",
+    "url": "https://www.noticiasaominuto.com/rss/ultima-hora"
+  },
+  {
+    "group": "PT",
+    "source": "Portugal Resident - All news",
+    "url": "https://www.portugalresident.com/feed/"
+  },
+  {
+    "group": "PT",
+    "source": "Público - Últimas",
+    "url": "https://feeds.feedburner.com/PublicoRSS"
+  },
+  {
+    "group": "PT",
+    "source": "Rádio e Televisão de Portugal - Notícias",
+    "url": "https://www.rtp.pt/noticias/rss"
+  },
+  {
+    "group": "PT",
+    "source": "Sábado - Últimas",
+    "url": "https://www.sabado.pt/rss"
+  },
+  {
+    "group": "PT",
+    "source": "The Portugal News - All news",
+    "url": "https://www.theportugalnews.com/rss"
+  },
+  {
+    "group": "PW",
+    "source": "Island Times - Latest",
+    "url": "https://islandtimes.org/feed/"
+  },
+  {
+    "group": "PW",
+    "source": "Tia Belau - Latest",
+    "url": "https://tiabelaunews.com/feed"
+  },
+  {
+    "group": "PY",
+    "source": "ABC Color - Latest",
+    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "PY",
+    "source": "El Independiente - Latest",
+    "url": "https://independiente.com.py/feed/"
+  },
+  {
+    "group": "PY",
+    "source": "La Clave - Latest",
+    "url": "https://www.laclave.com.py/feed/"
+  },
+  {
+    "group": "PY",
+    "source": "La Nación - Latest",
+    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "group": "PY",
+    "source": "MarketData - Latest",
+    "url": "https://marketdata.com.py/feed/"
+  },
+  {
+    "group": "QA",
+    "source": "Doha News - All news",
+    "url": "https://dohanews.co/feed/"
+  },
+  {
+    "group": "QA",
+    "source": "Gulf Times - Business",
+    "url": "https://www.gulf-times.com/rssFeed/2"
+  },
+  {
+    "group": "QA",
+    "source": "Gulf Times - International",
+    "url": "https://www.gulf-times.com/rssFeed/9"
+  },
+  {
+    "group": "QA",
+    "source": "Gulf Times - Qatar",
+    "url": "https://www.gulf-times.com/rssFeed/8"
+  },
+  {
+    "group": "QA",
+    "source": "Qatar Tribune - Latest news",
+    "url": "https://www.qatar-tribune.com/rssFeed/0"
+  },
+  {
+    "group": "QA",
+    "source": "Qatar Tribune - Nation",
+    "url": "https://www.qatar-tribune.com/rssFeed/63"
+  },
+  {
+    "group": "QA",
+    "source": "الجزيرة نت (Al Jazeera Arabic) - أخبار (All news)",
+    "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"
+  },
+  {
+    "group": "QA",
+    "source": "الشرق (Al-Sharq) - آخر الأخبار (Latest news)",
+    "url": "https://al-sharq.com/rss/latestNews"
+  },
+  {
+    "group": "QA",
+    "source": "العرب (Al Arab) - آخر الأخبار (Latest news)",
+    "url": "https://alarab.qa/rss/latestNews"
+  },
+  {
+    "group": "QA",
+    "source": "لوسيل (Lusail News) - آخر الأخبار (Latest news)",
+    "url": "https://www.lusailnews.net/rss/latestNews"
+  },
+  {
+    "group": "RO",
+    "source": "Adevărul - Ultimele știri",
+    "url": "https://adevarul.ro/rss/index"
+  },
+  {
+    "group": "RO",
+    "source": "Edupedu.ro - Toate",
+    "url": "https://www.edupedu.ro/feed/"
+  },
+  {
+    "group": "RO",
+    "source": "Euronews România - Toate știrile",
+    "url": "https://www.euronews.ro/api/feed/toate-stirile"
+  },
+  {
+    "group": "RO",
+    "source": "Libertatea - Ultimele știri",
+    "url": "https://www.libertatea.ro/feed"
+  },
+  {
+    "group": "RO",
+    "source": "Mediafax - Ultimele știri",
+    "url": "https://www.mediafax.ro/feed"
+  },
+  {
+    "group": "RO",
+    "source": "Recorder - Toate",
+    "url": "https://recorder.ro/feed/"
+  },
+  {
+    "group": "RO",
+    "source": "Romania Insider - All news",
+    "url": "https://www.romania-insider.com/feed"
+  },
+  {
+    "group": "RO",
+    "source": "Ziarul Financiar - Ultimele știri",
+    "url": "https://www.zf.ro/rss"
+  },
+  {
+    "group": "RO",
+    "source": "Știrile ProTV - Ultimele știri",
+    "url": "https://stirileprotv.ro/rss/"
+  },
+  {
+    "group": "RS",
+    "source": "B92 - Najnovije",
+    "url": "https://www.b92.net/feed/"
+  },
+  {
+    "group": "RS",
+    "source": "Cenzolovka - Najnovije",
+    "url": "https://www.cenzolovka.rs/feed/"
+  },
+  {
+    "group": "RS",
+    "source": "Insajder - Najnovije vesti",
+    "url": "https://insajder.net/feed.xml"
+  },
+  {
+    "group": "RS",
+    "source": "Južne vesti - Najnovije",
+    "url": "https://www.juznevesti.com/feed/"
+  },
+  {
+    "group": "RS",
+    "source": "Nova.rs - Najnovije",
+    "url": "https://nova.rs/feed/"
+  },
+  {
+    "group": "RS",
+    "source": "Vreme - Najnovije",
+    "url": "https://vreme.com/feed/"
+  },
+  {
+    "group": "RS",
+    "source": "Политика (Politika) - Најновије (Latest)",
+    "url": "https://www.politika.rs/rss/"
+  },
+  {
+    "group": "RU",
+    "source": "Gazeta.ru - Latest",
+    "url": "https://www.gazeta.ru/export/rss/first.xml"
+  },
+  {
+    "group": "RU",
+    "source": "Kommersant - Economy",
+    "url": "https://www.kommersant.ru/RSS/section-economics.xml"
+  },
+  {
+    "group": "RU",
+    "source": "Kommersant - World",
+    "url": "https://www.kommersant.ru/RSS/section-world.xml"
+  },
+  {
+    "group": "RU",
+    "source": "RBC - Latest",
+    "url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss"
+  },
+  {
+    "group": "RU",
+    "source": "TASS - Latest",
+    "url": "https://tass.ru/rss/v2.xml"
+  },
+  {
+    "group": "RU",
+    "source": "Vedomosti - Latest",
+    "url": "https://www.vedomosti.ru/rss/news"
+  },
+  {
+    "group": "RW",
+    "source": "KT Press - Latest",
+    "url": "https://www.ktpress.rw/feed/"
+  },
+  {
+    "group": "RW",
+    "source": "Kigali Today - Latest",
+    "url": "https://www.kigalitoday.com/spip.php?page=backend"
+  },
+  {
+    "group": "RW",
+    "source": "Rwanda Dispatch - Latest",
+    "url": "https://rwandadispatch.com/feed/"
+  },
+  {
+    "group": "RW",
+    "source": "Taarifa - Latest",
+    "url": "https://taarifa.rw/feed/"
+  },
+  {
+    "group": "RW",
+    "source": "The Chronicles - Latest",
+    "url": "https://www.chronicles.rw/feed/"
+  },
+  {
+    "group": "RW",
+    "source": "Umuseke - Latest",
+    "url": "https://umuseke.rw/feed"
+  },
+  {
+    "group": "SA",
+    "source": "Ajel - Latest",
+    "url": "https://ajel.sa/feed"
+  },
+  {
+    "group": "SA",
+    "source": "Al Bilad - Latest",
+    "url": "https://albiladdaily.com/feed/"
+  },
+  {
+    "group": "SA",
+    "source": "Arab News - Latest",
+    "url": "https://www.arabnews.com/rss.xml"
+  },
+  {
+    "group": "SA",
+    "source": "Asharq Al-Awsat - English",
+    "url": "https://english.aawsat.com/feed"
+  },
+  {
+    "group": "SA",
+    "source": "Asharq Al-Awsat - Latest",
+    "url": "https://aawsat.com/feed"
+  },
+  {
+    "group": "SB",
+    "source": "In-Depth Solomons - Latest",
+    "url": "https://indepthsolomons.com.sb/feed/"
+  },
+  {
+    "group": "SB",
+    "source": "Island Sun - Latest",
+    "url": "https://theislandsun.com.sb/feed/"
+  },
+  {
+    "group": "SB",
+    "source": "Solomon Islands Broadcasting Corporation - Latest",
+    "url": "https://www.sibconline.com.sb/feed/"
+  },
+  {
+    "group": "SB",
+    "source": "Solomon Islands Government - Latest",
+    "url": "https://solomons.gov.sb/feed/"
+  },
+  {
+    "group": "SC",
+    "source": "Seychelles Broadcasting Corporation - Latest",
+    "url": "https://www.sbc.sc/feed/"
+  },
+  {
+    "group": "SD",
+    "source": "Ayin Network - English",
+    "url": "https://3ayin.com/en/feed/"
+  },
+  {
+    "group": "SD",
+    "source": "Baj News - Latest",
+    "url": "https://www.bajnews.net/feed"
+  },
+  {
+    "group": "SD",
+    "source": "Radio Dabanga - English",
+    "url": "https://www.dabangasudan.org/en/feed"
+  },
+  {
+    "group": "SD",
+    "source": "Radio Dabanga - Latest",
+    "url": "https://www.dabangasudan.org/ar/feed"
+  },
+  {
+    "group": "SD",
+    "source": "Sudan Tribune - Latest",
+    "url": "https://sudantribune.net/feed/"
+  },
+  {
+    "group": "SD",
+    "source": "Sudanile - Latest",
+    "url": "https://sudanile.com/feed/"
+  },
+  {
+    "group": "SE",
+    "source": "Aftonbladet - Senaste nytt",
+    "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/"
+  },
+  {
+    "group": "SE",
+    "source": "Dagens Nyheter - Senaste",
+    "url": "https://www.dn.se/rss/"
+  },
+  {
+    "group": "SE",
+    "source": "Dagens industri - Senaste",
+    "url": "https://www.di.se/rss"
+  },
+  {
+    "group": "SE",
+    "source": "ETC - Senaste",
+    "url": "https://www.etc.se/rss.xml"
+  },
+  {
+    "group": "SE",
+    "source": "Expressen - Nyheter",
+    "url": "https://feeds.expressen.se/nyheter/"
+  },
+  {
+    "group": "SE",
+    "source": "Sveriges Television - Inrikes",
+    "url": "https://www.svt.se/nyheter/inrikes/rss.xml"
+  },
+  {
+    "group": "SE",
+    "source": "Sveriges Television - Utrikes",
+    "url": "https://www.svt.se/nyheter/utrikes/rss.xml"
+  },
+  {
+    "group": "SE",
+    "source": "Sydsvenskan - Senaste",
+    "url": "https://www.sydsvenskan.se/feeds/feed.xml"
+  },
+  {
+    "group": "SE",
+    "source": "The Local Sweden - All news",
+    "url": "https://feeds.thelocal.com/rss/builder/se"
+  },
+  {
+    "group": "SG",
+    "source": "Channel News Asia - Asia",
+    "url": "https://www.channelnewsasia.com/rssfeeds/8395744"
+  },
+  {
+    "group": "SG",
+    "source": "Channel News Asia - Latest News",
+    "url": "https://www.channelnewsasia.com/rssfeeds/8395986"
+  },
+  {
+    "group": "SG",
+    "source": "Channel News Asia - World",
+    "url": "https://www.channelnewsasia.com/rssfeeds/8395884"
+  },
+  {
+    "group": "SG",
+    "source": "Mothership - All news",
+    "url": "https://mothership.sg/feed/"
+  },
+  {
+    "group": "SG",
+    "source": "Tech in Asia - All articles",
+    "url": "https://www.techinasia.com/feed/"
+  },
+  {
+    "group": "SG",
+    "source": "The Business Times - Latest",
+    "url": "https://www.businesstimes.com.sg/rss.xml"
+  },
+  {
+    "group": "SG",
+    "source": "The Independent Singapore - All news",
+    "url": "https://theindependent.sg/feed.xml"
+  },
+  {
+    "group": "SG",
+    "source": "The Straits Times - Asia",
+    "url": "https://www.straitstimes.com/news/asia/rss.xml"
+  },
+  {
+    "group": "SG",
+    "source": "The Straits Times - Singapore",
+    "url": "https://www.straitstimes.com/news/singapore/rss.xml"
+  },
+  {
+    "group": "SG",
+    "source": "The Straits Times - World",
+    "url": "https://www.straitstimes.com/news/world/rss.xml"
+  },
+  {
+    "group": "SI",
+    "source": "24ur - Latest",
+    "url": "https://www.24ur.com/rss"
+  },
+  {
+    "group": "SI",
+    "source": "Delo - Latest",
+    "url": "https://www.delo.si/rss"
+  },
+  {
+    "group": "SI",
+    "source": "Nova24TV - Latest",
+    "url": "https://nova24tv.si/feed/"
+  },
+  {
+    "group": "SI",
+    "source": "RTV Slovenija - Latest",
+    "url": "https://www.rtvslo.si/feeds/00.xml"
+  },
+  {
+    "group": "SI",
+    "source": "Siol.net - Latest",
+    "url": "https://siol.net/feeds/latest"
+  },
+  {
+    "group": "SI",
+    "source": "The Slovenia Times - Latest",
+    "url": "https://sloveniatimes.com/feed/"
+  },
+  {
+    "group": "SI",
+    "source": "Večer - Latest",
+    "url": "https://vecer.com/rss"
+  },
+  {
+    "group": "SI",
+    "source": "Žurnal24 - Latest",
+    "url": "https://www.zurnal24.si/feeds/latest"
+  },
+  {
+    "group": "SK",
+    "source": "Hospodárske noviny - Latest",
+    "url": "https://hnonline.sk/feed"
+  },
+  {
+    "group": "SK",
+    "source": "Postoj - Latest",
+    "url": "https://www.postoj.sk/rss"
+  },
+  {
+    "group": "SK",
+    "source": "Pravda - Latest",
+    "url": "https://spravy.pravda.sk/rss/xml/"
+  },
+  {
+    "group": "SK",
+    "source": "SME - Latest",
+    "url": "https://www.sme.sk/rss-title"
+  },
+  {
+    "group": "SK",
+    "source": "Startitup - Latest",
+    "url": "https://www.startitup.sk/feed/"
+  },
+  {
+    "group": "SK",
+    "source": "TASR - Latest",
+    "url": "https://www.teraz.sk/rss/vsetky-spravy.rss"
+  },
+  {
+    "group": "SK",
+    "source": "The Slovak Spectator - Latest",
+    "url": "https://spectator.sme.sk/rss-title"
+  },
+  {
+    "group": "SK",
+    "source": "Topky - Domestic",
+    "url": "https://www.topky.sk/rss/10/Spravy_-_Domace.rss"
+  },
+  {
+    "group": "SK",
+    "source": "Webnoviny - Latest",
+    "url": "https://www.webnoviny.sk/feed/"
+  },
+  {
+    "group": "SL",
+    "source": "AYV News - Latest",
+    "url": "https://ayvnews.com/feed/"
+  },
+  {
+    "group": "SL",
+    "source": "Sierra Leone Telegraph - Latest",
+    "url": "https://www.thesierraleonetelegraph.com/feed/"
+  },
+  {
+    "group": "SL",
+    "source": "Sierraloaded - Latest",
+    "url": "https://www.sierraloaded.sl/feed/"
+  },
+  {
+    "group": "SL",
+    "source": "The Calabash Newspaper - Latest",
+    "url": "https://thecalabashnewspaper.com/feed/"
+  },
+  {
+    "group": "SM",
+    "source": "GiornaleSM - Latest",
+    "url": "https://www.giornalesm.com/feed/"
+  },
+  {
+    "group": "SM",
+    "source": "Libertas - Latest",
+    "url": "https://www.libertas.sm/feed/"
+  },
+  {
+    "group": "SN",
+    "source": "Dakaractu - Latest",
+    "url": "https://www.dakaractu.com/xml/syndication.rss"
+  },
+  {
+    "group": "SN",
+    "source": "Emedia - Latest",
+    "url": "https://emedia.sn/feed"
+  },
+  {
+    "group": "SN",
+    "source": "Le Quotidien - Latest",
+    "url": "https://lequotidien.sn/feed/"
+  },
+  {
+    "group": "SN",
+    "source": "Le Soleil - Latest",
+    "url": "https://www.lesoleil.sn/feed/"
+  },
+  {
+    "group": "SN",
+    "source": "Leral - Latest",
+    "url": "https://www.leral.net/xml/syndication.rss"
+  },
+  {
+    "group": "SN",
+    "source": "PressAfrik - Latest",
+    "url": "https://www.pressafrik.com/xml/syndication.rss"
+  },
+  {
+    "group": "SN",
+    "source": "Rewmi - Latest",
+    "url": "https://www.rewmi.com/feed"
+  },
+  {
+    "group": "SN",
+    "source": "SeneNews - Latest",
+    "url": "https://www.senenews.com/feed"
+  },
+  {
+    "group": "SN",
+    "source": "Senego - Latest",
+    "url": "https://senego.com/feed"
+  },
+  {
+    "group": "SO",
+    "source": "Caasimada - Latest",
+    "url": "https://www.caasimada.net/feed/"
+  },
+  {
+    "group": "SO",
+    "source": "Hiiraan Online - Latest",
+    "url": "https://www.hiiraan.com/news.xml"
+  },
+  {
+    "group": "SO",
+    "source": "Horseed Media - Latest",
+    "url": "https://horseedmedia.net/feed/"
+  },
+  {
+    "group": "SO",
+    "source": "Puntland Post - Latest",
+    "url": "https://puntlandpost.net/feed/"
+  },
+  {
+    "group": "SO",
+    "source": "Somali Guardian - Latest",
+    "url": "https://somaliguardian.com/feed/"
+  },
+  {
+    "group": "SO",
+    "source": "Somaliland Standard - Latest",
+    "url": "https://somalilandstandard.com/feed/"
+  },
+  {
+    "group": "SO",
+    "source": "The Somali Digest - Latest",
+    "url": "https://thesomalidigest.com/feed/"
+  },
+  {
+    "group": "SR",
+    "source": "ABC Suriname - Latest",
+    "url": "https://abcsuriname.com/feed"
+  },
+  {
+    "group": "SR",
+    "source": "Culturu - Latest",
+    "url": "https://culturu.com/feed/"
+  },
+  {
+    "group": "SR",
+    "source": "Dagblad Suriname - Latest",
+    "url": "https://www.dbsuriname.com/feed/"
+  },
+  {
+    "group": "SR",
+    "source": "De Ware Tijd - Latest",
+    "url": "https://dwtonline.com/feed/"
+  },
+  {
+    "group": "SR",
+    "source": "GFC Nieuws - Latest",
+    "url": "https://www.gfcnieuws.com/feed/"
+  },
+  {
+    "group": "SR",
+    "source": "Starnieuws - Latest",
+    "url": "https://www.starnieuws.com/rss/starnieuws.rss"
+  },
+  {
+    "group": "SR",
+    "source": "Suriname Herald - Latest",
+    "url": "https://www.srherald.com/feed/"
+  },
+  {
+    "group": "SR",
+    "source": "Waterkant - Latest",
+    "url": "https://www.waterkant.net/feed/"
+  },
+  {
+    "group": "SS",
+    "source": "Eye Radio - Latest",
+    "url": "https://www.eyeradio.org/feed/"
+  },
+  {
+    "group": "SS",
+    "source": "Hot in Juba - Latest",
+    "url": "https://hotinjuba.com/feed/"
+  },
+  {
+    "group": "SS",
+    "source": "Radio Tamazuj - Latest",
+    "url": "https://www.radiotamazuj.org/en/rss"
+  },
+  {
+    "group": "SS",
+    "source": "Sudans Post - Latest",
+    "url": "https://www.sudanspost.com/feed/"
+  },
+  {
+    "group": "ST",
+    "source": "Jornal Tropical - Latest",
+    "url": "https://jornaltropical.st/feed"
+  },
+  {
+    "group": "ST",
+    "source": "STP-Press - Latest",
+    "url": "https://www.stp-press.st/feed/"
+  },
+  {
+    "group": "ST",
+    "source": "Téla Nón - Latest",
+    "url": "https://www.telanon.info/feed/"
+  },
+  {
+    "group": "SV",
+    "source": "ContraPunto - Latest",
+    "url": "https://www.contrapunto.com.sv/feed/"
+  },
+  {
+    "group": "SV",
+    "source": "Diario Co Latino - Latest",
+    "url": "https://www.diariocolatino.com/feed/"
+  },
+  {
+    "group": "SV",
+    "source": "Focos - Latest",
+    "url": "https://focostv.com/feed/"
+  },
+  {
+    "group": "SV",
+    "source": "Gato Encerrado - Latest",
+    "url": "https://gatoencerrado.news/feed/"
+  },
+  {
+    "group": "SV",
+    "source": "Revista Factum - Latest",
+    "url": "https://www.revistafactum.com/feed/"
+  },
+  {
+    "group": "SY",
+    "source": "Al-Watan - Latest",
+    "url": "https://alwatan.sy/feed"
+  },
+  {
+    "group": "SY",
+    "source": "Enab Baladi - Latest",
+    "url": "https://www.enabbaladi.net/feed/"
+  },
+  {
+    "group": "SY",
+    "source": "Levant24 - Latest",
+    "url": "https://levant24.com/feed/"
+  },
+  {
+    "group": "SY",
+    "source": "North Press Agency - English",
+    "url": "https://npasyria.com/en/feed/"
+  },
+  {
+    "group": "SY",
+    "source": "Syria Direct - Latest",
+    "url": "https://syriadirect.org/feed/"
+  },
+  {
+    "group": "SY",
+    "source": "Syria TV - Latest",
+    "url": "https://www.syria.tv/rss"
+  },
+  {
+    "group": "SY",
+    "source": "Syrian Arab News Agency - English",
+    "url": "https://sana.sy/en/?feed=rss2"
+  },
+  {
+    "group": "SY",
+    "source": "Syrian Arab News Agency - Latest",
+    "url": "https://sana.sy/?feed=rss2"
+  },
+  {
+    "group": "SY",
+    "source": "The Syria Report - Latest",
+    "url": "https://syria-report.com/feed/"
+  },
+  {
+    "group": "SY",
+    "source": "The Syrian Observer - Latest",
+    "url": "https://syrianobserver.com/feed"
+  },
+  {
+    "group": "SY",
+    "source": "Zaman al-Wasl - Latest",
+    "url": "https://www.zamanalwsl.net/rss"
+  },
+  {
+    "group": "SZ",
+    "source": "Eswatini Positive News - Latest",
+    "url": "https://eswatinipositivenews.online/feed/"
+  },
+  {
+    "group": "TD",
+    "source": "Alwihda Info - Latest",
+    "url": "https://www.alwihdainfo.com/rss"
+  },
+  {
+    "group": "TD",
+    "source": "Journal du Tchad - Latest",
+    "url": "https://journaldutchad.com/feed/"
+  },
+  {
+    "group": "TD",
+    "source": "Le Pays Tchad - Latest",
+    "url": "https://lepaystchad.com/feed"
+  },
+  {
+    "group": "TD",
+    "source": "Tchad One - Latest",
+    "url": "https://tchadone.com/feed"
+  },
+  {
+    "group": "TD",
+    "source": "Tchadinfos - Latest",
+    "url": "https://tchadinfos.com/feed/"
+  },
+  {
+    "group": "TD",
+    "source": "Toumaï Web Médias - Latest",
+    "url": "https://toumaiwebmedias.com/feed/"
+  },
+  {
+    "group": "TG",
+    "source": "27avril.com - Latest",
+    "url": "https://www.27avril.com/feed/"
+  },
+  {
+    "group": "TG",
+    "source": "Agence Togolaise de Presse - Latest",
+    "url": "https://www.atop.tg/feed"
+  },
+  {
+    "group": "TG",
+    "source": "Togo Actualité - Latest",
+    "url": "https://www.togoactualite.com/feed/"
+  },
+  {
+    "group": "TG",
+    "source": "Togo Presse - Latest",
+    "url": "https://togopresse.tg/feed"
+  },
+  {
+    "group": "TG",
+    "source": "iciLomé - Latest",
+    "url": "https://www.icilome.com/feed/"
+  },
+  {
+    "group": "TH",
+    "source": "Bangkok Post - Business",
+    "url": "https://www.bangkokpost.com/rss/data/business.xml"
+  },
+  {
+    "group": "TH",
+    "source": "Bangkok Post - Thailand",
+    "url": "https://www.bangkokpost.com/rss/data/thailand.xml"
+  },
+  {
+    "group": "TH",
+    "source": "Bangkok Post - Top stories",
+    "url": "https://www.bangkokpost.com/rss/data/topstories.xml"
+  },
+  {
+    "group": "TH",
+    "source": "Khaosod - Latest",
+    "url": "https://www.khaosod.co.th/feed"
+  },
+  {
+    "group": "TH",
+    "source": "Khaosod English - Latest",
+    "url": "https://www.khaosodenglish.com/feed/"
+  },
+  {
+    "group": "TH",
+    "source": "Matichon - Latest",
+    "url": "https://www.matichon.co.th/feed"
+  },
+  {
+    "group": "TH",
+    "source": "Prachachat Turakij - Latest",
+    "url": "https://www.prachachat.net/feed"
+  },
+  {
+    "group": "TH",
+    "source": "Prachatai - English",
+    "url": "https://prachataienglish.com/rss.xml"
+  },
+  {
+    "group": "TH",
+    "source": "Prachatai - Latest",
+    "url": "https://prachatai.com/rss.xml"
+  },
+  {
+    "group": "TH",
+    "source": "Thai Enquirer - Latest",
+    "url": "https://www.thaienquirer.com/feed/"
+  },
+  {
+    "group": "TH",
+    "source": "The Standard - Latest",
+    "url": "https://thestandard.co/feed/"
+  },
+  {
+    "group": "TH",
+    "source": "The Thaiger - Latest",
+    "url": "https://thethaiger.com/feed"
+  },
+  {
+    "group": "TJ",
+    "source": "Asia-Plus - English",
+    "url": "https://asiaplustj.info/en/rss"
+  },
+  {
+    "group": "TJ",
+    "source": "Asia-Plus - Latest",
+    "url": "https://asiaplustj.info/ru/rss"
+  },
+  {
+    "group": "TJ",
+    "source": "Avesta - Latest",
+    "url": "https://avesta.tj/feed/"
+  },
+  {
+    "group": "TJ",
+    "source": "Khovar - Latest",
+    "url": "https://khovar.tj/feed/"
+  },
+  {
+    "group": "TL",
+    "source": "Government of Timor-Leste - Latest",
+    "url": "https://timor-leste.gov.tl/?feed=rss2"
+  },
+  {
+    "group": "TL",
+    "source": "Hatutan - Latest",
+    "url": "https://hatutan.com/feed/"
+  },
+  {
+    "group": "TL",
+    "source": "Tatoli - English",
+    "url": "https://en.tatoli.tl/feed/"
+  },
+  {
+    "group": "TL",
+    "source": "Tatoli - Latest",
+    "url": "https://tatoli.tl/feed/"
+  },
+  {
+    "group": "TM",
+    "source": "Arzuw News - Latest",
+    "url": "https://arzuw.news/feed"
+  },
+  {
+    "group": "TM",
+    "source": "Business Turkmenistan - Latest",
+    "url": "https://business.com.tm/rss"
+  },
+  {
+    "group": "TM",
+    "source": "Chronicles of Turkmenistan - Latest",
+    "url": "https://www.hronikatm.com/feed/"
+  },
+  {
+    "group": "TM",
+    "source": "Turkmen.news - Latest",
+    "url": "https://turkmen.news/feed/"
+  },
+  {
+    "group": "TN",
+    "source": "African Manager - Latest",
+    "url": "https://africanmanager.com/feed/"
+  },
+  {
+    "group": "TN",
+    "source": "Gnet - Latest",
+    "url": "https://news.gnet.tn/feed/"
+  },
+  {
+    "group": "TN",
+    "source": "Inkyfada - Latest",
+    "url": "https://inkyfada.com/fr/feed/"
+  },
+  {
+    "group": "TN",
+    "source": "Kapitalis - Latest",
+    "url": "https://kapitalis.com/tunisie/feed/"
+  },
+  {
+    "group": "TN",
+    "source": "Leaders - Latest",
+    "url": "https://www.leaders.com.tn/rss"
+  },
+  {
+    "group": "TN",
+    "source": "Mosaique FM - Latest",
+    "url": "https://www.mosaiquefm.net/fr/rss"
+  },
+  {
+    "group": "TN",
+    "source": "Nawaat - Latest",
+    "url": "https://nawaat.org/feed/"
+  },
+  {
+    "group": "TN",
+    "source": "Réalités - Latest",
+    "url": "https://www.realites.com.tn/feed/"
+  },
+  {
+    "group": "TO",
+    "source": "Government of Tonga - Latest",
+    "url": "https://www.gov.to/feed/"
+  },
+  {
+    "group": "TO",
+    "source": "Kaniva Tonga - Latest",
+    "url": "https://www.kanivatonga.co.nz/feed/"
+  },
+  {
+    "group": "TO",
+    "source": "Matangi Tonga - Latest",
+    "url": "https://matangitonga.to/rss.xml"
+  },
+  {
+    "group": "TO",
+    "source": "Tonga Broadcasting Commission - Latest",
+    "url": "https://tbc.to/feed"
+  },
+  {
+    "group": "TR",
+    "source": "Anadolu Agency - Latest",
+    "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel"
+  },
+  {
+    "group": "TR",
+    "source": "Anadolu Agency - Latest (English)",
+    "url": "https://www.aa.com.tr/en/rss/default?cat=guncel"
+  },
+  {
+    "group": "TR",
+    "source": "Bianet - English",
+    "url": "https://bianet.org/biamag.rss"
+  },
+  {
+    "group": "TR",
+    "source": "CNN Türk - Latest",
+    "url": "https://www.cnnturk.com/feed/rss/all/news"
+  },
+  {
+    "group": "TR",
+    "source": "Cumhuriyet - Breaking",
+    "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml"
+  },
+  {
+    "group": "TR",
+    "source": "Daily Sabah - Turkey",
+    "url": "https://www.dailysabah.com/rssFeed/turkey"
+  },
+  {
+    "group": "TR",
+    "source": "Habertürk - Latest",
+    "url": "https://www.haberturk.com/rss"
+  },
+  {
+    "group": "TR",
+    "source": "Hürriyet - Front page",
+    "url": "https://www.hurriyet.com.tr/rss/anasayfa"
+  },
+  {
+    "group": "TR",
+    "source": "Milliyet - Agenda",
+    "url": "https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml"
+  },
+  {
+    "group": "TR",
+    "source": "NTV - Agenda",
+    "url": "https://www.ntv.com.tr/gundem.rss"
+  },
+  {
+    "group": "TR",
+    "source": "Sabah - Agenda",
+    "url": "https://www.sabah.com.tr/rss/gundem.xml"
+  },
+  {
+    "group": "TR",
+    "source": "Sözcü - Latest",
+    "url": "https://www.sozcu.com.tr/feeds-rss-category-sozcu"
+  },
+  {
+    "group": "TT",
+    "source": "CNC3 - Latest",
+    "url": "https://www.cnc3.co.tt/feed/"
+  },
+  {
+    "group": "TZ",
+    "source": "Daily News - Latest",
+    "url": "https://dailynews.co.tz/feed/"
+  },
+  {
+    "group": "TZ",
+    "source": "Global Publishers - Latest",
+    "url": "https://globalpublishers.co.tz/feed/"
+  },
+  {
+    "group": "TZ",
+    "source": "Habari Leo - Latest",
+    "url": "https://habarileo.co.tz/feed/"
+  },
+  {
+    "group": "TZ",
+    "source": "Jamhuri Media - Latest",
+    "url": "https://www.jamhurimedia.co.tz/feed/"
+  },
+  {
+    "group": "TZ",
+    "source": "Michuzi Blog - Latest",
+    "url": "https://issamichuzi.blogspot.com/feeds/posts/default"
+  },
+  {
+    "group": "TZ",
+    "source": "The Chanzo - Latest",
+    "url": "https://thechanzo.com/feed/"
+  },
+  {
+    "group": "UA",
+    "source": "Kyiv Post - All news",
+    "url": "https://www.kyivpost.com/feed"
+  },
+  {
+    "group": "UA",
+    "source": "The Kyiv Independent - News",
+    "url": "https://kyivindependent.com/news-archive/rss/"
+  },
+  {
+    "group": "UA",
+    "source": "Дзеркало тижня (ZN.ua) - Всі новини (All news)",
+    "url": "https://zn.ua/ukr/rss/full/"
+  },
+  {
+    "group": "UA",
+    "source": "ЛІГА.net (LIGA.net) - Бізнес (Business)",
+    "url": "https://biz.liga.net/ua/all/rss.xml"
+  },
+  {
+    "group": "UA",
+    "source": "ЛІГА.net (LIGA.net) - Новини (News)",
+    "url": "https://news.liga.net/ua/all/rss.xml"
+  },
+  {
+    "group": "UA",
+    "source": "ЛІГА.net (LIGA.net) - Фінанси (Finance)",
+    "url": "https://finance.liga.net/ua/export/all/rss.xml"
+  },
+  {
+    "group": "UA",
+    "source": "РБК-Україна (RBC-Ukraine) - Всі новини (All news)",
+    "url": "https://www.rbc.ua/static/rss/all.ukr.rss.xml"
+  },
+  {
+    "group": "UA",
+    "source": "УНІАН (UNIAN) - Новини (All news)",
+    "url": "https://www.unian.ua/rss"
+  },
+  {
+    "group": "UG",
+    "source": "CEO East Africa - Latest",
+    "url": "https://www.ceo.co.ug/feed/"
+  },
+  {
+    "group": "UG",
+    "source": "Eagle Online - Latest",
+    "url": "https://eagle.co.ug/feed"
+  },
+  {
+    "group": "UG",
+    "source": "Nile Post - Latest",
+    "url": "https://nilepost.co.ug/feed/"
+  },
+  {
+    "group": "UG",
+    "source": "Red Pepper - Latest",
+    "url": "https://redpepper.co.ug/feed/"
+  },
+  {
+    "group": "UG",
+    "source": "SoftPower News - Latest",
+    "url": "https://www.softpower.ug/feed/"
+  },
+  {
+    "group": "UG",
+    "source": "The Independent - Latest",
+    "url": "https://www.independent.co.ug/feed/"
+  },
+  {
+    "group": "UG",
+    "source": "The Observer - Latest",
+    "url": "https://observer.ug/feed"
+  },
+  {
+    "group": "UG",
+    "source": "Watchdog Uganda - Latest",
+    "url": "https://www.watchdoguganda.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Axios - Latest",
+    "url": "https://www.axios.com/feeds/feed.rss"
+  },
+  {
+    "group": "US",
+    "source": "Business Insider - All",
+    "url": "https://feeds.businessinsider.com/custom/all"
+  },
+  {
+    "group": "US",
+    "source": "BuzzFeed News - World",
+    "url": "https://www.buzzfeed.com/world.xml"
+  },
+  {
+    "group": "US",
+    "source": "CBN News - RSS",
+    "url": "https://www1.cbn.com/rss-cbn-articles-cbnnews.xml"
+  },
+  {
+    "group": "US",
+    "source": "CBN News - RSS - Christian World News",
+    "url": "https://www1.cbn.com/rss-cbn-news-christianworldnews.xml"
+  },
+  {
+    "group": "US",
+    "source": "CBN News - RSS - Politics",
+    "url": "https://www1.cbn.com/rss-cbn-news-politics.xml"
+  },
+  {
+    "group": "US",
+    "source": "CBS - Top Stories",
+    "url": "https://www.cbsnews.com/latest/rss/main"
+  },
+  {
+    "group": "US",
+    "source": "CBS - U.S.",
+    "url": "https://www.cbsnews.com/latest/rss/us"
+  },
+  {
+    "group": "US",
+    "source": "CBS - World",
+    "url": "https://www.cbsnews.com/latest/rss/world"
+  },
+  {
+    "group": "US",
+    "source": "Consumer News and Business Channel - Politics",
+    "url": "https://www.cnbc.com/id/10000113/device/rss/rss.html"
+  },
+  {
+    "group": "US",
+    "source": "Consumer News and Business Channel - Top News",
+    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+  },
+  {
+    "group": "US",
+    "source": "Consumer News and Business Channel - World News",
+    "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html"
+  },
+  {
+    "group": "US",
+    "source": "Courthouse News Service - Latest",
+    "url": "https://www.courthousenews.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Fast Company - Latest",
+    "url": "https://www.fastcompany.com/latest/rss"
+  },
+  {
+    "group": "US",
+    "source": "Google News - World",
+    "url": "https://news.google.com/news/rss/headlines/section/topic/WORLD?ned=us&hl=en"
+  },
+  {
+    "group": "US",
+    "source": "Grist - Latest",
+    "url": "https://grist.org/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Heatmap News - Latest",
+    "url": "https://heatmap.news/feeds/feed.rss"
+  },
+  {
+    "group": "US",
+    "source": "Huffington Post - Entertainment",
+    "url": "https://www.huffpost.com/section/entertainment/feed"
+  },
+  {
+    "group": "US",
+    "source": "Huffington Post - Politics",
+    "url": "https://www.huffpost.com/section/politics/feed"
+  },
+  {
+    "group": "US",
+    "source": "Huffington Post - World News",
+    "url": "https://www.huffpost.com/section/world-news/feed"
+  },
+  {
+    "group": "US",
+    "source": "KFF Health News - Latest",
+    "url": "https://kffhealthnews.org/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Live Science - Latest",
+    "url": "https://www.livescience.com/feeds.xml"
+  },
+  {
+    "group": "US",
+    "source": "MIT Technology Review - Latest",
+    "url": "https://www.technologyreview.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "New York Times - Africa",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml"
+  },
+  {
+    "group": "US",
+    "source": "New York Times - Baseball",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Baseball.xml"
+  },
+  {
+    "group": "US",
+    "source": "New York Times - Energy & Environment",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/EnergyEnvironment.xml"
+  },
+  {
+    "group": "US",
+    "source": "New York Times - Middle East",
+    "url": "https://www.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"
+  },
+  {
+    "group": "US",
+    "source": "New York Times - Politics",
+    "url": "https://www.nytimes.com/services/xml/rss/nyt/Politics.xml"
+  },
+  {
+    "group": "US",
+    "source": "New York Times - World",
+    "url": "https://www.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  {
+    "group": "US",
+    "source": "Nieman Journalism Lab - Latest",
+    "url": "https://www.niemanlab.org/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Raw Story - World News",
+    "url": "https://www.rawstory.com/category/world/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Reason - Latest",
+    "url": "https://reason.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "SCOTUSblog - Latest",
+    "url": "https://www.scotusblog.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Stateline - Latest",
+    "url": "https://stateline.org/feed/"
+  },
+  {
+    "group": "US",
+    "source": "The Baltimore Banner - Latest",
+    "url": "https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/"
+  },
+  {
+    "group": "US",
+    "source": "The Intercept - Latest",
+    "url": "https://theintercept.com/feed/?rss"
+  },
+  {
+    "group": "US",
+    "source": "The Seattle Times - All Business",
+    "url": "https://www.seattletimes.com/business/feed/"
+  },
+  {
+    "group": "US",
+    "source": "The Seattle Times - All Nation and World",
+    "url": "https://www.seattletimes.com/nation-world/feed/"
+  },
+  {
+    "group": "US",
+    "source": "The Seattle Times - All Seatle News",
+    "url": "https://www.seattletimes.com/seattle-news/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Tom's Hardware - Latest",
+    "url": "https://www.tomshardware.com/feeds.xml"
+  },
+  {
+    "group": "US",
+    "source": "VTDigger - Latest",
+    "url": "https://vtdigger.org/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Washington Times - Advocacy",
+    "url": "https://www.washingtontimes.com/rss/headlines/advocacy/"
+  },
+  {
+    "group": "US",
+    "source": "Washington Times - Culture",
+    "url": "https://www.washingtontimes.com/rss/headlines/culture/"
+  },
+  {
+    "group": "US",
+    "source": "Washington Times - Opinion",
+    "url": "https://www.washingtontimes.com/rss/headlines/opinion/"
+  },
+  {
+    "group": "UY",
+    "source": "Brecha - Latest",
+    "url": "https://brecha.com.uy/feed/"
+  },
+  {
+    "group": "UY",
+    "source": "El País - Latest",
+    "url": "https://www.elpais.com.uy/rss"
+  },
+  {
+    "group": "UY",
+    "source": "MercoPress - Latest",
+    "url": "https://en.mercopress.com/rss/"
+  },
+  {
+    "group": "UY",
+    "source": "Montevideo Portal - Latest",
+    "url": "https://www.montevideo.com.uy/anxml.aspx?59"
+  },
+  {
+    "group": "UY",
+    "source": "Teledoce - Latest",
+    "url": "https://www.teledoce.com/feed/"
+  },
+  {
+    "group": "UY",
+    "source": "la diaria - Latest",
+    "url": "https://ladiaria.com.uy/feeds/articulos/"
+  },
+  {
+    "group": "UZ",
+    "source": "Daryo - English",
+    "url": "https://daryo.uz/en/feed/"
+  },
+  {
+    "group": "UZ",
+    "source": "Daryo - Latest",
+    "url": "https://daryo.uz/feed/"
+  },
+  {
+    "group": "UZ",
+    "source": "Gazeta.uz - English",
+    "url": "https://www.gazeta.uz/en/rss/"
+  },
+  {
+    "group": "UZ",
+    "source": "Gazeta.uz - Latest",
+    "url": "https://www.gazeta.uz/ru/rss/"
+  },
+  {
+    "group": "UZ",
+    "source": "Kun.uz - English",
+    "url": "https://kun.uz/en/news/rss"
+  },
+  {
+    "group": "UZ",
+    "source": "Kun.uz - Latest",
+    "url": "https://kun.uz/news/rss"
+  },
+  {
+    "group": "UZ",
+    "source": "National News Agency of Uzbekistan - English",
+    "url": "https://uza.uz/en/rss"
+  },
+  {
+    "group": "UZ",
+    "source": "Podrobno.uz - Latest",
+    "url": "https://podrobno.uz/rss/"
+  },
+  {
+    "group": "UZ",
+    "source": "Review.uz - Latest",
+    "url": "https://review.uz/rss"
+  },
+  {
+    "group": "UZ",
+    "source": "Spot.uz - Latest",
+    "url": "https://www.spot.uz/rss/"
+  },
+  {
+    "group": "UZ",
+    "source": "UzDaily - English",
+    "url": "https://uzdaily.uz/en/rss"
+  },
+  {
+    "group": "VC",
+    "source": "NBC Radio SVG - Latest",
+    "url": "https://nbcsvg.com/feed"
+  },
+  {
+    "group": "VC",
+    "source": "St Vincent Times - Latest",
+    "url": "https://www.stvincenttimes.com/feed/"
+  },
+  {
+    "group": "VC",
+    "source": "iWitness News - Latest",
+    "url": "https://www.iwnsvg.com/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "Caracas Chronicles - Latest",
+    "url": "https://www.caracaschronicles.com/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "Contrapunto - Latest",
+    "url": "https://contrapunto.com/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "Correo del Caroní - Latest",
+    "url": "https://correodelcaroni.com/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "Crónica Uno - Latest",
+    "url": "https://cronica.uno/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "El Diario - Latest",
+    "url": "https://eldiario.com/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "El Estímulo - Latest",
+    "url": "https://elestimulo.com/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "El Nacional - Latest",
+    "url": "https://www.elnacional.com/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "El Pitazo - Latest",
+    "url": "https://elpitazo.net/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "Runrunes - Latest",
+    "url": "https://runrun.es/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "TalCual - Latest",
+    "url": "https://talcualdigital.com/feed/"
+  },
+  {
+    "group": "VE",
+    "source": "Venezuelanalysis - Latest",
+    "url": "https://venezuelanalysis.com/feed"
+  },
+  {
+    "group": "VE",
+    "source": "Últimas Noticias - Latest",
+    "url": "https://ultimasnoticias.com.ve/feed/"
+  },
+  {
+    "group": "VN",
+    "source": "Dan Tri - Latest",
+    "url": "https://dantri.com.vn/rss/home.rss"
+  },
+  {
+    "group": "VN",
+    "source": "Nhan Dan - English",
+    "url": "https://en.nhandan.vn/rss/home.rss"
+  },
+  {
+    "group": "VN",
+    "source": "Thanh Nien - Latest",
+    "url": "https://thanhnien.vn/rss/home.rss"
+  },
+  {
+    "group": "VN",
+    "source": "Tien Phong - Latest",
+    "url": "https://tienphong.vn/rss/home.rss"
+  },
+  {
+    "group": "VN",
+    "source": "Tuoi Tre - Latest",
+    "url": "https://tuoitre.vn/rss/tin-moi-nhat.rss"
+  },
+  {
+    "group": "VN",
+    "source": "VietnamPlus - Latest",
+    "url": "https://www.vietnamplus.vn/rss/home.rss"
+  },
+  {
+    "group": "VN",
+    "source": "VnExpress - Business",
+    "url": "https://vnexpress.net/rss/kinh-doanh.rss"
+  },
+  {
+    "group": "VN",
+    "source": "VnExpress - International",
+    "url": "https://e.vnexpress.net/rss/news.rss"
+  },
+  {
+    "group": "VN",
+    "source": "VnExpress - Latest",
+    "url": "https://vnexpress.net/rss/tin-moi-nhat.rss"
+  },
+  {
+    "group": "VU",
+    "source": "Vanuatu Broadcasting and Television Corporation - Latest",
+    "url": "https://www.vbtc.vu/feed"
+  },
+  {
+    "group": "WS",
+    "source": "Newsline Samoa - Latest",
+    "url": "https://www.newslinesamoa.com/feed/"
+  },
+  {
+    "group": "WS",
+    "source": "Samoa Global News - Latest",
+    "url": "https://samoaglobalnews.com/feed/"
+  },
+  {
+    "group": "YE",
+    "source": "Al Masdar Online - Latest",
+    "url": "https://almasdaronline.com/rss"
+  },
+  {
+    "group": "YE",
+    "source": "Al Sahwa - Latest",
+    "url": "https://alsahwa-yemen.net/rss"
+  },
+  {
+    "group": "YE",
+    "source": "Yemen Monitor - English",
+    "url": "https://www.yemenmonitor.com/en/rss"
+  },
+  {
+    "group": "YE",
+    "source": "Yemen Online - Latest",
+    "url": "https://www.yemenonline.info/feed"
+  },
+  {
+    "group": "YE",
+    "source": "Yemen Shabab - Latest",
+    "url": "https://www.yemenshabab.net/rss"
+  },
+  {
+    "group": "ZA",
+    "source": "Daily Maverick - Latest",
+    "url": "https://www.dailymaverick.co.za/dmrss/"
+  },
+  {
+    "group": "ZA",
+    "source": "IOL - Latest",
+    "url": "https://www.iol.co.za/rss"
+  },
+  {
+    "group": "ZA",
+    "source": "Maroela Media - Latest",
+    "url": "https://maroelamedia.co.za/feed/"
+  },
+  {
+    "group": "ZA",
+    "source": "Moneyweb - Latest",
+    "url": "https://www.moneyweb.co.za/feed/"
+  },
+  {
+    "group": "ZA",
+    "source": "TechCentral - Latest",
+    "url": "https://techcentral.co.za/feed/"
+  },
+  {
+    "group": "ZA",
+    "source": "The Citizen - Latest",
+    "url": "https://www.citizen.co.za/feed/"
+  },
+  {
+    "group": "ZA",
+    "source": "The South African - Latest",
+    "url": "https://www.thesouthafrican.com/feed/"
+  },
+  {
+    "group": "ZM",
+    "source": "Lusaka Times - Latest",
+    "url": "https://www.lusakatimes.com/feed/"
+  },
+  {
+    "group": "ZM",
+    "source": "Mwebantu - Latest",
+    "url": "https://www.mwebantu.com/feed/"
+  },
+  {
+    "group": "ZM",
+    "source": "News Diggers! - Latest",
+    "url": "https://diggers.news/feed"
+  },
+  {
+    "group": "ZM",
+    "source": "Zambia Monitor - Latest",
+    "url": "https://www.zambiamonitor.com/feed/"
+  },
+  {
+    "group": "ZM",
+    "source": "Zambian Business Times - Latest",
+    "url": "https://zambianbusinesstimes.com/feed/"
+  },
+  {
+    "group": "ZM",
+    "source": "Zambian Eye - Latest",
+    "url": "https://zambianeye.com/feed/"
+  },
+  {
+    "group": "ZM",
+    "source": "Zambian Observer - Latest",
+    "url": "https://zambianobserver.com/feed/"
+  },
+  {
+    "group": "ZW",
+    "source": "Bulawayo24 - Latest",
+    "url": "https://bulawayo24.com/rss"
+  },
+  {
+    "group": "ZW",
+    "source": "CITE - Latest",
+    "url": "https://cite.org.zw/feed/"
+  },
+  {
+    "group": "ZW",
+    "source": "Nehanda Radio - Latest",
+    "url": "https://nehandaradio.com/feed/"
+  },
+  {
+    "group": "ZW",
+    "source": "NewZimbabwe - Latest",
+    "url": "https://www.newzimbabwe.com/feed/"
+  },
+  {
+    "group": "ZW",
+    "source": "NewsDay - Latest",
+    "url": "https://www.newsday.co.zw/feed"
+  },
+  {
+    "group": "ZW",
+    "source": "Pindula News - Latest",
+    "url": "https://news.pindula.co.zw/feed/"
+  },
+  {
+    "group": "ZW",
+    "source": "The Herald - Latest",
+    "url": "https://www.herald.co.zw/feed/"
+  },
+  {
+    "group": "ZW",
+    "source": "The NewsHawks - Latest",
+    "url": "https://thenewshawks.com/feed/"
+  },
+  {
+    "group": "ZW",
+    "source": "ZimEye - Latest",
+    "url": "https://www.zimeye.net/feed/"
+  },
+  {
+    "group": "ZW",
+    "source": "Zimbabwe Independent - Latest",
+    "url": "https://www.theindependent.co.zw/feed"
   }
 ]
