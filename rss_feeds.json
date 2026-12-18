@@ -1,0 +1,1792 @@
+[
+  {
+    "group": "US",
+    "source": "Politico",
+    "url": "https://rss.politico.com/politics-news.xml"
+  },
+  {
+    "group": "US",
+    "source": "The Hill",
+    "url": "https://thehill.com/news/feed/"
+  },
+  {
+    "group": "US",
+    "source": "NYT Politics",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+  },
+  {
+    "group": "US",
+    "source": "NYT US",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+  },
+  {
+    "group": "US",
+    "source": "Washington Post",
+    "url": "https://feeds.washingtonpost.com/rss/politics"
+  },
+  {
+    "group": "US",
+    "source": "Fox News",
+    "url": "https://moxie.foxnews.com/google-publisher/politics.xml"
+  },
+  {
+    "group": "US",
+    "source": "CBS",
+    "url": "https://www.cbsnews.com/latest/rss/politics"
+  },
+  {
+    "group": "US",
+    "source": "NBC",
+    "url": "https://feeds.nbcnews.com/nbcnews/public/politics"
+  },
+  {
+    "group": "US",
+    "source": "NPR",
+    "url": "https://feeds.npr.org/1014/rss.xml"
+  },
+  {
+    "group": "US",
+    "source": "PBS",
+    "url": "https://www.pbs.org/newshour/feeds/rss/politics"
+  },
+  {
+    "group": "US",
+    "source": "Axios",
+    "url": "https://api.axios.com/feed/top/"
+  },
+  {
+    "group": "US",
+    "source": "Guardian US",
+    "url": "https://www.theguardian.com/us-news/rss"
+  },
+  {
+    "group": "US",
+    "source": "The Nation",
+    "url": "https://www.thenation.com/feed/?post_type=article"
+  },
+  {
+    "group": "US",
+    "source": "National Review",
+    "url": "https://www.nationalreview.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Washington Examiner",
+    "url": "https://www.washingtonexaminer.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Daily Signal",
+    "url": "https://www.dailysignal.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Semafor",
+    "url": "https://www.semafor.com/rss.xml"
+  },
+  {
+    "group": "US",
+    "source": "ProPublica",
+    "url": "https://www.propublica.org/feeds/propublica/main"
+  },
+  {
+    "group": "US",
+    "source": "Vox",
+    "url": "https://www.vox.com/rss/index.xml"
+  },
+  {
+    "group": "US",
+    "source": "TIME",
+    "url": "https://time.com/feed/"
+  },
+  {
+    "group": "US",
+    "source": "Atlantic",
+    "url": "https://www.theatlantic.com/feed/all/"
+  },
+  {
+    "group": "US",
+    "source": "NY Post",
+    "url": "https://nypost.com/feed/"
+  },
+  {
+    "group": "IL",
+    "source": "Times of Israel",
+    "url": "https://www.timesofisrael.com/feed/"
+  },
+  {
+    "group": "IL",
+    "source": "Jerusalem Post",
+    "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Politics",
+    "url": "https://www.jpost.com/rss/rssfeedspoliticsdiplomacy.aspx"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Israel",
+    "url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Breaking",
+    "url": "https://www.jpost.com/rss/rssfeedsheadlines.aspx"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Middle East",
+    "url": "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Iran",
+    "url": "https://www.jpost.com/rss/rssfeedsiran"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Defence",
+    "url": "https://www.jpost.com/rss/rssfeeddefense-and-tech"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Elections",
+    "url": "https://www.jpost.com/rss/rssfeedisraelelection2026"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Conflict",
+    "url": "https://www.jpost.com/rss/rssfeedsarabisraeliconflict.aspx"
+  },
+  {
+    "group": "IL",
+    "source": "JPost Gaza",
+    "url": "https://www.jpost.com/rss/rssfeedsgaza.aspx"
+  },
+  {
+    "group": "IL",
+    "source": "JPost World",
+    "url": "https://www.jpost.com/rss/rssfeedsinternational"
+  },
+  {
+    "group": "IL",
+    "source": "Haaretz",
+    "url": "https://www.haaretz.com/cmlink/1.628765"
+  },
+  {
+    "group": "IL",
+    "source": "Ynet",
+    "url": "https://www.ynet.co.il/Integration/StoryRss2.xml"
+  },
+  {
+    "group": "IL",
+    "source": "Israel Hayom",
+    "url": "https://www.israelhayom.com/feed/"
+  },
+  {
+    "group": "IL",
+    "source": "Zman Israel",
+    "url": "https://www.zman.co.il/feed/"
+  },
+  {
+    "group": "IL",
+    "source": "+972",
+    "url": "https://www.972mag.com/feed/"
+  },
+  {
+    "group": "IL",
+    "source": "JTA",
+    "url": "https://www.jta.org/feed"
+  },
+  {
+    "group": "IL",
+    "source": "JNS",
+    "url": "https://www.jns.org/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "Politico Europe",
+    "url": "https://www.politico.eu/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/rss"
+  },
+  {
+    "group": "EU",
+    "source": "Euractiv",
+    "url": "https://www.euractiv.com/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "EUobserver",
+    "url": "https://euobserver.com/rss.xml"
+  },
+  {
+    "group": "EU",
+    "source": "BBC Europe",
+    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+  },
+  {
+    "group": "EU",
+    "source": "Guardian Europe",
+    "url": "https://www.theguardian.com/world/europe-news/rss"
+  },
+  {
+    "group": "EU",
+    "source": "France 24 Europe",
+    "url": "https://www.france24.com/en/europe/rss"
+  },
+  {
+    "group": "EU",
+    "source": "European Newsroom",
+    "url": "https://europeannewsroom.com/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "EU Reporter",
+    "url": "https://www.eureporter.co/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "Voxeurop",
+    "url": "https://voxeurop.eu/en/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "The Loop",
+    "url": "https://theloop.ecpr.eu/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "ECFR",
+    "url": "https://ecfr.eu/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "Balkan Insight",
+    "url": "https://balkaninsight.com/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "New Eastern Europe",
+    "url": "https://neweasterneurope.eu/feed/"
+  },
+  {
+    "group": "EU",
+    "source": "RUSI",
+    "url": "https://www.rusi.org/rss.xml"
+  },
+  {
+    "group": "GB",
+    "source": "BBC Politics",
+    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml"
+  },
+  {
+    "group": "GB",
+    "source": "BBC UK",
+    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml"
+  },
+  {
+    "group": "GB",
+    "source": "Guardian Politics",
+    "url": "https://www.theguardian.com/politics/rss"
+  },
+  {
+    "group": "GB",
+    "source": "Guardian UK",
+    "url": "https://www.theguardian.com/uk-news/rss"
+  },
+  {
+    "group": "GB",
+    "source": "Sky Politics",
+    "url": "https://feeds.skynews.com/feeds/rss/politics.xml"
+  },
+  {
+    "group": "GB",
+    "source": "Independent",
+    "url": "https://www.independent.co.uk/rss"
+  },
+  {
+    "group": "GB",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/?format=rss"
+  },
+  {
+    "group": "GB",
+    "source": "Economist",
+    "url": "https://www.economist.com/the-world-this-week/rss.xml"
+  },
+  {
+    "group": "GB",
+    "source": "UK Government",
+    "url": "https://www.gov.uk/search/news-and-communications.atom"
+  },
+  {
+    "group": "GB",
+    "source": "ConservativeHome",
+    "url": "https://conservativehome.com/feed/"
+  },
+  {
+    "group": "GB",
+    "source": "LabourList",
+    "url": "https://labourlist.org/feed/"
+  },
+  {
+    "group": "GB",
+    "source": "Politics.co.uk",
+    "url": "https://www.politics.co.uk/feed/"
+  },
+  {
+    "group": "FR",
+    "source": "Le Monde Politics",
+    "url": "https://www.lemonde.fr/politique/rss_full.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/international/rss_full.xml"
+  },
+  {
+    "group": "FR",
+    "source": "Le Monde English",
+    "url": "https://www.lemonde.fr/en/rss/une.xml"
+  },
+  {
+    "group": "FR",
+    "source": "France 24 English",
+    "url": "https://www.france24.com/en/france/rss"
+  },
+  {
+    "group": "FR",
+    "source": "France 24 French",
+    "url": "https://www.france24.com/fr/france/rss"
+  },
+  {
+    "group": "FR",
+    "source": "Le Figaro",
+    "url": "https://www.lefigaro.fr/rss/figaro_politique.xml"
+  },
+  {
+    "group": "FR",
+    "source": "RFI",
+    "url": "https://www.rfi.fr/en/international/rss"
+  },
+  {
+    "group": "DE",
+    "source": "Spiegel Politics",
+    "url": "https://www.spiegel.de/politik/index.rss"
+  },
+  {
+    "group": "DE",
+    "source": "Spiegel International",
+    "url": "https://www.spiegel.de/international/index.rss"
+  },
+  {
+    "group": "DE",
+    "source": "DW English",
+    "url": "https://rss.dw.com/rdf/rss-en-all"
+  },
+  {
+    "group": "DE",
+    "source": "DW German",
+    "url": "https://rss.dw.com/rdf/rss-de-all"
+  },
+  {
+    "group": "DE",
+    "source": "Tagesschau",
+    "url": "https://www.tagesschau.de/xml/rss2/"
+  },
+  {
+    "group": "DE",
+    "source": "Die Zeit",
+    "url": "https://newsfeed.zeit.de/politik/index"
+  },
+  {
+    "group": "IE",
+    "source": "RTE News",
+    "url": "https://www.rte.ie/feeds/rss/?index=/news/"
+  },
+  {
+    "group": "IE",
+    "source": "RTE Politics",
+    "url": "https://www.rte.ie/feeds/rss/?index=/news/politics/"
+  },
+  {
+    "group": "IE",
+    "source": "Irish Times",
+    "url": "https://www.irishtimes.com/arc/outboundfeeds/rss/"
+  },
+  {
+    "group": "IE",
+    "source": "The Journal",
+    "url": "https://www.thejournal.ie/feed/"
+  },
+  {
+    "group": "BE",
+    "source": "Brussels Times",
+    "url": "https://www.brusselstimes.com/feed"
+  },
+  {
+    "group": "BE",
+    "source": "RTBF",
+    "url": "https://www.rtbf.be/rss"
+  },
+  {
+    "group": "BE",
+    "source": "Le Soir",
+    "url": "https://www.lesoir.be/rss/une"
+  },
+  {
+    "group": "NL",
+    "source": "NOS",
+    "url": "https://feeds.nos.nl/nosnieuwsalgemeen"
+  },
+  {
+    "group": "NL",
+    "source": "NOS Politics",
+    "url": "https://feeds.nos.nl/nosnieuwspolitiek"
+  },
+  {
+    "group": "NL",
+    "source": "NU Politics",
+    "url": "https://www.nu.nl/rss/politiek"
+  },
+  {
+    "group": "NL",
+    "source": "DutchNews",
+    "url": "https://www.dutchnews.nl/feed/"
+  },
+  {
+    "group": "LU",
+    "source": "RTL Today",
+    "url": "https://today.rtl.lu/rss"
+  },
+  {
+    "group": "AT",
+    "source": "ORF",
+    "url": "https://rss.orf.at/news.xml"
+  },
+  {
+    "group": "AT",
+    "source": "Der Standard",
+    "url": "https://www.derstandard.at/rss/inland"
+  },
+  {
+    "group": "AT",
+    "source": "Der Standard International",
+    "url": "https://www.derstandard.at/rss/international"
+  },
+  {
+    "group": "AT",
+    "source": "Die Presse",
+    "url": "https://www.diepresse.com/rss"
+  },
+  {
+    "group": "CH",
+    "source": "Swissinfo",
+    "url": "https://www.swissinfo.ch/eng/rss"
+  },
+  {
+    "group": "CH",
+    "source": "SRF",
+    "url": "https://www.srf.ch/news/bnf/rss/1890"
+  },
+  {
+    "group": "CH",
+    "source": "NZZ",
+    "url": "https://www.nzz.ch/recent.rss"
+  },
+  {
+    "group": "SE",
+    "source": "SVT",
+    "url": "https://www.svt.se/nyheter/rss.xml"
+  },
+  {
+    "group": "SE",
+    "source": "Sveriges Radio",
+    "url": "https://api.sr.se/api/rss/program/83"
+  },
+  {
+    "group": "SE",
+    "source": "Aftonbladet",
+    "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nyheter/"
+  },
+  {
+    "group": "NO",
+    "source": "NRK",
+    "url": "https://www.nrk.no/toppsaker.rss"
+  },
+  {
+    "group": "NO",
+    "source": "VG",
+    "url": "https://www.vg.no/rss/feed/"
+  },
+  {
+    "group": "NO",
+    "source": "Aftenposten",
+    "url": "https://www.aftenposten.no/rss/"
+  },
+  {
+    "group": "DK",
+    "source": "DR News",
+    "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
+  },
+  {
+    "group": "DK",
+    "source": "DR Politics",
+    "url": "https://www.dr.dk/nyheder/service/feeds/politik"
+  },
+  {
+    "group": "FI",
+    "source": "Yle English",
+    "url": "https://yle.fi/rss/news"
+  },
+  {
+    "group": "FI",
+    "source": "Yle Finnish",
+    "url": "https://yle.fi/rss/uutiset/tuoreimmat"
+  },
+  {
+    "group": "FI",
+    "source": "Helsinki Times",
+    "url": "https://www.helsinkitimes.fi/?format=feed&type=rss"
+  },
+  {
+    "group": "IS",
+    "source": "Iceland Review",
+    "url": "https://www.icelandreview.com/feed/"
+  },
+  {
+    "group": "IS",
+    "source": "Grapevine",
+    "url": "https://grapevine.is/feed/"
+  },
+  {
+    "group": "IT",
+    "source": "ANSA Politics",
+    "url": "https://www.ansa.it/sito/notizie/politica/politica_rss.xml"
+  },
+  {
+    "group": "IT",
+    "source": "ANSA English",
+    "url": "https://www.ansa.it/english/news/english_rss.xml"
+  },
+  {
+    "group": "IT",
+    "source": "Repubblica",
+    "url": "https://www.repubblica.it/rss/politica/rss2.0.xml"
+  },
+  {
+    "group": "IT",
+    "source": "Corriere",
+    "url": "https://xml2.corriereobjects.it/rss/politica.xml"
+  },
+  {
+    "group": "IT",
+    "source": "Il Fatto",
+    "url": "https://www.ilfattoquotidiano.it/feed/"
+  },
+  {
+    "group": "IT",
+    "source": "The Local",
+    "url": "https://feeds.thelocal.com/rss/it"
+  },
+  {
+    "group": "ES",
+    "source": "El Pais",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+  },
+  {
+    "group": "ES",
+    "source": "El Mundo",
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
+  },
+  {
+    "group": "ES",
+    "source": "El Diario",
+    "url": "https://www.eldiario.es/rss/"
+  },
+  {
+    "group": "ES",
+    "source": "RTVE",
+    "url": "https://www.rtve.es/rss/noticias.xml"
+  },
+  {
+    "group": "ES",
+    "source": "The Local",
+    "url": "https://feeds.thelocal.com/rss/es"
+  },
+  {
+    "group": "PT",
+    "source": "Publico",
+    "url": "https://www.publico.pt/rss"
+  },
+  {
+    "group": "PT",
+    "source": "Observador",
+    "url": "https://observador.pt/feed/"
+  },
+  {
+    "group": "PT",
+    "source": "Observador Politics",
+    "url": "https://observador.pt/seccao/politica/feed/"
+  },
+  {
+    "group": "GR",
+    "source": "Kathimerini",
+    "url": "https://www.ekathimerini.com/rss/"
+  },
+  {
+    "group": "GR",
+    "source": "Greek Reporter",
+    "url": "https://greekreporter.com/feed/"
+  },
+  {
+    "group": "GR",
+    "source": "To Vima",
+    "url": "https://www.tovima.gr/feed/"
+  },
+  {
+    "group": "GR",
+    "source": "Proto Thema",
+    "url": "https://www.protothema.gr/rss/news/general/"
+  },
+  {
+    "group": "CY",
+    "source": "Cyprus Mail",
+    "url": "https://cyprus-mail.com/feed/"
+  },
+  {
+    "group": "CY",
+    "source": "In-Cyprus",
+    "url": "https://in-cyprus.philenews.com/feed/"
+  },
+  {
+    "group": "MT",
+    "source": "Times of Malta",
+    "url": "https://timesofmalta.com/rss"
+  },
+  {
+    "group": "MT",
+    "source": "Shift News",
+    "url": "https://theshiftnews.com/feed/"
+  },
+  {
+    "group": "PL",
+    "source": "Notes from Poland",
+    "url": "https://notesfrompoland.com/feed/"
+  },
+  {
+    "group": "PL",
+    "source": "TVN24",
+    "url": "https://tvn24.pl/najnowsze.xml"
+  },
+  {
+    "group": "PL",
+    "source": "Polsat",
+    "url": "https://www.polsatnews.pl/rss/wszystkie.xml"
+  },
+  {
+    "group": "CZ",
+    "source": "Radio Prague",
+    "url": "https://english.radio.cz/rss"
+  },
+  {
+    "group": "CZ",
+    "source": "iDNES",
+    "url": "https://servis.idnes.cz/rss.aspx?c=zpravodaj"
+  },
+  {
+    "group": "CZ",
+    "source": "Novinky",
+    "url": "https://www.novinky.cz/rss"
+  },
+  {
+    "group": "SK",
+    "source": "Dennik N",
+    "url": "https://dennikn.sk/feed/"
+  },
+  {
+    "group": "SK",
+    "source": "SME",
+    "url": "https://rss.sme.sk/rss/rss.asp"
+  },
+  {
+    "group": "SK",
+    "source": "Aktuality",
+    "url": "https://www.aktuality.sk/rss/"
+  },
+  {
+    "group": "HU",
+    "source": "Hungary Today",
+    "url": "https://hungarytoday.hu/feed/"
+  },
+  {
+    "group": "HU",
+    "source": "Daily News Hungary",
+    "url": "https://dailynewshungary.com/feed/"
+  },
+  {
+    "group": "HU",
+    "source": "Telex",
+    "url": "https://telex.hu/rss"
+  },
+  {
+    "group": "HU",
+    "source": "444",
+    "url": "https://444.hu/feed"
+  },
+  {
+    "group": "RO",
+    "source": "Romania Insider",
+    "url": "https://www.romania-insider.com/rss"
+  },
+  {
+    "group": "RO",
+    "source": "Digi24",
+    "url": "https://www.digi24.ro/rss"
+  },
+  {
+    "group": "RO",
+    "source": "G4Media",
+    "url": "https://www.g4media.ro/feed"
+  },
+  {
+    "group": "RO",
+    "source": "HotNews",
+    "url": "https://hotnews.ro/feed"
+  },
+  {
+    "group": "BG",
+    "source": "Novinite",
+    "url": "https://www.novinite.com/rss.php"
+  },
+  {
+    "group": "BG",
+    "source": "Dnevnik",
+    "url": "https://www.dnevnik.bg/rss/"
+  },
+  {
+    "group": "BG",
+    "source": "Mediapool",
+    "url": "https://www.mediapool.bg/rss"
+  },
+  {
+    "group": "MD",
+    "source": "NewsMaker",
+    "url": "https://newsmaker.md/ro/feed/"
+  },
+  {
+    "group": "MD",
+    "source": "Ziarul de Garda",
+    "url": "https://www.zdg.md/feed/"
+  },
+  {
+    "group": "MD",
+    "source": "IPN",
+    "url": "https://www.ipn.md/rss"
+  },
+  {
+    "group": "UA",
+    "source": "Kyiv Independent",
+    "url": "https://kyivindependent.com/rss/"
+  },
+  {
+    "group": "UA",
+    "source": "Ukrainska Pravda",
+    "url": "https://www.pravda.com.ua/rss/"
+  },
+  {
+    "group": "UA",
+    "source": "Ukrainska Pravda English",
+    "url": "https://www.pravda.com.ua/eng/rss/"
+  },
+  {
+    "group": "UA",
+    "source": "UNIAN",
+    "url": "https://rss.unian.net/site/news_eng.rss"
+  },
+  {
+    "group": "UA",
+    "source": "Ukrinform",
+    "url": "https://www.ukrinform.net/rss/block-lastnews"
+  },
+  {
+    "group": "UA",
+    "source": "Ukraine Crisis Media Center",
+    "url": "https://uacrisis.org/en/feed/"
+  },
+  {
+    "group": "UA",
+    "source": "Euromaidan Press",
+    "url": "https://euromaidanpress.com/feed/"
+  },
+  {
+    "group": "BY",
+    "source": "Charter 97",
+    "url": "https://charter97.org/en/rss/"
+  },
+  {
+    "group": "BY",
+    "source": "Nasha Niva",
+    "url": "https://nashaniva.com/rss"
+  },
+  {
+    "group": "EE",
+    "source": "ERR English",
+    "url": "https://news.err.ee/rss"
+  },
+  {
+    "group": "EE",
+    "source": "ERR Estonian",
+    "url": "https://www.err.ee/rss"
+  },
+  {
+    "group": "LV",
+    "source": "LSM English",
+    "url": "https://eng.lsm.lv/rss/"
+  },
+  {
+    "group": "LV",
+    "source": "LSM Latvian",
+    "url": "https://www.lsm.lv/rss/"
+  },
+  {
+    "group": "LT",
+    "source": "LRT English",
+    "url": "https://www.lrt.lt/en/rss"
+  },
+  {
+    "group": "LT",
+    "source": "LRT Lithuanian",
+    "url": "https://www.lrt.lt/rss"
+  },
+  {
+    "group": "RS",
+    "source": "N1 Serbia",
+    "url": "https://n1info.rs/feed/"
+  },
+  {
+    "group": "RS",
+    "source": "Danas",
+    "url": "https://www.danas.rs/feed/"
+  },
+  {
+    "group": "HR",
+    "source": "Index.hr",
+    "url": "https://www.index.hr/rss"
+  },
+  {
+    "group": "HR",
+    "source": "N1 Croatia",
+    "url": "https://n1info.hr/feed/"
+  },
+  {
+    "group": "SI",
+    "source": "RTV Slovenia",
+    "url": "https://www.rtvslo.si/feeds/00"
+  },
+  {
+    "group": "SI",
+    "source": "N1 Slovenia",
+    "url": "https://n1info.si/feed/"
+  },
+  {
+    "group": "BA",
+    "source": "Klix",
+    "url": "https://www.klix.ba/rss"
+  },
+  {
+    "group": "BA",
+    "source": "N1 Bosnia",
+    "url": "https://n1info.ba/feed/"
+  },
+  {
+    "group": "AL",
+    "source": "Exit News",
+    "url": "https://exit.al/en/feed/"
+  },
+  {
+    "group": "AL",
+    "source": "BalkanWeb",
+    "url": "https://www.balkanweb.com/feed/"
+  },
+  {
+    "group": "ME",
+    "source": "CdM",
+    "url": "https://www.cdm.me/feed/"
+  },
+  {
+    "group": "ME",
+    "source": "Vijesti",
+    "url": "https://www.vijesti.me/rss"
+  },
+  {
+    "group": "MK",
+    "source": "Meta",
+    "url": "https://meta.mk/en/feed/"
+  },
+  {
+    "group": "MK",
+    "source": "Sloboden Pechat",
+    "url": "https://www.slobodenpecat.mk/en/feed/"
+  },
+  {
+    "group": "XK",
+    "source": "Kosovo 2.0",
+    "url": "https://kosovotwopointzero.com/en/feed/"
+  },
+  {
+    "group": "XK",
+    "source": "Telegrafi",
+    "url": "https://telegrafi.com/feed/"
+  },
+  {
+    "group": "RU",
+    "source": "TASS",
+    "url": "https://tass.com/rss/v2.xml"
+  },
+  {
+    "group": "RU",
+    "source": "RIA",
+    "url": "https://ria.ru/export/rss2/index.xml"
+  },
+  {
+    "group": "RU",
+    "source": "RT",
+    "url": "https://www.rt.com/rss/"
+  },
+  {
+    "group": "RU",
+    "source": "Moscow Times",
+    "url": "https://www.themoscowtimes.com/rss/news"
+  },
+  {
+    "group": "RU",
+    "source": "Meduza English",
+    "url": "https://meduza.io/rss/en/all"
+  },
+  {
+    "group": "RU",
+    "source": "Meduza Russian",
+    "url": "https://meduza.io/rss/all"
+  },
+  {
+    "group": "RU",
+    "source": "Kommersant",
+    "url": "https://www.kommersant.ru/RSS/news.xml"
+  },
+  {
+    "group": "TR",
+    "source": "Anadolu",
+    "url": "https://www.aa.com.tr/en/rss/default?cat=turkey"
+  },
+  {
+    "group": "TR",
+    "source": "Hurriyet",
+    "url": "https://www.hurriyetdailynews.com/rss"
+  },
+  {
+    "group": "TR",
+    "source": "Daily Sabah",
+    "url": "https://www.dailysabah.com/rss"
+  },
+  {
+    "group": "TR",
+    "source": "Bianet",
+    "url": "https://bianet.org/rss"
+  },
+  {
+    "group": "GE",
+    "source": "Civil Georgia",
+    "url": "https://civil.ge/feed"
+  },
+  {
+    "group": "GE",
+    "source": "Agenda.ge",
+    "url": "https://agenda.ge/en/rss"
+  },
+  {
+    "group": "GE",
+    "source": "OC Media",
+    "url": "https://oc-media.org/feed/"
+  },
+  {
+    "group": "AM",
+    "source": "Armenpress",
+    "url": "https://armenpress.am/en/rss"
+  },
+  {
+    "group": "AM",
+    "source": "Armenian Weekly",
+    "url": "https://armenianweekly.com/feed/"
+  },
+  {
+    "group": "AZ",
+    "source": "APA",
+    "url": "https://apa.az/en/rss"
+  },
+  {
+    "group": "AZ",
+    "source": "AzerNews",
+    "url": "https://www.azernews.az/rss/"
+  },
+  {
+    "group": "KZ",
+    "source": "Astana Times",
+    "url": "https://astanatimes.com/feed/"
+  },
+  {
+    "group": "AD",
+    "source": "All Andorra",
+    "url": "https://all-andorra.com/feed/"
+  },
+  {
+    "group": "MC",
+    "source": "Monaco Life",
+    "url": "https://monacolife.net/feed/"
+  },
+  {
+    "group": "VA",
+    "source": "Vatican News",
+    "url": "https://www.vaticannews.va/en.rss.xml"
+  },
+  {
+    "group": "VA",
+    "source": "Catholic News Agency",
+    "url": "https://www.catholicnewsagency.com/rss/news.xml"
+  },
+  {
+    "group": "OSINT",
+    "source": "Bellingcat",
+    "url": "https://www.bellingcat.com/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "OCCRP",
+    "url": "https://www.occrp.org/en/feed"
+  },
+  {
+    "group": "OSINT",
+    "source": "ICIJ",
+    "url": "https://www.icij.org/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "The Insider",
+    "url": "https://theins.ru/en/rss"
+  },
+  {
+    "group": "OSINT",
+    "source": "Investigate Europe",
+    "url": "https://www.investigate-europe.eu/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "GIJN",
+    "url": "https://gijn.org/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "DFRLab",
+    "url": "https://dfrlab.org/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "EUvsDisinfo",
+    "url": "https://euvsdisinfo.eu/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "StopFake",
+    "url": "https://www.stopfake.org/en/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "Full Fact",
+    "url": "https://fullfact.org/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "FactCheck.org",
+    "url": "https://www.factcheck.org/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "Snopes",
+    "url": "https://www.snopes.com/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "Intelligence Online",
+    "url": "https://www.intelligenceonline.com/rss"
+  },
+  {
+    "group": "OSINT",
+    "source": "IntelNews",
+    "url": "https://intelnews.org/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "OSINT Curious archive",
+    "url": "https://osintcurio.us/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "Reddit OSINT",
+    "url": "https://www.reddit.com/r/OSINT/.rss"
+  },
+  {
+    "group": "OSINT",
+    "source": "Reddit Intelligence",
+    "url": "https://www.reddit.com/r/intelligence/.rss"
+  },
+  {
+    "group": "OSINT",
+    "source": "Reddit Geopolitics",
+    "url": "https://www.reddit.com/r/geopolitics/.rss"
+  },
+  {
+    "group": "GEO",
+    "source": "Foreign Policy",
+    "url": "https://foreignpolicy.com/feed/"
+  },
+  {
+    "group": "GEO",
+    "source": "Foreign Affairs",
+    "url": "https://www.foreignaffairs.com/rss.xml"
+  },
+  {
+    "group": "GEO",
+    "source": "CFR",
+    "url": "https://www.cfr.org/rss.xml"
+  },
+  {
+    "group": "GEO",
+    "source": "Atlantic Council",
+    "url": "https://www.atlanticcouncil.org/feed/"
+  },
+  {
+    "group": "GEO",
+    "source": "CSIS",
+    "url": "https://www.csis.org/analysis/feed"
+  },
+  {
+    "group": "GEO",
+    "source": "Brookings",
+    "url": "https://www.brookings.edu/feed/"
+  },
+  {
+    "group": "GEO",
+    "source": "Carnegie",
+    "url": "https://carnegieendowment.org/rss"
+  },
+  {
+    "group": "GEO",
+    "source": "RAND",
+    "url": "https://www.rand.org/rss.xml"
+  },
+  {
+    "group": "GEO",
+    "source": "Chatham House",
+    "url": "https://www.chathamhouse.org/rss.xml"
+  },
+  {
+    "group": "GEO",
+    "source": "MEI",
+    "url": "https://www.mei.edu/rss.xml"
+  },
+  {
+    "group": "GEO",
+    "source": "Al-Monitor",
+    "url": "https://www.al-monitor.com/rss"
+  },
+  {
+    "group": "GEO",
+    "source": "The Diplomat",
+    "url": "https://thediplomat.com/feed/"
+  },
+  {
+    "group": "GEO",
+    "source": "Crisis Group",
+    "url": "https://www.crisisgroup.org/rss"
+  },
+  {
+    "group": "GEO",
+    "source": "Modern Diplomacy",
+    "url": "https://moderndiplomacy.eu/feed/"
+  },
+  {
+    "group": "GEO",
+    "source": "Responsible Statecraft",
+    "url": "https://responsiblestatecraft.org/feed/"
+  },
+  {
+    "group": "GEO",
+    "source": "Lawfare",
+    "url": "https://www.lawfaremedia.org/rss.xml"
+  },
+  {
+    "group": "GEO",
+    "source": "Just Security",
+    "url": "https://www.justsecurity.org/feed/"
+  },
+  {
+    "group": "GEO",
+    "source": "War on the Rocks",
+    "url": "https://warontherocks.com/feed/"
+  },
+  {
+    "group": "GEO",
+    "source": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/rss"
+  },
+  {
+    "group": "GEO",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "group": "DEF",
+    "source": "Defense News",
+    "url": "https://www.defensenews.com/arc/outboundfeeds/rss/"
+  },
+  {
+    "group": "DEF",
+    "source": "Breaking Defense",
+    "url": "https://breakingdefense.com/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "Defense One",
+    "url": "https://www.defenseone.com/rss/all/"
+  },
+  {
+    "group": "DEF",
+    "source": "War Zone",
+    "url": "https://www.twz.com/feed"
+  },
+  {
+    "group": "DEF",
+    "source": "Defense Post",
+    "url": "https://thedefensepost.com/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "Military Times",
+    "url": "https://www.militarytimes.com/arc/outboundfeeds/rss/"
+  },
+  {
+    "group": "DEF",
+    "source": "UK Defence Journal",
+    "url": "https://ukdefencejournal.org.uk/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "Naval News",
+    "url": "https://www.navalnews.com/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "USNI",
+    "url": "https://news.usni.org/feed"
+  },
+  {
+    "group": "DEF",
+    "source": "Defence Blog",
+    "url": "https://defence-blog.com/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "Zone Militaire",
+    "url": "https://www.opex360.com/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "Hartpunkt",
+    "url": "https://www.hartpunkt.de/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "Militarnyi",
+    "url": "https://mil.in.ua/en/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "Defense Update",
+    "url": "https://defense-update.com/feed"
+  },
+  {
+    "group": "DEF",
+    "source": "Modern War Institute",
+    "url": "https://mwi.westpoint.edu/feed/"
+  },
+  {
+    "group": "DEF",
+    "source": "RealClearDefense",
+    "url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+    "group": "CYBER",
+    "source": "CISA",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+  },
+  {
+    "group": "CYBER",
+    "source": "Hacker News",
+    "url": "https://feeds.feedburner.com/TheHackersNews"
+  },
+  {
+    "group": "CYBER",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "Krebs",
+    "url": "https://krebsonsecurity.com/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/rss.xml"
+  },
+  {
+    "group": "CYBER",
+    "source": "The Record",
+    "url": "https://therecord.media/feed"
+  },
+  {
+    "group": "CYBER",
+    "source": "CyberScoop",
+    "url": "https://cyberscoop.com/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "Microsoft",
+    "url": "https://www.microsoft.com/en-us/security/blog/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "Google Threat Intelligence",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/rss/"
+  },
+  {
+    "group": "CYBER",
+    "source": "Project Zero",
+    "url": "https://googleprojectzero.blogspot.com/feeds/posts/default"
+  },
+  {
+    "group": "CYBER",
+    "source": "Cisco Talos",
+    "url": "https://blog.talosintelligence.com/rss/"
+  },
+  {
+    "group": "CYBER",
+    "source": "Securelist",
+    "url": "https://securelist.com/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "ESET",
+    "url": "https://www.welivesecurity.com/en/rss/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "SANS",
+    "url": "https://isc.sans.edu/rssfeed.xml"
+  },
+  {
+    "group": "CYBER",
+    "source": "Sophos",
+    "url": "https://news.sophos.com/en-us/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "Unit 42",
+    "url": "https://unit42.paloaltonetworks.com/feed/"
+  },
+  {
+    "group": "CYBER",
+    "source": "Malwarebytes",
+    "url": "https://www.malwarebytes.com/blog/feed/index.xml"
+  },
+  {
+    "group": "CYBER",
+    "source": "Schneier",
+    "url": "https://www.schneier.com/feed/atom/"
+  },
+  {
+    "group": "CYBER",
+    "source": "NCSC",
+    "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
+  },
+  {
+    "group": "GOV",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/news/feed/"
+  },
+  {
+    "group": "GOV",
+    "source": "State Department",
+    "url": "https://www.state.gov/rss-feed/press-releases/feed/"
+  },
+  {
+    "group": "GOV",
+    "source": "DOJ",
+    "url": "https://www.justice.gov/feeds/opa/justice-news.xml"
+  },
+  {
+    "group": "GOV",
+    "source": "Federal Register",
+    "url": "https://www.federalregister.gov/documents/search.rss"
+  },
+  {
+    "group": "GOV",
+    "source": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  {
+    "group": "GOV",
+    "source": "ECB",
+    "url": "https://www.ecb.europa.eu/rss/press.html"
+  },
+  {
+    "group": "GOV",
+    "source": "UN News",
+    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+  },
+  {
+    "group": "GOV",
+    "source": "IAEA",
+    "url": "https://www.iaea.org/feeds/topnews"
+  },
+  {
+    "group": "GOV",
+    "source": "WTO",
+    "url": "https://www.wto.org/english/news_e/news_e.rss"
+  },
+  {
+    "group": "FR",
+    "source": "Guardian france",
+    "url": "https://www.theguardian.com/world/france/rss"
+  },
+  {
+    "group": "DE",
+    "source": "Guardian germany",
+    "url": "https://www.theguardian.com/world/germany/rss"
+  },
+  {
+    "group": "IE",
+    "source": "Guardian ireland",
+    "url": "https://www.theguardian.com/world/ireland/rss"
+  },
+  {
+    "group": "BE",
+    "source": "Guardian belgium",
+    "url": "https://www.theguardian.com/world/belgium/rss"
+  },
+  {
+    "group": "NL",
+    "source": "Guardian netherlands",
+    "url": "https://www.theguardian.com/world/netherlands/rss"
+  },
+  {
+    "group": "LU",
+    "source": "Guardian luxembourg",
+    "url": "https://www.theguardian.com/world/luxembourg/rss"
+  },
+  {
+    "group": "AT",
+    "source": "Guardian austria",
+    "url": "https://www.theguardian.com/world/austria/rss"
+  },
+  {
+    "group": "CH",
+    "source": "Guardian switzerland",
+    "url": "https://www.theguardian.com/world/switzerland/rss"
+  },
+  {
+    "group": "SE",
+    "source": "Guardian sweden",
+    "url": "https://www.theguardian.com/world/sweden/rss"
+  },
+  {
+    "group": "NO",
+    "source": "Guardian norway",
+    "url": "https://www.theguardian.com/world/norway/rss"
+  },
+  {
+    "group": "DK",
+    "source": "Guardian denmark",
+    "url": "https://www.theguardian.com/world/denmark/rss"
+  },
+  {
+    "group": "FI",
+    "source": "Guardian finland",
+    "url": "https://www.theguardian.com/world/finland/rss"
+  },
+  {
+    "group": "IS",
+    "source": "Guardian iceland",
+    "url": "https://www.theguardian.com/world/iceland/rss"
+  },
+  {
+    "group": "IT",
+    "source": "Guardian italy",
+    "url": "https://www.theguardian.com/world/italy/rss"
+  },
+  {
+    "group": "ES",
+    "source": "Guardian spain",
+    "url": "https://www.theguardian.com/world/spain/rss"
+  },
+  {
+    "group": "PT",
+    "source": "Guardian portugal",
+    "url": "https://www.theguardian.com/world/portugal/rss"
+  },
+  {
+    "group": "GR",
+    "source": "Guardian greece",
+    "url": "https://www.theguardian.com/world/greece/rss"
+  },
+  {
+    "group": "CY",
+    "source": "Guardian cyprus",
+    "url": "https://www.theguardian.com/world/cyprus/rss"
+  },
+  {
+    "group": "MT",
+    "source": "Guardian malta",
+    "url": "https://www.theguardian.com/world/malta/rss"
+  },
+  {
+    "group": "PL",
+    "source": "Guardian poland",
+    "url": "https://www.theguardian.com/world/poland/rss"
+  },
+  {
+    "group": "CZ",
+    "source": "Guardian czech-republic",
+    "url": "https://www.theguardian.com/world/czech-republic/rss"
+  },
+  {
+    "group": "SK",
+    "source": "Guardian slovakia",
+    "url": "https://www.theguardian.com/world/slovakia/rss"
+  },
+  {
+    "group": "HU",
+    "source": "Guardian hungary",
+    "url": "https://www.theguardian.com/world/hungary/rss"
+  },
+  {
+    "group": "RO",
+    "source": "Guardian romania",
+    "url": "https://www.theguardian.com/world/romania/rss"
+  },
+  {
+    "group": "BG",
+    "source": "Guardian bulgaria",
+    "url": "https://www.theguardian.com/world/bulgaria/rss"
+  },
+  {
+    "group": "MD",
+    "source": "Guardian moldova",
+    "url": "https://www.theguardian.com/world/moldova/rss"
+  },
+  {
+    "group": "UA",
+    "source": "Guardian ukraine",
+    "url": "https://www.theguardian.com/world/ukraine/rss"
+  },
+  {
+    "group": "BY",
+    "source": "Guardian belarus",
+    "url": "https://www.theguardian.com/world/belarus/rss"
+  },
+  {
+    "group": "EE",
+    "source": "Guardian estonia",
+    "url": "https://www.theguardian.com/world/estonia/rss"
+  },
+  {
+    "group": "LV",
+    "source": "Guardian latvia",
+    "url": "https://www.theguardian.com/world/latvia/rss"
+  },
+  {
+    "group": "LT",
+    "source": "Guardian lithuania",
+    "url": "https://www.theguardian.com/world/lithuania/rss"
+  },
+  {
+    "group": "RS",
+    "source": "Guardian serbia",
+    "url": "https://www.theguardian.com/world/serbia/rss"
+  },
+  {
+    "group": "HR",
+    "source": "Guardian croatia",
+    "url": "https://www.theguardian.com/world/croatia/rss"
+  },
+  {
+    "group": "SI",
+    "source": "Guardian slovenia",
+    "url": "https://www.theguardian.com/world/slovenia/rss"
+  },
+  {
+    "group": "BA",
+    "source": "Guardian bosnia",
+    "url": "https://www.theguardian.com/world/bosnia/rss"
+  },
+  {
+    "group": "AL",
+    "source": "Guardian albania",
+    "url": "https://www.theguardian.com/world/albania/rss"
+  },
+  {
+    "group": "ME",
+    "source": "Guardian montenegro",
+    "url": "https://www.theguardian.com/world/montenegro/rss"
+  },
+  {
+    "group": "MK",
+    "source": "Guardian macedonia",
+    "url": "https://www.theguardian.com/world/macedonia/rss"
+  },
+  {
+    "group": "XK",
+    "source": "Guardian kosovo",
+    "url": "https://www.theguardian.com/world/kosovo/rss"
+  },
+  {
+    "group": "RU",
+    "source": "Guardian russia",
+    "url": "https://www.theguardian.com/world/russia/rss"
+  },
+  {
+    "group": "TR",
+    "source": "Guardian turkey",
+    "url": "https://www.theguardian.com/world/turkey/rss"
+  },
+  {
+    "group": "GE",
+    "source": "Guardian georgia",
+    "url": "https://www.theguardian.com/world/georgia/rss"
+  },
+  {
+    "group": "AM",
+    "source": "Guardian armenia",
+    "url": "https://www.theguardian.com/world/armenia/rss"
+  },
+  {
+    "group": "AZ",
+    "source": "Guardian azerbaijan",
+    "url": "https://www.theguardian.com/world/azerbaijan/rss"
+  },
+  {
+    "group": "KZ",
+    "source": "Guardian kazakhstan",
+    "url": "https://www.theguardian.com/world/kazakhstan/rss"
+  },
+  {
+    "group": "AD",
+    "source": "Google News Andorra politics",
+    "url": "https://news.google.com/rss/search?q=Andorra+politics&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "MC",
+    "source": "Google News Monaco politics",
+    "url": "https://news.google.com/rss/search?q=Monaco+politics&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "LI",
+    "source": "Google News Liechtenstein politics",
+    "url": "https://news.google.com/rss/search?q=Liechtenstein+politics&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "SM",
+    "source": "Google News San Marino politics",
+    "url": "https://news.google.com/rss/search?q=San+Marino+politics&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "EU",
+    "source": "Google News European politics",
+    "url": "https://news.google.com/rss/search?q=European+politics&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "US",
+    "source": "Google News US politics",
+    "url": "https://news.google.com/rss/search?q=US+politics&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "IL",
+    "source": "Google News Israel politics",
+    "url": "https://news.google.com/rss/search?q=Israel+politics&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News NATO",
+    "url": "https://news.google.com/rss/search?q=NATO&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News OSINT",
+    "url": "https://news.google.com/rss/search?q=OSINT&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News intelligence agencies",
+    "url": "https://news.google.com/rss/search?q=intelligence+agencies&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News espionage",
+    "url": "https://news.google.com/rss/search?q=espionage&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News geopolitics",
+    "url": "https://news.google.com/rss/search?q=geopolitics&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News international sanctions",
+    "url": "https://news.google.com/rss/search?q=international+sanctions&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News elections",
+    "url": "https://news.google.com/rss/search?q=elections&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News international diplomacy",
+    "url": "https://news.google.com/rss/search?q=international+diplomacy&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News disinformation",
+    "url": "https://news.google.com/rss/search?q=disinformation&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "TOPIC",
+    "source": "Google News cyber espionage",
+    "url": "https://news.google.com/rss/search?q=cyber+espionage&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "group": "IL",
+    "source": "Google News Hebrew politics",
+    "url": "https://news.google.com/rss/search?q=%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94&hl=he&gl=IL&ceid=IL%3Ahe"
+  }
+]
