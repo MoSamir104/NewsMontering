@@ -80,3 +80,24 @@ Use `python3 check_feeds.py --prune` to check and remove feeds that return
 the same direct HTTP 404 or 410 twice. The checker saves a timestamped
 backup before changing the catalog. It keeps timeouts, network failures,
 blocked requests, failed redirects and empty or unrecognized feeds.
+
+## Tabloid and open-source intelligence coverage
+
+Use YELLOW for tabloid and celebrity coverage and OSINT for open-source
+investigations, verification and research blogs. These are editorial categories.
+Assess each story individually. Both selections retain the Egypt keyword filter
+and produce a companion export for the past 72 hours.
+
+```sh
+python3 main.py --groups YELLOW --output yellow.json
+python3 main.py --groups OSINT --output osint.json
+python3 main.py --groups YELLOW OSINT --output combined.json
+```
+
+An optional `"tags": ["YELLOW"]` on a feed adds it to a topic while preserving
+its primary country group in SQLite and JSON. Selecting overlapping groups
+downloads each catalog entry once. The default run includes both topics.
+
+Feed references include [UK news feeds](https://hushread.com/blog/uk-news-rss-feeds),
+[celebrity news](https://rss.feedspot.com/celebrity_gossip_rss_feeds/) and
+[OSINT feeds](https://rss.feedspot.com/osint_rss_feeds/).

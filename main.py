@@ -172,11 +172,17 @@ def main():
     feeds = [feed for feed in feeds if feed.get("group", "").strip().upper() != "EG"
              and not is_egyptian_url(feed["url"])]
     if args.groups:
-        # Reject typos instead of silently exporting an incomplete selection.
-        unknown = set(args.groups) - {feed.get("group") for feed in feeds}
+        # Optional topic tags keep a publisher selectable by its original country.
+        requested = set(args.groups)
+        def labels(feed):
+            return {feed.get("group"), *feed.get("tags", [])}
+
+        # Check both kinds of label so typos never silently narrow the run.
+        unknown = requested.difference(*(labels(feed) for feed in feeds))
         if unknown:
             parser.error(f"Unknown groups: {sorted(unknown)}")
-        feeds = [feed for feed in feeds if feed.get("group") in args.groups]
+        # A feed matching both its country and topic is still downloaded once.
+        feeds = [feed for feed in feeds if requested & labels(feed)]
     keywords = article_filter.prepare_keywords(article_filter.load_keywords())
     # Finish network work before opening the SQLite write transaction.
     articles = collect_rss_articles(feeds, args.workers)

@@ -107,7 +107,10 @@
   {
     "group": "US",
     "source": "NY Post",
-    "url": "https://nypost.com/feed/"
+    "url": "https://nypost.com/feed/",
+    "tags": [
+      "YELLOW"
+    ]
   },
   {
     "group": "IL",
@@ -3732,17 +3735,26 @@
   {
     "group": "GB",
     "source": "Daily Express - News",
-    "url": "https://www.express.co.uk/posts/rss/77/news"
+    "url": "https://www.express.co.uk/posts/rss/77/news",
+    "tags": [
+      "YELLOW"
+    ]
   },
   {
     "group": "GB",
     "source": "Daily Express - Politics",
-    "url": "https://www.express.co.uk/posts/rss/139/politics"
+    "url": "https://www.express.co.uk/posts/rss/139/politics",
+    "tags": [
+      "YELLOW"
+    ]
   },
   {
     "group": "GB",
     "source": "Daily Express - World",
-    "url": "https://www.express.co.uk/posts/rss/78/world"
+    "url": "https://www.express.co.uk/posts/rss/78/world",
+    "tags": [
+      "YELLOW"
+    ]
   },
   {
     "group": "GB",
@@ -8023,5 +8035,95 @@
     "group": "ZW",
     "source": "Zimbabwe Independent - Latest",
     "url": "https://www.theindependent.co.zw/feed"
+  },
+  {
+    "group": "YELLOW",
+    "source": "The Sun",
+    "url": "https://www.thesun.co.uk/feed/"
+  },
+  {
+    "group": "YELLOW",
+    "source": "Daily Mail - News",
+    "url": "https://www.dailymail.co.uk/news/index.rss"
+  },
+  {
+    "group": "YELLOW",
+    "source": "Daily Mirror - News",
+    "url": "https://www.mirror.co.uk/news/rss.xml"
+  },
+  {
+    "group": "YELLOW",
+    "source": "Daily Star UK",
+    "url": "https://www.dailystar.co.uk/?service=rss"
+  },
+  {
+    "group": "YELLOW",
+    "source": "Page Six",
+    "url": "https://pagesix.com/feed/"
+  },
+  {
+    "group": "YELLOW",
+    "source": "TMZ",
+    "url": "https://www.tmz.com/rss.xml"
+  },
+  {
+    "group": "YELLOW",
+    "source": "RadarOnline",
+    "url": "https://radaronline.com/rss/"
+  },
+  {
+    "group": "YELLOW",
+    "source": "Perez Hilton",
+    "url": "https://perezhilton.com/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "OSINT Combine",
+    "url": "https://www.osintcombine.com/blog-feed.xml"
+  },
+  {
+    "group": "OSINT",
+    "source": "OSINT Me",
+    "url": "https://www.osintme.com/index.php/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "OSINT Team",
+    "url": "https://osintteam.blog/feed"
+  },
+  {
+    "group": "OSINT",
+    "source": "The Hatless Investigator",
+    "url": "https://hatless1der.com/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "Skopenow - News",
+    "url": "https://www.skopenow.com/news/rss.xml"
+  },
+  {
+    "group": "OSINT",
+    "source": "Social Links Blog",
+    "url": "https://blog.sociallinks.io/rss/"
+  },
+  {
+    "group": "OSINT",
+    "source": "SOCRadar - OSINT",
+    "url": "https://socradar.io/category/osint/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "Van Impe - OSINT",
+    "url": "https://www.vanimpe.eu/category/osint/feed/"
+  },
+  {
+    "group": "OSINT",
+    "source": "Secjuice - OSINT",
+    "url": "https://www.secjuice.com/tag/osint/rss/"
+  },
+  {
+    "group": "OSINT",
+    "source": "Lead Stories - Fact Checks",
+    "url": "https://leadstories.com/atom.xml"
   }
 ]

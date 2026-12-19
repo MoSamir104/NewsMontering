@@ -176,3 +176,14 @@ class NewsTests(unittest.TestCase):
                     check_feeds.main()
                 self.assertEqual(json.loads(catalog.read_bytes()), FEEDS[:1])
                 self.assertEqual(next(root.glob("*.bak")).read_bytes(), original)
+
+    @patch("main.collect_rss_articles", return_value=[])
+    def test_topic_selection(self, collect):
+        # A combined country and topic selection should fetch each URL only once.
+        with patch("sys.argv", ["main", "--groups", "yellow", "osint", "US"]):
+            with self.assertRaisesRegex(SystemExit, "No entries"):
+                main.main()
+        feeds = collect.call_args.args[0]
+        self.assertEqual(len(feeds), len({feed["url"] for feed in feeds}))
+        self.assertTrue(any(f["group"] == "GB" and "YELLOW" in f.get("tags", []) for f in feeds))
+        self.assertTrue({"US", "OSINT", "YELLOW"} <= {f["group"] for f in feeds})
