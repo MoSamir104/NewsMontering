@@ -159,6 +159,10 @@ Edit the `keywords` array in [egypt_keywords.json](egypt_keywords.json). Keep ex
 - New rules apply to entries fetched on subsequent runs. Historical rows stay unchanged until those entries are seen again.
 - There is no `--keywords` flag. The file location comes from `KEYWORDS_FILE` in [filter.py](filter.py). Changing the JSON `country` field alone will leave the exported country label and Egyptian source exclusions unchanged.
 
+### Exclude sports, entertainment and arts
+
+Edit [excluded_keywords.json](excluded_keywords.json). One matching term in the visible title or summary removes an Egypt match from both JSON exports, even if the mention is incidental. Set a category to `[]` to disable it. Changes take effect on the next collection. SQLite keeps all accepted entries and their Egypt keyword matches.
+
 ## Read the results
 
 | Default file | Contents |

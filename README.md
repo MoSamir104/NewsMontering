@@ -20,6 +20,9 @@ in rss_feeds.json needs a source and url. The group is optional.
   For duplicate links the first matching feed wins. A partial run replaces
   the export with available results. Zero collected entries leaves it intact.
 - Matching uses egypt_keywords.json and visible titles and summaries.
+  Any term from any category in excluded_keywords.json in either field
+  removes the entry from both JSON exports. SQLite keeps the raw entry
+  and its Egypt keyword matches. Use an empty array to disable a category.
   New keyword rules apply when articles are fetched again. Language comes
   from the entry or feed and may be empty. No full pages are downloaded.
 

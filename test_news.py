@@ -27,6 +27,23 @@ RSS = b"""<rss version="2.0"><channel><title>News</title><language>en</language>
 
 # Exercise both the matching rules and the full collection workflow.
 class NewsTests(unittest.TestCase):
+    def test_topic_exclusions(self):
+        keep = {"Title": "Egyptian trade", "Summary": '<a href="/football">News</a>'}
+        rows = [keep, {"title": "Egypt wins FOOTBALL final"},
+                {"Title": "مصر", "Summary": "افتتاح معرض فني"},
+                {"Title": "Egyptian singer releases album"}]
+        self.assertEqual([r["Title"] for r in rules.filter_articles(rows, KEYS)],
+                         ["Egyptian trade"])
+
+    @patch("main.requests.get", return_value=Mock(content=RSS, url="https://a.example"))
+    def test_exclusion_preserves_archive(self, get):
+        article = main.fetch_feed(FEEDS[0])[0]
+        article["Summary"] = "Champions League"
+        with closing(sqlite3.connect(":memory:")) as db:
+            self.assertEqual(main.save_articles(db, [article], KEYS), [])
+            self.assertEqual(db.execute("SELECT summary, matched_keywords FROM articles").fetchone(),
+                             ("Champions League", '["egyptian"]'))
+
     def test_false_positives(self):
         # Reject keywords embedded in unrelated English and Arabic words.
         for title in ["misrepresented", "Misrata", "المصرف المركزي", "مصروف"]:

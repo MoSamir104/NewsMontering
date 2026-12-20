@@ -11,6 +11,7 @@ from pathlib import Path
 
 # Find the editable keyword list relative to this module.
 KEYWORDS_FILE = Path(__file__).with_name("egypt_keywords.json")
+EXCLUDED_FILE = Path(__file__).with_name("excluded_keywords.json")
 
 
 def load_keywords(filename=KEYWORDS_FILE):
@@ -97,7 +98,26 @@ def find_matches(text, keywords):
     return [key for key in keywords if keyword_pattern(key).search(text)]
 
 
-def filter_article(article, keywords):
+def load_exclusions():
+    groups = json.loads(EXCLUDED_FILE.read_text(encoding="utf-8"))
+    if not isinstance(groups, dict) or not all(
+        isinstance(terms, list) and all(isinstance(term, str) for term in terms)
+        for terms in groups.values()
+    ):
+        raise ValueError("excluded_keywords.json must map categories to lists of strings")
+    return prepare_keywords(term for terms in groups.values() for term in terms)
+
+
+def is_excluded(match, exclusions):
+    # Keep phrase matches within a single cleaned field.
+    for field in ("Title", "Summary"):
+        text = normalize_text(match[field])
+        if any(keyword_pattern(term).search(text) for term in exclusions):
+            return True
+    return False
+
+
+def match_egypt(article, keywords):
     # Accept old JSON exports as well as lowercase feed records.
     row = {k.lower(): v for k, v in article.items()}
     # Search only visible text to exclude incidental mentions in URLs.
@@ -121,9 +141,19 @@ def filter_article(article, keywords):
     }
 
 
+def filter_article(article, keywords, exclusions=None):
+    match = match_egypt(article, keywords)
+    if not match:
+        return None
+    if exclusions is None:
+        exclusions = load_exclusions()
+    return None if is_excluded(match, exclusions) else match
+
+
 def filter_articles(articles, keywords):
+    exclusions = load_exclusions()
     # Evaluate each article once and keep only successful matches.
-    return [match for item in articles if (match := filter_article(item, keywords))]
+    return [match for item in articles if (match := filter_article(item, keywords, exclusions))]
 
 
 def publication_time(value):

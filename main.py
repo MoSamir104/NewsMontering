@@ -40,7 +40,7 @@ def fetch_feed(info):
     url = info["url"]
     try:
         # Limit connection setup to 5 seconds and idle reads to 15 seconds.
-        response = requests.get(url, timeout=(5, 15),
+        response = requests.get(url, timeout=(10, 30),
                                 headers={"User-Agent": "RSSCollector/1.0"})
         response.raise_for_status()
         # Keep usable entries even when the parser reports malformed XML.
@@ -98,7 +98,9 @@ def article_key(item):
     return "hash:" + hashlib.sha256(json.dumps(fields).encode()).hexdigest()
 
 
-def save_articles(db, articles, keywords):
+def save_articles(db, articles, keywords, exclusions=None):
+    if exclusions is None:
+        exclusions = article_filter.load_exclusions()
     # Keep one export record per story while SQLite retains each feed observation.
     results = {}
     # Commit the batch together or roll back its writes if an insert fails.
@@ -114,7 +116,7 @@ def save_articles(db, articles, keywords):
         """)
         # Store every entry, including those with an empty list of keyword matches.
         for item in articles:
-            match = article_filter.filter_article(item, keywords)
+            match = article_filter.match_egypt(item, keywords)
             # Reuse the same key on later runs so first_seen stays unchanged.
             key = article_key(item)
             db.execute("""
@@ -136,7 +138,7 @@ def save_articles(db, articles, keywords):
                   "matches": json.dumps(match["matched_keywords"] if match else [],
                                         ensure_ascii=False)})
             # For a shared URL, export the first matching feed in configuration order.
-            if match:
+            if match and not article_filter.is_excluded(match, exclusions):
                 identity = item["Link"] or (item["feed_url"], key)
                 results.setdefault(identity, match)
     return list(results.values())
@@ -184,6 +186,7 @@ def main():
         # A feed matching both its country and topic is still downloaded once.
         feeds = [feed for feed in feeds if requested & labels(feed)]
     keywords = article_filter.prepare_keywords(article_filter.load_keywords())
+    exclusions = article_filter.load_exclusions()
     # Finish network work before opening the SQLite write transaction.
     articles = collect_rss_articles(feeds, args.workers)
     # Protect the previous export during network outages or empty runs.
@@ -191,7 +194,7 @@ def main():
         raise SystemExit("No entries collected. Previous results preserved.")
     # Close the connection explicitly after the transaction completes.
     with closing(sqlite3.connect(args.database)) as db:
-        matches = save_articles(db, articles, keywords)
+        matches = save_articles(db, articles, keywords, exclusions)
     # Keep the full export and derive a separate rolling window from the same matches.
     recent = article_filter.recent_articles(matches)
     write_json(args.output, matches)
